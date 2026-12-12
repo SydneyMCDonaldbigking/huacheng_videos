@@ -1,0 +1,53 @@
+# 固废监管 · 政策速读 第05集：停用的老渣场，怎么「销号」？
+# 配音：配音_固废监管（男10号，VoxCPM2），见那里的 说明.md。资料：生态环境部 2026 年 11 月的征求意见稿和编制说明。
+title: 停用的老渣场，怎么「销号」？
+ep: 5
+style: brief
+series: 固废监管 · 政策速读 05
+audio_dir: ../../配音_固废监管
+spoken: ../../配音_固废监管/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../qt/素材清单_A.txt, ../qt/素材清单_B.txt, ../ls/素材清单_A.txt, ../ls/素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 630777_documentary_atlasaudio.mp3, start: 0, open_db: -11, duck_db: -22}
+lead: 2.4
+end_card: 5.0
+next: 井下充填、矿坑回填，能随便填吗？
+
+lines:
+  - {id: GF05_01, cap: "填埋这一端，先从源头降低固废的危害性。", keys: [危害性], pause: 0.5}
+  - {id: GF05_02, cap: "磷石膏、赤泥、锰渣、锂渣，要逐步分类制定污染控制标准，严控有毒有害物质。", keys: [污染控制标准], pause: 0.4}
+  - {id: GF05_03, cap: "推动在产生环节做清洁生产和无害化预处理，把第Ⅱ类转成第Ⅰ类一般固废。", keys: [第Ⅱ类转成第Ⅰ类], pause: 0.6}
+  - {id: GF05_04, cap: "另一头，是历史遗留堆场的渗漏风险治理，配套制定排查整治技术指南。", keys: [渗漏风险治理], pause: 0.4}
+  - {id: GF05_05, cap: "对象是截至2025年年底，已停用、还没完成封场销号的尾矿库、填埋场和渣场。", keys: [2025年年底], pause: 0.5}
+  - {id: GF05_06, cap: "先研判堆场对周边生态环境的影响，有风险隐患的，「一场一策」整治。", keys: [一场一策], pause: 0.4}
+  - {id: GF05_07, cap: "建立整治成效验收复核机制，达到销号标准的，及时销号。", keys: [及时销号], pause: 0.6}
+  - {id: GF05_08, cap: "一头降低危害，一头清理旧账，填埋风险两端同时收紧。", keys: [两端同时收紧], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 13449112, in: 1}}
+  - {at: GF05_01, clip: {px: 10342412, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF05_02, clip: {px: 30810997, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF05_03, clip: {px: 32339241, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF05_04, clip: {px: 16486650, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF05_05, clip: {px: 20408421, in: 5}, dim: 0.38, blur: 2}
+  - {at: GF05_06, clip: {px: 31246008, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF05_07, clip: {px: 33990836, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF05_08, clip: {px: 33990833, in: 1}, dim: 0.38, blur: 2}
+end: {clip: {px: 40579802, in: 1}}
+
+cards:
+  - {kind: hook, from: 0, to: [GF05_01, 0.25], num: "05", kicker: "政策速读 · 05", title: "停用的老渣场\n怎么*销号*？", line: "填埋风险两头收紧"}
+  - {kind: tag, from: [GF05_01, 0.3], to: GF05_01, text: "源头 · *降低危害性*", y: 440}
+  - {kind: tiles, from: GF05_02, to: GF05_02, at: [GF05_02, 0.6], y: 460, sub: "逐步分类制定*污染控制标准*",
+     items: [{text: "磷石膏", at: [GF05_02, 0.05]}, {text: "赤泥", at: [GF05_02, 0.13]}, {text: "锰渣", at: [GF05_02, 0.2]}, {text: "锂渣", at: [GF05_02, 0.27]}]}
+  - {kind: steps, from: GF05_03, to: GF05_03, title: "从源头*降危害*", y: 420,
+     items: [{k: "产生环节", text: "清洁生产、无害化预处理", at: [GF05_03, 0.3]}, {k: "目标", text: "第Ⅱ类 → *第Ⅰ类*", at: [GF05_03, 0.75]}]}
+  - {kind: tag, from: [GF05_04, 0.1], to: GF05_04, text: "历史遗留堆场 · *渗漏风险治理*", sub: "配套制定排查整治技术指南", y: 440}
+  - {kind: quote, from: GF05_05, to: GF05_05, at: [GF05_05, 0.3], label: "治理对象", y: 400,
+     text: "截至*2025年年底*已停用且未完成\n封场销号的尾矿库、填埋场、\n堆（渣）场等历史遗留堆场", src: "征求意见稿 · 二（六）"}
+  - {kind: steps, from: GF05_06, to: GF05_07, title: "怎么*治*", y: 420,
+     items: [{k: "第一步", text: "研判对周边生态环境的影响", at: [GF05_06, 0.1]}, {k: "第二步", text: "有隐患的「*一场一策*」整治", at: [GF05_06, 0.6]},
+             {k: "第三步", text: "验收复核，*达标销号*", at: [GF05_07, 0.2]}]}
+  - {kind: tiles, from: GF05_08, to: "GF05_08+0.3", at: [GF05_08, 0.7], y: 460, sub: "填埋风险*两端同时收紧*",
+     items: [{text: "降危害", sub: "源头", at: [GF05_08, 0.1]}, {text: "清旧账", sub: "历史堆场", at: [GF05_08, 0.35]}]}
+  - {kind: note, from: [GF05_01, 0.3], to: "GF05_08+0.3", text: "依据生态环境部征求意见稿 · 以正式文件为准 · 仅供参考"}

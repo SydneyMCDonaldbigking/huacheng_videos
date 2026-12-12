@@ -1,0 +1,50 @@
+# 低硫铜钴矿焙烧 · 行业观察 第07集：六个项目跑下来，指标怎么样？
+# 配音：配音_低硫铜钴矿（男10号，VoxCPM2），见那里的 说明.md。
+title: 六个项目跑下来，指标怎么样？
+ep: 7
+series: 低硫铜钴矿焙烧 · 行业观察 07
+audio_dir: ../../配音_低硫铜钴矿
+spoken: ../../配音_低硫铜钴矿/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt]
+music_dir: ../../music
+music: {file: 499582_technology_bombinsound.mp3, start: 0, open_db: -9, duck_db: -20}
+lead: 2.4
+end_card: 5.0
+
+lines:
+  - {id: TG07_01, cap: "技术靠不靠谱，要看工业装置长期连续运行的数据。", keys: [长期连续运行], pause: 0.6}
+  - {id: TG07_02, cap: "在刚果（金）一个大型铜钴湿法冶炼项目中，焙烧制酸工段于2021年9月建成投产。", keys: [2021年9月], pause: 0.4}
+  - {id: TG07_03, cap: "装置一次投料开车成功，并实现了连续稳定运行。", keys: [一次投料开车成功], pause: 0.4}
+  - {id: TG07_04, cap: "针对高铜、硫品位波动大、物料粘性高的原料，工艺做了定制化优化。", keys: [定制化优化], pause: 0.4}
+  - {id: TG07_05, cap: "目前，这项技术已在刚果（金）六个铜钴项目完成产业化应用。", keys: [六个铜钴项目], pause: 0.6}
+  - {id: TG07_06, cap: "工业验证的指标：焙烧床能力每平方米每天6到8吨，综合能耗每吨焙砂200到250千克标准煤。", keys: [6到8吨, 200到250千克], pause: 0.4}
+  - {id: TG07_07, cap: "铜综合回收率超过95%，钴综合浸出率超过85%。", keys: [95%, 85%], pause: 0.4}
+  - {id: TG07_08, cap: "对硫品位偏低、传统焙烧无法自持的铜钴矿，这是一条可行的路径。", keys: [可行的路径], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 8382429, in: 1}}
+  - {at: TG07_01, clip: {px: 30900354, in: 1}, dim: 0.35, blur: 2}
+  - {at: TG07_02, clip: {px: 9310149, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG07_03, clip: {px: 8190722, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG07_04, clip: {px: 40615879, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG07_05, clip: {px: 29587924, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG07_06, clip: {px: 30899940, in: 1}, dim: 0.45, blur: 4}
+  - {at: [TG07_06, 0.5], clip: {px: 34679119, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG07_07, clip: {px: 5121752, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG07_08, clip: {px: 30900356, in: 1}, dim: 0.35, blur: 2}
+end: {clip: {px: 6618336, in: 1}}
+
+cards:
+  - {kind: hook, from: 0, to: [TG07_01, 0.25], kicker: "铜钴焙烧 · 07", title: "六个项目\n跑下来\n*指标怎么样*？", line: "行业观察"}
+  - {kind: tag, from: [TG07_01, 0.35], to: TG07_01, text: "看*长期连续运行*的数据", y: 400}
+  - {kind: points, from: TG07_02, to: "TG07_04+0.3", title: "刚果（金）*一个项目*", y: 430, rowH: 116,
+     items: [{num: "1", text: "2021年9月 建成投产", at: [TG07_02, 0.6]}, {num: "2", text: "一次投料开车成功", at: [TG07_03, 0.1]},
+             {num: "3", text: "连续稳定运行", at: [TG07_03, 0.6]}, {num: "4", text: "按当地原料定制优化", at: [TG07_04, 0.4]}]}
+  - {kind: stat, from: TG07_05, to: TG07_05, label: "刚果（金）铜钴项目", value: 6, suffix: "个", sub: "完成产业化应用", y: 520}
+  - {kind: quad, from: TG07_06, to: "TG07_07+0.6", title: "工业验证*指标*", y: 430, ch: 250,
+     items: [{label: "焙烧床能力", value: "6–8", count: false, suffix: "吨/(㎡·天)", at: [TG07_06, 0.15]},
+             {label: "综合能耗", value: "200–250", count: false, suffix: "kg标煤", sub: "每吨焙砂", at: [TG07_06, 0.6]},
+             {label: "铜综合回收率", prefix: ">", value: 95, suffix: "%", at: [TG07_07, 0.1]},
+             {label: "钴综合浸出率", prefix: ">", value: 85, suffix: "%", at: [TG07_07, 0.55]}]}
+  - {kind: tag, from: [TG07_08, 0.3], to: TG07_08, text: "低硫铜钴矿的*一条可行路径*", y: 400}
+  - {kind: note, from: [TG07_01, 0.3], to: "TG07_08+0.3", text: "案例数据来自行业公开资料"}

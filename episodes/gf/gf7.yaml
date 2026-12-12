@@ -1,0 +1,57 @@
+# 固废监管 · 政策速读 第07集：2027年底前，产废单位要交什么？
+# 配音：配音_固废监管（男10号，VoxCPM2），见那里的 说明.md。资料：生态环境部 2026 年 11 月的征求意见稿和编制说明。
+title: 2027年底前，产废单位要交什么？
+ep: 7
+style: brief
+series: 固废监管 · 政策速读 07
+audio_dir: ../../配音_固废监管
+spoken: ../../配音_固废监管/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../qt/素材清单_A.txt, ../qt/素材清单_B.txt, ../ls/素材清单_A.txt, ../ls/素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 617560_digital_technology_atlasaudio.mp3, start: 0, open_db: -16, duck_db: -27}
+lead: 2.4
+end_card: 5.0
+
+lines:
+  - {id: GF07_01, cap: "信息化监管，依托全国固体废物污染防治信息平台。", keys: [信息平台], pause: 0.4}
+  - {id: GF07_02, cap: "产废单位要通过平台，提交固废种类、数量、流向、贮存、利用、处置等资料。", keys: [流向], pause: 0.4}
+  - {id: GF07_03, cap: "种类里写明分类属性：第Ⅰ类还是第Ⅱ类一般工业固废。", keys: [分类属性], pause: 0.5}
+  - {id: GF07_04, cap: "涉重点固废，以及尾矿、粉煤灰、煤矸石、脱硫石膏、炉渣等的产废单位，", keys: [重点固废], pause: 0.3}
+  - {id: GF07_05, cap: "原则上要在2027年年底前，完成第一轮年度资料提交。", keys: [2027年年底前], pause: 0.6}
+  - {id: GF07_06, cap: "即转移即报告、即接受即报告，目前是鼓励有条件的地方先探索。", keys: [鼓励], pause: 0.4}
+  - {id: GF07_07, cap: "发现问题，靠「天上看、地上查、群众报」，再加物料平衡算法模型。", keys: [物料平衡算法模型], pause: 0.4}
+  - {id: GF07_08, cap: "原料、产品和固废的数据对不上，就可能成为非现场发现的违法线索。", keys: [违法线索], pause: 0.6}
+  - {id: GF07_09, cap: "业务真实、证据闭环、数据可核验，产废单位现在就该开始自查。", keys: [自查], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 3129785, in: 1}}
+  - {at: GF07_01, clip: {px: 3125396, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF07_02, clip: {px: 5385839, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF07_03, clip: {px: 36318189, in: 0.5}, dim: 0.38, blur: 2}
+  - {at: GF07_04, clip: {px: 6618021, in: 5}, dim: 0.38, blur: 2}
+  - {at: GF07_05, clip: {px: 34128971, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF07_06, clip: {px: 29376797, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF07_07, clip: {px: 39025985, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF07_08, clip: {px: 3141210, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF07_09, clip: {px: 19395434, in: 5}, dim: 0.38, blur: 2}
+end: {clip: {px: 34788559, in: 1}}
+
+cards:
+  - {kind: hook, from: 0, to: [GF07_01, 0.25], num: "07", kicker: "政策速读 · 07", title: "2027年底前\n产废单位要*交什么*？", line: "信息化监管"}
+  - {kind: tag, from: [GF07_01, 0.3], to: GF07_01, text: "全国固体废物*污染防治信息平台*", y: 440}
+  - {kind: check, from: GF07_02, to: GF07_02, title: "要提交*哪些资料*", y: 400,
+     items: [{text: "种类", at: [GF07_02, 0.35]}, {text: "数量", at: [GF07_02, 0.42]}, {text: "*流向*", at: [GF07_02, 0.5]}, {text: "贮存、利用、处置", at: [GF07_02, 0.7]}]}
+  - {kind: tiles, from: GF07_03, to: GF07_03, at: [GF07_03, 0.2], y: 460, sub: "种类里写明*分类属性*",
+     items: [{text: "第Ⅰ类", at: [GF07_03, 0.55]}, {text: "第Ⅱ类", at: [GF07_03, 0.75]}]}
+  - {kind: tag, from: [GF07_04, 0.1], to: GF07_04, text: "尾矿 · 粉煤灰 · 煤矸石 · 脱硫石膏 · 炉渣", sub: "以及涉重点一般工业固废的产废单位", y: 440}
+  - {kind: steps, from: GF07_05, to: GF07_05, title: "时间*节点*", y: 420,
+     items: [{k: "2026年11月", text: "公开征求意见", at: [GF07_05, 0.05]}, {k: "2027年年底前（原则上）", text: "完成*第一轮*年度资料提交", at: [GF07_05, 0.35]}]}
+  - {kind: tag, from: [GF07_06, 0.1], to: GF07_06, text: "即转移即报告 · 即接受即报告", sub: "目前是鼓励有条件的地方先探索", y: 440}
+  - {kind: check, from: GF07_07, to: GF07_07, title: "怎么*发现问题*", y: 400,
+     items: [{text: "天上看", sub: "卫星遥感、无人机", at: [GF07_07, 0.2]}, {text: "地上查", sub: "人工巡查、检查", at: [GF07_07, 0.3]}, {text: "群众报", sub: "举报、网络曝光", at: [GF07_07, 0.4]},
+             {text: "*物料平衡*算法模型", at: [GF07_07, 0.75]}]}
+  - {kind: tiles, from: GF07_08, to: GF07_08, at: [GF07_08, 0.65], y: 460, sub: "对不上 → 可能成为*违法线索*",
+     items: [{text: "原料", at: [GF07_08, 0.05]}, {text: "产品", at: [GF07_08, 0.15]}, {text: "固废", at: [GF07_08, 0.27]}]}
+  - {kind: tiles, from: GF07_09, to: "GF07_09+0.3", at: [GF07_09, 0.65], y: 460, sub: "现在就该开始*自查*",
+     items: [{text: "业务真实", at: [GF07_09, 0.05]}, {text: "证据闭环", at: [GF07_09, 0.2]}, {text: "数据可核验", at: [GF07_09, 0.35]}]}
+  - {kind: note, from: [GF07_01, 0.3], to: "GF07_09+0.3", text: "依据生态环境部征求意见稿 · 以正式文件为准 · 仅供参考"}

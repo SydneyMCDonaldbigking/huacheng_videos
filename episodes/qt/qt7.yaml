@@ -1,0 +1,51 @@
+# 球团粘结剂 · 行业方案 第07集：球团粘结剂，下一步往哪走？
+# 配音：配音_球团粘结剂（男10号，VoxCPM2），见那里的 说明.md。资料：粘结剂企业官网的技改案例；不点名任何公司。
+title: 球团粘结剂，下一步往哪走？
+ep: 7
+series: 球团粘结剂 · 行业方案 07
+audio_dir: ../../配音_球团粘结剂
+spoken: ../../配音_球团粘结剂/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../ls/素材清单_A.txt, ../ls/素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 499582_technology_bombinsound.mp3, start: 0, open_db: -9, duck_db: -20}
+lead: 2.4
+end_card: 5.0
+
+lines:
+  - {id: QT07_01, cap: "回头看这次技改：辅料少了，强度高了，品位升了，杂质降了。", keys: [品位升了], pause: 0.6}
+  - {id: QT07_02, cap: "而且不需要大额设备投入，也不影响产能。", keys: [不影响产能], pause: 0.8}
+  - {id: QT07_03, cap: "这类复合粘结方案，可以适配竖炉、回转窑、链篦机-回转窑等主流球团线。", keys: [主流球团线], pause: 0.8}
+  - {id: QT07_04, cap: "但数据只来自一条线，矿源和工况不同，效果会有差异。", keys: [效果会有差异], pause: 0.6}
+  - {id: QT07_05, cap: "稳妥的做法，是先拿自己的矿源做工业对比试验，再定配方和掺量。", keys: [工业对比试验], pause: 0.8}
+  - {id: QT07_06, cap: "往后看，球团粘结辅料会朝四个方向迭代。", keys: [四个方向], pause: 0.4}
+  - {id: QT07_07, cap: "低杂质、低消耗、高稳定性、高冶金适配性。", keys: [高稳定性], pause: 0.8}
+  - {id: QT07_08, cap: "一把「土」的升级，正在成为钢厂低碳稳产的一个抓手。", keys: [抓手], pause: 0.6}
+
+shots:
+  - {at: 0, clip: {px: 30900357, in: 1}}
+  - {at: QT07_01, clip: {px: 30911561, in: 1}, dim: 0.45, blur: 4}
+  - {at: QT07_02, clip: {px: 17094252, in: 1}, dim: 0.35, blur: 2}
+  - {at: QT07_03, clip: {px: 4198767, in: 1}, dim: 0.45, blur: 4}
+  - {at: [QT07_03, 0.5], clip: {px: 32122315, in: 1, x: 0.6}, dim: 0.45, blur: 4}
+  - {at: QT07_04, clip: {px: 2217549, in: 1}, dim: 0.35, blur: 2}
+  - {at: QT07_05, clip: {px: 34779653, in: 1}, dim: 0.35, blur: 2}
+  - {at: QT07_06, clip: {px: 41308707, in: 1}, dim: 0.45, blur: 4}
+  - {at: QT07_07, clip: {px: 10724050, in: 1}, dim: 0.45, blur: 4}
+  - {at: QT07_08, clip: {px: 5121754, in: 1}, dim: 0.35, blur: 2}
+end: {clip: {px: 12873548, in: 1}}
+
+cards:
+  - {kind: hook, from: 0, to: [QT07_01, 0.25], kicker: "球团粘结剂 · 07", title: "球团粘结剂\n下一步\n*往哪走*？", line: "行业方案"}
+  - {kind: quad, from: [QT07_01, 0.3], to: "QT07_01+0.3", title: "这次技改的*结果*", y: 400, ch: 230,
+     items: [{label: "粘结辅料", value: "少四成", at: [QT07_01, 0.3]}, {label: "焙烧抗压", value: "8", prefix: "+", suffix: "%以上", at: [QT07_01, 0.45]},
+             {label: "全铁品位", value: "+0.7～0.8", suffix: "个点", at: [QT07_01, 0.65]}, {label: "硅铝杂质", value: "下降", at: [QT07_01, 0.85]}]}
+  - {kind: tag, from: [QT07_02, 0.2], to: QT07_02, text: "不需大额设备投入 · *不影响产能*", y: 400}
+  - {kind: points, from: QT07_03, to: "QT07_03+0.3", title: "可适配的*球团线*", y: 430, rowH: 130,
+     items: [{num: "1", text: "竖炉", at: [QT07_03, 0.35]}, {num: "2", text: "回转窑", at: [QT07_03, 0.45]}, {num: "3", text: "链篦机-回转窑", at: [QT07_03, 0.6]}]}
+  - {kind: tag, from: [QT07_04, 0.15], to: QT07_04, text: "数据只来自*一条线*", sub: "矿源、工况不同，效果有差异", y: 400}
+  - {kind: tag, from: [QT07_05, 0.2], to: QT07_05, text: "先拿自己的矿源 · *做对比试验*", sub: "再定配方和掺量", y: 400}
+  - {kind: quad, from: QT07_06, to: "QT07_07+0.3", title: "四个*迭代方向*", y: 400, ch: 230,
+     items: [{label: "杂质", value: "低", at: [QT07_07, 0.05]}, {label: "消耗", value: "低", at: [QT07_07, 0.25]},
+             {label: "稳定性", value: "高", at: [QT07_07, 0.45]}, {label: "冶金适配性", value: "高", at: [QT07_07, 0.7]}]}
+  - {kind: tag, from: [QT07_08, 0.2], to: QT07_08, text: "一把「土」的升级 · *低碳稳产的抓手*", y: 400}
+  - {kind: note, from: [QT07_01, 0.3], to: "QT07_08+0.3", text: "案例数据来自行业公开资料 · 不同矿源效果存在差异"}

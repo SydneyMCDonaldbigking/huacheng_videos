@@ -1,0 +1,53 @@
+# 环评固废 · 避坑速读 第04集：产废量写少了，会怎样？
+# 配音：配音_环评固废（男10号，VoxCPM2），见那里的 说明.md。资料和核对见 画城_环评固废_7集计划与配音稿.md。
+title: 产废量写少了，会怎样？
+ep: 4
+series: 环评固废 · 避坑速读 04
+style: audit
+audio_dir: ../../配音_环评固废
+spoken: ../../配音_环评固废/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../gf/素材清单_A.txt, ../gf/素材清单_B.txt, ../qt/素材清单_A.txt, ../qt/素材清单_B.txt, ../ls/素材清单_A.txt, ../ls/素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 603981_digital_technology_monume.mp3, start: 16, open_db: -15, duck_db: -26}
+lead: 2.4
+end_card: 5.0
+next: 处置去向，写了就能落地吗？
+
+lines:
+  - {id: HP04_01, cap: "第二个坑：产废量写少了。有的项目为了少投入、好审批，刻意压低。", keys: [刻意压低], pause: 0.4}
+  - {id: HP04_02, cap: "投产后实际产量远超预测：贮存设施不够用，台账和申报数据也对不上。", keys: [对不上], pause: 0.5}
+  - {id: HP04_03, cap: "指南征求意见稿要求，环评要科学预测固废的产生情况，可以依据产废系数评估产生量。", keys: [科学预测, 产废系数], pause: 0.5}
+  - {id: HP04_04, cap: "实操中常见的做法：优先用物料衡算，做不了，再用类比法或产排污系数法。", keys: [物料衡算], pause: 0.4}
+  - {id: HP04_05, cap: "用类比的，要写清类比条件和数据来源。", keys: [数据来源], pause: 0.4}
+  - {id: HP04_06, cap: "误区：产废量写少一点，审批更好过。正解：宁可留余量，也别刻意压低。", keys: [留余量], pause: 0.6}
+  - {id: HP04_07, cap: "投运后，台账要全面、准确地记录种类、数量、流向、贮存、利用、处置。", keys: [全面、准确], pause: 0.4}
+  - {id: HP04_08, cap: "排污许可执行报告也要说明固废情况。环评、台账、报告，数字要对得上。", keys: [数字要对得上], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 39083527, in: 1}}
+  - {at: HP04_01, clip: {px: 5466763, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP04_02, clip: {px: 39199048, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP04_03, clip: {px: 30911535, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP04_04, clip: {px: 30911632, in: 5}, dim: 0.38, blur: 2}
+  - {at: HP04_05, clip: {px: 7710602, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP04_06, clip: {px: 4294436, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP04_07, clip: {px: 3196637, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP04_08, clip: {px: 7691555, in: 1}, dim: 0.38, blur: 2}
+end: {clip: {px: 31007408, in: 2}}
+
+cards:
+  - {kind: hook, from: 0, to: [HP04_01, 0.25], num: "04", kicker: "避坑速读 · 04", title: "产废量\n*写少了*会怎样？", line: "坑二 · 产废量"}
+  - {kind: tag, from: [HP04_01, 0.3], to: HP04_01, text: "坑二：产废量*刻意压低*", sub: "为了少投入、好审批", y: 440}
+  - {kind: points, from: HP04_02, to: HP04_02, bad: true, title: "投产以后", y: 450, rowH: 140,
+     items: [{num: "1", text: "贮存设施*不够用*", at: [HP04_02, 0.45]}, {num: "2", text: "台账、申报数据*对不上*", at: [HP04_02, 0.75]}]}
+  - {kind: quote, from: HP04_03, to: HP04_03, at: [HP04_03, 0.7], label: "指南征求意见稿", y: 400,
+     text: "环境影响评价文件应当*科学预测分析*\n一般工业固体废物的产生情况，可以\n依据*产废系数*评估……产生量", src: "一般工业固体废物规范化环境管理指南 · 一、3"}
+  - {kind: steps, from: HP04_04, to: HP04_04, title: "实操中*常见做法*", y: 420,
+     items: [{k: "优先", text: "*物料衡算*", at: [HP04_04, 0.3]}, {k: "做不了时", text: "类比法 · 产排污系数法", at: [HP04_04, 0.65]}]}
+  - {kind: tag, from: [HP04_05, 0.1], to: HP04_05, text: "类比：写清*条件*和*数据来源*", y: 440}
+  - {kind: myth, from: HP04_06, to: HP04_06, at: [HP04_06, 0.5], y: 400, myth: "产废量写少一点\n审批更好过", fact: "宁可*留余量*\n也别刻意压低"}
+  - {kind: check, from: HP04_07, to: HP04_07, title: "台账*全面、准确*记录", y: 400,
+     items: [{text: "种类", at: [HP04_07, 0.45]}, {text: "数量", at: [HP04_07, 0.55]}, {text: "*流向*", at: [HP04_07, 0.65]}, {text: "贮存、利用、处置", at: [HP04_07, 0.8]}]}
+  - {kind: tiles, from: HP04_08, to: "HP04_08+0.3", at: [HP04_08, 0.85], y: 460, sub: "三处的数字 · *要对得上*",
+     items: [{text: "环评", at: [HP04_08, 0.55]}, {text: "台账", at: [HP04_08, 0.62]}, {text: "执行报告", at: [HP04_08, 0.7]}]}
+  - {kind: note, from: [HP04_01, 0.3], to: "HP04_08+0.3", text: "依据生态环境部征求意见稿 · 以正式文件为准 · 仅供参考"}

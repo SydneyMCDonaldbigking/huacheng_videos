@@ -1,0 +1,49 @@
+# 低硫铜钴矿焙烧 · 行业观察 第02集：硫不够，炉子为什么烧不起来？
+# 配音：配音_低硫铜钴矿（男10号，VoxCPM2），见那里的 说明.md。
+title: 硫不够，炉子为什么烧不起来？
+ep: 2
+series: 低硫铜钴矿焙烧 · 行业观察 02
+audio_dir: ../../配音_低硫铜钴矿
+spoken: ../../配音_低硫铜钴矿/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt]
+music_dir: ../../music
+music: {file: 499582_technology_bombinsound.mp3, start: 0, open_db: -9, duck_db: -20}
+lead: 2.4
+end_card: 5.0
+next: 浸出率和制酸，为什么只能二选一？
+
+lines:
+  - {id: TG02_01, cap: "硫化矿焙烧，靠的是矿石里的硫和氧发生反应、放出热量。", keys: [], pause: 0.6}
+  - {id: TG02_02, cap: "也就是说，硫本身就是炉子里的「燃料」。", keys: [燃料], pause: 0.6}
+  - {id: TG02_03, cap: "硫品位够高，反应放出的热量就能维持炉温，焙烧可以自己持续下去。", keys: [维持炉温], pause: 0.8}
+  - {id: TG02_04, cap: "可刚果（金）的部分矿体，硫含量偏低。", keys: [硫含量偏低], pause: 0.6}
+  - {id: TG02_05, cap: "入炉矿石硫不够，热量就跟不上，反应没法自持。", keys: [没法自持], pause: 0.6}
+  - {id: TG02_06, cap: "炉温一旦掉下来，焙烧反应就进行得不充分。", keys: [], pause: 0.6}
+  - {id: TG02_07, cap: "这时只能往炉子里补硫磺这类外部热源。", keys: [补硫磺], pause: 0.6}
+  - {id: TG02_08, cap: "补进去的都是真金白银，项目整体的经济性会大幅下降。", keys: [经济性], pause: 0.8}
+  - {id: TG02_09, cap: "热量只是第一道坎，低硫矿焙烧还有一个更难调和的矛盾。", keys: [更难调和的矛盾], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 10672536, in: 1}}
+  - {at: TG02_01, clip: {px: 7830314, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG02_02, clip: {px: 5846395, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG02_03, clip: {px: 8190722, in: 1}, dim: 0.35, blur: 2}
+  - {at: TG02_04, clip: {px: 31046312, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG02_05, clip: {px: 33938964, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG02_06, clip: {px: 3958753, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG02_07, clip: {px: 39565847, in: 1}, dim: 0.35, blur: 2}
+  - {at: TG02_08, clip: {px: 31100164, in: 1}, dim: 0.35, blur: 2}
+  - {at: TG02_09, clip: {px: 4404096, in: 1}, dim: 0.35, blur: 2}
+end: {clip: {px: 6618334, in: 1}}
+
+cards:
+  - {kind: hook, from: 0, to: [TG02_01, 0.25], kicker: "铜钴焙烧 · 02", title: "硫不够，\n炉子为什么\n*烧不起来*？", line: "行业观察"}
+  - {kind: flow, from: [TG02_01, 0.3], to: "TG02_02+0.4", title: "热量*从哪来*", y: 380, h: 760,
+     nodes: [{id: a, text: "矿石里的硫", x: 486, y: 150, tone: in, at: [TG02_01, 0.35]}, {id: b, text: "和氧反应", x: 486, y: 330, at: [TG02_01, 0.6]},
+             {id: c, text: "放出热量", x: 486, y: 510, tone: prod, at: [TG02_01, 0.85]}, {id: d, text: "硫 = 燃料", x: 486, y: 680, tone: prod, at: [TG02_02, 0.4]}],
+     edges: [[a, b, ""], [b, c, ""], [c, d, ""]]}
+  - {kind: tag, from: [TG02_03, 0.3], to: TG02_03, text: "硫够 → *焙烧自己持续*", y: 400}
+  - {kind: points, from: TG02_04, to: "TG02_06+0.3", title: "硫不够*会怎样*", y: 430, rowH: 130, bad: true,
+     items: [{num: "1", text: "热量跟不上", at: [TG02_05, 0.15]}, {num: "2", text: "反应没法自持", at: [TG02_05, 0.6]}, {num: "3", text: "反应进行不充分", at: [TG02_06, 0.4]}]}
+  - {kind: tag, from: TG02_07, to: TG02_08, text: "补*硫磺*", sub: "项目经济性大幅下降", y: 400}
+  - {kind: note, from: [TG02_01, 0.3], to: "TG02_09+0.3", text: "内容参考行业公开资料，属行业观点"}

@@ -1,0 +1,53 @@
+# 环评固废 · 避坑速读 第05集：处置去向，写了就能落地吗？
+# 配音：配音_环评固废（男10号，VoxCPM2），见那里的 说明.md。资料和核对见 画城_环评固废_7集计划与配音稿.md。
+title: 处置去向，写了就能落地吗？
+ep: 5
+series: 环评固废 · 避坑速读 05
+style: audit
+audio_dir: ../../配音_环评固废
+spoken: ../../配音_环评固废/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../gf/素材清单_A.txt, ../gf/素材清单_B.txt, ../qt/素材清单_A.txt, ../qt/素材清单_B.txt, ../ls/素材清单_A.txt, ../ls/素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 635581_corporate_business_atlasaudio.mp3, start: 72, open_db: -12, duck_db: -23}
+lead: 2.4
+end_card: 5.0
+next: 环评说建库房，现场建了吗？
+
+lines:
+  - {id: HP05_01, cap: "第三个坑：去向「画大饼」。环评写着委托处置，投产后却找不到合适的受托方。", keys: [画大饼], pause: 0.4}
+  - {id: HP05_02, cap: "还有的为了省钱，找没有资格和能力的中间商倒手。", keys: [中间商], pause: 0.5}
+  - {id: HP05_03, cap: "指南征求意见稿要求：委托之前，先核实受托方的主体资格和技术能力。", keys: [主体资格和技术能力], pause: 0.5}
+  - {id: HP05_04, cap: "核实什么？看它的环评文件和排污许可证。", keys: [环评文件, 排污许可证], pause: 0.4}
+  - {id: HP05_05, cap: "再看你要委托的固废种类和数量，在不在它的利用处置能力范围内。", keys: [能力范围], pause: 0.4}
+  - {id: HP05_06, cap: "合同要写明种类、数量、单价、固废特性，以及利用处置结束后及时报告。", keys: [及时报告], pause: 0.4}
+  - {id: HP05_07, cap: "受托方要转委托的，第三方的主体资格和技术能力，产生单位同样要核实。", keys: [同样要核实], pause: 0.5}
+  - {id: HP05_08, cap: "2026年的实施意见征求意见稿也明确：不得委托不具备资格和能力的「中间商」。", keys: [不得委托], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 40523664, in: 2}}
+  - {at: HP05_01, clip: {px: 39199047, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP05_02, clip: {px: 6560557, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP05_03, clip: {px: 6657743, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP05_04, clip: {px: 7735502, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP05_05, clip: {px: 31025168, in: 2}, dim: 0.38, blur: 2}
+  - {at: HP05_06, clip: {px: 5311423, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP05_07, clip: {px: 6693622, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP05_08, clip: {px: 8457857, in: 1}, dim: 0.38, blur: 2}
+end: {clip: {px: 33366707, in: 2}}
+
+cards:
+  - {kind: hook, from: 0, to: [HP05_01, 0.25], num: "05", kicker: "避坑速读 · 05", title: "处置去向\n写了就能*落地*吗？", line: "坑三 · 处置去向"}
+  - {kind: tag, from: [HP05_01, 0.3], to: HP05_01, text: "坑三：去向*画大饼*", sub: "写着委托处置 · 找不到受托方", y: 440}
+  - {kind: tag, from: [HP05_02, 0.1], to: HP05_02, text: "没资格、没能力的*中间商*倒手", y: 440}
+  - {kind: quote, from: HP05_03, to: HP05_03, at: [HP05_03, 0.65], label: "指南征求意见稿", y: 400,
+     text: "应当在发生委托行为之前……\n核实受托方的*主体资格和技术能力*", src: "一般工业固体废物规范化环境管理指南 · 七（一）1"}
+  - {kind: tiles, from: HP05_04, to: HP05_04, at: [HP05_04, 0.3], y: 460, sub: "先看*主体资格*",
+     items: [{text: "环评文件", at: [HP05_04, 0.55]}, {text: "排污许可证", at: [HP05_04, 0.75]}]}
+  - {kind: tag, from: [HP05_05, 0.1], to: HP05_05, text: "种类、数量 → 在不在它的*能力范围*内", sub: "结合对方环评文件、排污许可证核实", y: 440}
+  - {kind: check, from: HP05_06, to: HP05_06, title: "合同里*写明*", y: 400,
+     items: [{text: "种类、数量", at: [HP05_06, 0.2]}, {text: "委托单价", at: [HP05_06, 0.33]}, {text: "固废特性", sub: "产生环节、主要成分等", at: [HP05_06, 0.45]}, {text: "结束后*及时报告*", at: [HP05_06, 0.75]}]}
+  - {kind: steps, from: HP05_07, to: HP05_07, title: "*转委托*", y: 420,
+     items: [{k: "受托方", text: "找到第三方", at: [HP05_07, 0.1]}, {k: "产生单位", text: "*同样要核实*第三方", at: [HP05_07, 0.6]}]}
+  - {kind: quote, from: HP05_08, to: "HP05_08+0.3", at: [HP05_08, 0.7], label: "2026年11月 征求意见稿", y: 420,
+     text: "*不得委托*不具备主体资格和技术能力的\n“中间商”运输、利用、处置\n工业固体废物", src: "实施意见（征求意见稿）· 一（一）"}
+  - {kind: note, from: [HP05_01, 0.3], to: "HP05_08+0.3", text: "依据生态环境部征求意见稿 · 以正式文件为准 · 仅供参考"}

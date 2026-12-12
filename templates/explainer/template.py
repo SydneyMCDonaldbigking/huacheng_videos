@@ -2,18 +2,20 @@
 
 Landscape footage is cropped to 9:16 around clip.x (0–1, default 0.5); portrait footage is scaled to fit. Frame rates
 (24/25/30/60/100) become 30 fps. Dimming and blur are not baked in here: render.py adds them only to the full
-version, so both versions share these clips. Clips are cached in build/_shots by source file, start, length and crop.
+version, so both versions share these clips. Clips are cached in build/_shots (or $HC_SHOT_CACHE) by source file,
+start, length and crop.
 """
 from __future__ import annotations
 
 import hashlib
 import json
+import os
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from common import FPS, H, REPO, W, run, tool
 
-CACHE = REPO / "build" / "_shots"
+CACHE = Path(os.environ.get("HC_SHOT_CACHE") or REPO / "build" / "_shots")
 VERSION = 1          # bump when the preprocessing below changes, so old cached clips are not reused
 
 

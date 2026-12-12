@@ -1,0 +1,51 @@
+# 硫磷工程 · 行业观察 第04集：排放限值400，硫黄回收做到了10？
+# 配音：配音_硫磷工程（男10号，VoxCPM2），见那里的 说明.md。资料来源：马后炮化工；不点名任何公司。
+title: 排放限值400，硫黄回收做到了10？
+ep: 4
+series: 硫磷工程 · 行业观察 04
+audio_dir: ../../配音_硫磷工程
+spoken: ../../配音_硫磷工程/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 499582_technology_bombinsound.mp3, start: 0, open_db: -9, duck_db: -20}
+lead: 2.4
+end_card: 5.0
+next: 硫磷老底子，怎么接上低碳？
+
+lines:
+  - {id: LS04_01, cap: "九十年代，石化行业转向市场化竞争，设计院得自己找增量。", keys: [自己找增量], pause: 0.4}
+  - {id: LS04_02, cap: "机会出现在炼化尾气治理上。1993年，它承接了第一套硫黄回收装置。", keys: [第一套硫黄回收装置], pause: 0.6}
+  - {id: LS04_03, cap: "此后累计设计相关装置30余套，获专利30多项，发展到第三代成套技术。", keys: [第三代], pause: 0.4}
+  - {id: LS04_04, cap: "第三代的指标：尾气二氧化硫排放不大于10 mg/Nm³，上一代是50。", keys: [10 mg/Nm³], pause: 0.4}
+  - {id: LS04_05, cap: "当时炼油行业的排放标准，给这类装置的限值是400 mg/Nm³。", keys: [400 mg/Nm³], pause: 0.6}
+  - {id: LS04_06, cap: "2025年，浙江一套15万吨级硫黄回收装置完成满负荷标定，硫回收率稳定在99.99%。", keys: [99.99%], pause: 0.4}
+  - {id: LS04_07, cap: "装置的关键燃烧器，首次实现全部国产化。", keys: [全部国产化], pause: 0.6}
+  - {id: LS04_08, cap: "环保，成了它从任务型设计院转向市场化工程公司的支点。", keys: [支点], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 40434385, in: 1}}
+  - {at: LS04_01, clip: {px: 29959248, in: 1}, dim: 0.35, blur: 2}
+  - {at: LS04_02, clip: {px: 40434388, in: 1}, dim: 0.35, blur: 2}
+  - {at: LS04_03, clip: {px: 4941465, in: 1}, dim: 0.45, blur: 4}
+  - {at: LS04_04, clip: {px: 36093699, in: 1}, dim: 0.45, blur: 4}
+  - {at: LS04_05, clip: {px: 6534497, in: 1}, dim: 0.45, blur: 4}
+  - {at: LS04_06, clip: {px: 29959194, in: 1}, dim: 0.45, blur: 4}
+  - {at: [LS04_06, 0.5], clip: {px: 31025169, in: 1}, dim: 0.45, blur: 4}
+  - {at: LS04_07, clip: {px: 6791697, in: 1}, dim: 0.35, blur: 2}
+  - {at: LS04_08, clip: {px: 10386901, in: 1}, dim: 0.35, blur: 2}
+end: {clip: {px: 5989404, in: 1}}
+
+cards:
+  - {kind: hook, from: 0, to: [LS04_01, 0.25], kicker: "硫磷工程 · 04", title: "排放限值400\n硫黄回收\n*做到了10*？", line: "行业观察"}
+  - {kind: tag, from: [LS04_01, 0.3], to: LS04_01, text: "等派活 → *自己找增量*", y: 400}
+  - {kind: tag, from: [LS04_02, 0.3], to: LS04_02, text: "*1993* · 第一套硫黄回收装置", y: 400}
+  - {kind: stats, from: LS04_03, to: "LS04_03+0.3", y: 420, rowH: 230,
+     items: [{value: 30, suffix: "余套", label: "累计设计相关装置", at: [LS04_03, 0.15]}, {value: 30, suffix: "多项", label: "获得专利", at: [LS04_03, 0.45]},
+             {value: 3, suffix: "代", label: "成套技术迭代到第三代", at: [LS04_03, 0.75]}]}
+  - {kind: bars, from: LS04_04, to: "LS04_05+0.3", title: "尾气 SO₂ 排放（mg/Nm³）", y: 420, rowH: 210, legend: false,
+     series: [{label: "第三代 · 不大于", a: 10, dec: 0, hi: true, at: [LS04_04, 0.3]}, {label: "上一代 · 不大于", a: 50, dec: 0, at: [LS04_04, 0.85]},
+              {label: "当时标准限值", a: 400, dec: 0, at: [LS04_05, 0.5]}]}
+  - {kind: stat, from: LS04_06, to: LS04_06, label: "浙江 · 15万吨级装置硫回收率", value: 99.99, suffix: "%", sub: "2025年满负荷标定", y: 520}
+  - {kind: tag, from: [LS04_07, 0.2], to: LS04_07, text: "关键燃烧器 · *全部国产化*", y: 400}
+  - {kind: tag, from: [LS04_08, 0.2], to: LS04_08, text: "环保 · *转型的支点*", y: 400}
+  - {kind: note, from: [LS04_01, 0.3], to: "LS04_08+0.3", text: "资料来源：马后炮化工 · 案例数据来自公开资料"}

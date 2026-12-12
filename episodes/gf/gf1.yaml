@@ -1,0 +1,54 @@
+# 固废监管 · 政策速读 第01集：一般工业固废监管，要换打法了？
+# 配音：配音_固废监管（男10号，VoxCPM2），见那里的 说明.md。资料：生态环境部 2026 年 11 月的征求意见稿和编制说明。
+title: 一般工业固废监管，要换打法了？
+ep: 1
+style: brief
+series: 固废监管 · 政策速读 01
+audio_dir: ../../配音_固废监管
+spoken: ../../配音_固废监管/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../qt/素材清单_A.txt, ../qt/素材清单_B.txt, ../ls/素材清单_A.txt, ../ls/素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 639615_breaking_news_atlasaudio.mp3, start: 0, open_db: -12, duck_db: -23}
+lead: 2.4
+end_card: 5.0
+next: 固废出了厂门，责任就甩掉了吗？
+
+lines:
+  - {id: GF01_01, cap: "2026年11月，生态环境部就一般工业固废监管的实施意见，公开征求意见。", keys: [征求意见], pause: 0.4}
+  - {id: GF01_02, cap: "目前还是征求意见稿，正式文件以最终印发为准。", keys: [最终印发为准], pause: 0.5}
+  - {id: GF01_03, cap: "文件按「防、疏、管」的思路，从七个方面提出监管措施。", keys: [防、疏、管, 七个方面], pause: 0.4}
+  - {id: GF01_04, cap: "排在最前面的两条：严防转移风险，严防填埋风险。", keys: [转移风险, 填埋风险], pause: 0.5}
+  - {id: GF01_05, cap: "编制说明点出两个病根：产废单位责任不落实，大宗低值固废销路不畅。", keys: [两个病根], pause: 0.4}
+  - {id: GF01_06, cap: "在行业解读里，最大的变化是：监管从现场抽查，转向数据核验、全程留痕。", keys: [数据核验, 全程留痕], pause: 0.5}
+  - {id: GF01_07, cap: "产废单位不能只记产量，固废最后去了哪，要拿得出完整证据。", keys: [完整证据], pause: 0.5}
+  - {id: GF01_08, cap: "接下来几集，沿着转移、填埋、消纳、数据四条线，拆开来看。", keys: [四条线], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 5424850, in: 5}}
+  - {at: GF01_01, clip: {px: 7710493, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF01_02, clip: {px: 8478946, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF01_03, clip: {px: 34788652, in: 2}, dim: 0.38, blur: 2}
+  - {at: GF01_04, clip: {px: 18749847, in: 10}, dim: 0.38, blur: 2}
+  - {at: GF01_05, clip: {px: 12159173, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF01_06, clip: {px: 34645116, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF01_07, clip: {px: 6560557, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF01_08, clip: {px: 4454069, in: 20}, dim: 0.38, blur: 2}
+end: {clip: {px: 29121384, in: 1}}
+
+cards:
+  - {kind: hook, from: 0, to: [GF01_01, 0.25], num: "01", kicker: "政策速读 · 01", title: "一般工业固废\n监管要*换打法*了？", line: "征求意见稿解读"}
+  - {kind: quote, from: [GF01_01, 0.3], to: GF01_01, at: [GF01_01, 0.75], label: "征求意见稿", y: 400,
+     text: "《关于加强一般工业固体废物\n污染防治监管的*实施意见*》", src: "生态环境部 · 2026年11月公开征求意见"}
+  - {kind: tag, from: [GF01_02, 0.1], to: GF01_02, text: "*征求意见稿*", sub: "正式文件以最终印发为准", y: 440}
+  - {kind: tiles, from: GF01_03, to: GF01_03, at: [GF01_03, 0.6], y: 470, sub: "从*七个方面*提出监管措施",
+     items: [{text: "防", at: [GF01_03, 0.12]}, {text: "疏", at: [GF01_03, 0.2]}, {text: "管", at: [GF01_03, 0.28]}]}
+  - {kind: points, from: GF01_04, to: GF01_04, title: "排在最前面的*两条*", y: 450, rowH: 140,
+     items: [{num: "1", text: "严防*转移*风险", at: [GF01_04, 0.45]}, {num: "2", text: "严防*填埋*风险", at: [GF01_04, 0.75]}]}
+  - {kind: tiles, from: GF01_05, to: GF01_05, title: "编制说明里的*两个病根*", y: 420,
+     items: [{text: "责任", sub: "产废单位主体责任不落实", at: [GF01_05, 0.45]}, {text: "销路", sub: "大宗低值固废销路不畅", at: [GF01_05, 0.75]}]}
+  - {kind: compare, from: GF01_06, to: GF01_06, y: 470, rowH: 130, at: [[GF01_06, 0.5], [GF01_06, 0.8]],
+     left: {title: "过去", tone: plain, items: ["现场抽查"]}, right: {title: "趋势", tone: g, items: ["数据核验", "全程留痕"]}}
+  - {kind: tag, from: [GF01_07, 0.1], to: GF01_07, text: "不只记产量 · *去向要有证据*", y: 440}
+  - {kind: tiles, from: GF01_08, to: "GF01_08+0.3", at: [GF01_08, 0.75], y: 470, sub: "*四条线*，拆开来看",
+     items: [{text: "转移", at: [GF01_08, 0.3]}, {text: "填埋", at: [GF01_08, 0.4]}, {text: "消纳", at: [GF01_08, 0.5]}, {text: "数据", at: [GF01_08, 0.6]}]}
+  - {kind: note, from: [GF01_01, 0.3], to: "GF01_08+0.3", text: "依据生态环境部征求意见稿 · 以正式文件为准 · 仅供参考"}

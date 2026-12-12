@@ -1,0 +1,50 @@
+# 硫磷工程 · 行业观察 第06集：设计加施工，凭什么接得住海外大单？
+# 配音：配音_硫磷工程（男10号，VoxCPM2），见那里的 说明.md。资料来源：马后炮化工；不点名任何公司。
+title: 设计加施工，凭什么接得住海外大单？
+ep: 6
+series: 硫磷工程 · 行业观察 06
+audio_dir: ../../配音_硫磷工程
+spoken: ../../配音_硫磷工程/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 499582_technology_bombinsound.mp3, start: 0, open_db: -9, duck_db: -20}
+lead: 2.4
+end_card: 5.0
+next: 海外大项目，供应商要过几道门槛？
+
+lines:
+  - {id: LS06_01, cap: "2009年，两条脉络重组，法人主体延续设计院一脉，底色是设计为先导。", keys: [设计为先导], pause: 0.4}
+  - {id: LS06_02, cap: "重组塑造了三大业务：工艺包技术开发、EPC总承包、特种工程施工。", keys: [三大业务], pause: 0.4}
+  - {id: LS06_03, cap: "它同时拿到工艺包研发和重型现场交付两张牌，这是承接海外高端总包的前提。", keys: [两张牌], pause: 0.6}
+  - {id: LS06_04, cap: "出海要拆开看：2005年进入沙特承接工程，2010年才进入当地国家石油公司的供应商体系。", keys: [供应商体系], pause: 0.4}
+  - {id: LS06_05, cap: "从进场施工到进入体系，隔了五年。海外真正的门槛，往往是业主准入。", keys: [业主准入], pause: 0.6}
+  - {id: LS06_06, cap: "公开信息显示，2010年以来，双方累计签订项目合同32个。", keys: [32个], pause: 0.4}
+  - {id: LS06_07, cap: "2023年拿下的一个罐区包EPC，合同额约7.2亿美元。", keys: [约7.2亿美元], pause: 0.6}
+  - {id: LS06_08, cap: "海外项目，相当于用最高标准，把整套技术、质量和管理体系筛了一遍。", keys: [最高标准], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 17516652, in: 1}}
+  - {at: LS06_01, clip: {px: 6615508, in: 1}, dim: 0.35, blur: 2}
+  - {at: LS06_02, clip: {px: 34716349, in: 1}, dim: 0.45, blur: 4}
+  - {at: LS06_03, clip: {px: 10294767, in: 3}, dim: 0.35, blur: 2}
+  - {at: LS06_04, clip: {px: 33379656, in: 1}, dim: 0.45, blur: 4}
+  - {at: [LS06_04, 0.5], clip: {px: 36619093, in: 1}, dim: 0.45, blur: 4}
+  - {at: LS06_05, clip: {px: 34508126, in: 1}, dim: 0.35, blur: 2}
+  - {at: LS06_06, clip: {px: 33682123, in: 1}, dim: 0.45, blur: 4}
+  - {at: LS06_07, clip: {px: 33682128, in: 1}, dim: 0.45, blur: 4}
+  - {at: LS06_08, clip: {px: 10590044, in: 1}, dim: 0.35, blur: 2}
+end: {clip: {px: 10386895, in: 2}}
+
+cards:
+  - {kind: hook, from: 0, to: [LS06_01, 0.25], kicker: "硫磷工程 · 06", title: "设计加施工\n凭什么接得住\n*海外大单*？", line: "行业观察"}
+  - {kind: tag, from: [LS06_01, 0.3], to: LS06_01, text: "2009 重组 · *设计为先导*", y: 400}
+  - {kind: points, from: LS06_02, to: "LS06_02+0.3", title: "*三大*业务", y: 430, rowH: 130,
+     items: [{num: "1", text: "工艺包技术开发", at: [LS06_02, 0.35]}, {num: "2", text: "EPC 总承包", at: [LS06_02, 0.6]}, {num: "3", text: "特种工程施工", at: [LS06_02, 0.8]}]}
+  - {kind: tag, from: [LS06_03, 0.2], to: LS06_03, text: "工艺包研发 + *重型现场交付*", sub: "承接海外高端总包的前提", y: 400}
+  - {kind: points, from: LS06_04, to: "LS06_04+0.3", title: "出海*两步*", y: 430, rowH: 130,
+     items: [{num: "1", text: "2005 · 进入沙特承接工程", at: [LS06_04, 0.25]}, {num: "2", text: "2010 · 进入业主供应商体系", at: [LS06_04, 0.65]}]}
+  - {kind: tag, from: [LS06_05, 0.2], to: LS06_05, text: "真正的门槛 · *业主准入*", sub: "从进场到进体系，隔了五年", y: 400}
+  - {kind: stats, from: LS06_06, to: "LS06_07+0.3", y: 520, rowH: 230,
+     items: [{value: 32, suffix: "个", label: "2010年以来累计项目合同", at: [LS06_06, 0.4]}, {value: "约7.2", suffix: "亿美元", count: false, label: "2023年 · 罐区包EPC", at: [LS06_07, 0.4]}]}
+  - {kind: tag, from: [LS06_08, 0.2], to: LS06_08, text: "海外项目 · *最高标准筛一遍*", y: 400}
+  - {kind: note, from: [LS06_01, 0.3], to: "LS06_08+0.3", text: "资料来源：马后炮化工 · 案例数据来自公开资料"}

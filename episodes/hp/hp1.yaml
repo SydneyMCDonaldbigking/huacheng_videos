@@ -1,0 +1,55 @@
+# 环评固废 · 避坑速读 第01集：环评里的固废章节，为什么总被「翻旧账」？
+# 配音：配音_环评固废（男10号，VoxCPM2），见那里的 说明.md。资料和核对见 画城_环评固废_7集计划与配音稿.md。
+title: 环评里的固废章节，为什么总被「翻旧账」？
+ep: 1
+series: 环评固废 · 避坑速读 01
+style: audit
+audio_dir: ../../配音_环评固废
+spoken: ../../配音_环评固废/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../gf/素材清单_A.txt, ../gf/素材清单_B.txt, ../qt/素材清单_A.txt, ../qt/素材清单_B.txt, ../ls/素材清单_A.txt, ../ls/素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 632759_tutorial_explainer_atlasaudio.mp3, start: 80, open_db: -10, duck_db: -21}
+lead: 2.4
+end_card: 5.0
+next: 环评的固废章节，到底要写哪些？
+
+lines:
+  - {id: HP01_01, cap: "不少企业拿到环评批复，报告就锁进柜子，直到检查找上门才翻出来。", keys: [环评批复], pause: 0.4}
+  - {id: HP01_02, cap: "有业内文章提醒：环评里的固废章节，恰恰最容易被「翻旧账」。", keys: [固废章节], pause: 0.5}
+  - {id: HP01_03, cap: "因为贮存设施、排污许可、管理台账、利用处置，都要回到环评里的承诺。", keys: [环评里的承诺], pause: 0.4}
+  - {id: HP01_04, cap: "生态环境部的指南征求意见稿也写明：环评的预测分析，是日后判定固废属性的参考。", keys: [判定固废属性], pause: 0.5}
+  - {id: HP01_05, cap: "拟建的贮存、利用、处置设施，环保标准要在环评里写明，用来指导设计和施工。", keys: [指导设计和施工], pause: 0.4}
+  - {id: HP01_06, cap: "2026年11月的实施意见征求意见稿，也要求环评详细分析固废的种类、数量。", keys: [种类、数量], pause: 0.5}
+  - {id: HP01_07, cap: "源头写错、写漏、写虚，后面每一个环节都会跟着跑偏。", keys: [跑偏], pause: 0.4}
+  - {id: HP01_08, cap: "这个系列，先看固废章节该写什么，再拆四个最常见的坑。", keys: [四个最常见的坑], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 30117908, in: 2}}
+  - {at: HP01_01, clip: {px: 7062984, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP01_02, clip: {px: 8371852, in: 3}, dim: 0.38, blur: 2}
+  - {at: HP01_03, clip: {px: 37208833, in: 0.5}, dim: 0.38, blur: 2}
+  - {at: HP01_04, clip: {px: 29702573, in: 3}, dim: 0.38, blur: 2}
+  - {at: HP01_05, clip: {px: 33893523, in: 5}, dim: 0.38, blur: 2}
+  - {at: HP01_06, clip: {px: 6964247, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP01_07, clip: {px: 30117913, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP01_08, clip: {px: 39199049, in: 1}, dim: 0.38, blur: 2}
+end: {clip: {px: 30914510, in: 2}}
+
+cards:
+  - {kind: hook, from: 0, to: [HP01_01, 0.25], num: "01", kicker: "避坑速读 · 01", title: "环评里的固废章节\n为什么总被*翻旧账*？", line: "从源头说起"}
+  - {kind: tag, from: [HP01_01, 0.3], to: HP01_01, text: "拿到批复 → *束之高阁*", y: 440}
+  - {kind: quote, from: HP01_02, to: HP01_02, at: [HP01_02, 0.6], label: "业内提醒", y: 420,
+     text: "环评里的固废章节\n恰恰最容易被*翻旧账*", src: "业内文章观点"}
+  - {kind: check, from: HP01_03, to: HP01_03, title: "都要回到*环评承诺*", y: 400,
+     items: [{text: "贮存设施", at: [HP01_03, 0.1]}, {text: "排污许可", at: [HP01_03, 0.22]}, {text: "管理台账", at: [HP01_03, 0.34]}, {text: "利用处置", at: [HP01_03, 0.46]}]}
+  - {kind: quote, from: HP01_04, to: HP01_04, at: [HP01_04, 0.65], label: "指南征求意见稿", y: 400,
+     text: "环境影响评价文件预测分析内容\n作为判定项目建成投运后产生的\n*固体废物属性的参考*", src: "一般工业固体废物规范化环境管理指南 · 一、6"}
+  - {kind: tiles, from: HP01_05, to: HP01_05, at: [HP01_05, 0.6], y: 460, sub: "环保标准写进环评 · *指导设计和施工*",
+     items: [{text: "贮存", at: [HP01_05, 0.1]}, {text: "利用", at: [HP01_05, 0.18]}, {text: "处置", at: [HP01_05, 0.26]}]}
+  - {kind: quote, from: HP01_06, to: HP01_06, at: [HP01_06, 0.75], label: "2026年11月 征求意见稿", y: 420,
+     text: "建设项目应依法执行生态环境影响评价\n制度，详细分析产生的一般工业固体\n废物*种类、数量*", src: "实施意见（征求意见稿）· 一（二）"}
+  - {kind: tiles, from: HP01_07, to: HP01_07, at: [HP01_07, 0.6], y: 460, sub: "后面每个环节 · *跟着跑偏*",
+     items: [{text: "错", sub: "写错", at: [HP01_07, 0.1]}, {text: "漏", sub: "写漏", at: [HP01_07, 0.2]}, {text: "虚", sub: "写虚", at: [HP01_07, 0.3]}]}
+  - {kind: steps, from: HP01_08, to: "HP01_08+0.3", title: "这个*系列*", y: 400, rowH: 124,
+     items: [{k: "第 2 集", text: "固废章节该写什么", at: [HP01_08, 0.15]}, {k: "第 3～6 集", text: "*四个*常见的坑", at: [HP01_08, 0.55]}, {k: "第 7 集", text: "环评承诺 = 军令状", at: [HP01_08, 0.8]}]}
+  - {kind: note, from: [HP01_01, 0.3], to: "HP01_08+0.3", text: "依据生态环境部征求意见稿 · 以正式文件为准 · 仅供参考"}

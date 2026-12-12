@@ -1,0 +1,47 @@
+# 球团粘结剂 · 行业方案 第02集：膨润土用了这么多年，问题出在哪？
+# 配音：配音_球团粘结剂（男10号，VoxCPM2），见那里的 说明.md。资料：粘结剂企业官网的技改案例；不点名任何公司。
+title: 膨润土用了这么多年，问题出在哪？
+ep: 2
+series: 球团粘结剂 · 行业方案 02
+audio_dir: ../../配音_球团粘结剂
+spoken: ../../配音_球团粘结剂/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../ls/素材清单_A.txt, ../ls/素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 499582_technology_bombinsound.mp3, start: 0, open_db: -9, duck_db: -20}
+lead: 2.4
+end_card: 5.0
+next: 不改设备、不停产，技改怎么落地？
+
+lines:
+  - {id: QT02_01, cap: "膨润土是球团最常用的粘结辅料，但它的短板越来越明显。", keys: [短板], pause: 0.6}
+  - {id: QT02_02, cap: "第一，添加比例普遍偏高，资源利用率低，一直推高球团工序的成本。", keys: [添加比例], pause: 0.4}
+  - {id: QT02_03, cap: "第二，硅、铝这类脉石杂质含量高，掺得越多，铁品位被稀释得越多。", keys: [脉石杂质], pause: 0.4}
+  - {id: QT02_04, cap: "第三，球团的孔隙结构和还原性能一般，容易推高高炉焦比和燃料比。", keys: [焦比], pause: 0.3}
+  - {id: QT02_05, cap: "结果是冶炼能耗更高，排渣负荷也更重。", keys: [排渣负荷], pause: 0.4}
+  - {id: QT02_06, cap: "第四，生球成型不够稳，焙烧后的强度波动大。", keys: [强度波动], pause: 0.3}
+  - {id: QT02_07, cap: "转运、上料时容易出粉、爆球，返矿率升高，还会影响高炉料柱的透气性。", keys: [返矿率], pause: 0.6}
+  - {id: QT02_08, cap: "四个痛点，指向同一个问题：粘结辅料本身，需要升级。", keys: [需要升级], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 8667846, in: 1}}
+  - {at: QT02_01, clip: {px: 32245122, in: 1}, dim: 0.35, blur: 2}
+  - {at: QT02_02, clip: {px: 6618020, in: 1}, dim: 0.45, blur: 4}
+  - {at: QT02_03, clip: {px: 6618330, in: 1}, dim: 0.45, blur: 4}
+  - {at: QT02_04, clip: {px: 5121743, in: 1}, dim: 0.45, blur: 4}
+  - {at: QT02_05, clip: {px: 5121701, in: 1}, dim: 0.45, blur: 4}
+  - {at: QT02_06, clip: {px: 32122324, in: 1}, dim: 0.45, blur: 4}
+  - {at: QT02_07, clip: {px: 40615766, in: 1}, dim: 0.45, blur: 4}
+  - {at: [QT02_07, 0.5], clip: {px: 6618028, in: 1}, dim: 0.45, blur: 4}
+  - {at: QT02_08, clip: {px: 30911580, in: 1}, dim: 0.35, blur: 2}
+end: {clip: {px: 9792408, in: 1}}
+
+cards:
+  - {kind: hook, from: 0, to: [QT02_01, 0.25], kicker: "球团粘结剂 · 02", title: "膨润土\n用了这么多年\n*问题在哪*？", line: "行业方案"}
+  - {kind: tag, from: [QT02_01, 0.3], to: QT02_01, text: "最常用的粘结辅料 · *短板越来越明显*", y: 400}
+  - {kind: quad, from: QT02_02, to: "QT02_07+0.3", title: "膨润土的*四大痛点*", y: 400, ch: 250,
+     items: [{label: "一 · 用量", value: "掺量高", sub: "推高球团工序成本", at: [QT02_02, 0.15]},
+             {label: "二 · 杂质", value: "稀释品位", sub: "硅、铝脉石含量高", at: [QT02_03, 0.15]},
+             {label: "三 · 冶金性能", value: "焦比偏高", sub: "能耗高 · 排渣负荷重", at: [QT02_04, 0.15]},
+             {label: "四 · 成型", value: "出粉爆球", sub: "强度波动 · 返矿率升高", at: [QT02_06, 0.15]}]}
+  - {kind: tag, from: [QT02_08, 0.2], to: QT02_08, text: "粘结辅料本身 · *需要升级*", y: 400}
+  - {kind: note, from: [QT02_01, 0.3], to: "QT02_08+0.3", text: "资料来源：行业公开资料"}

@@ -1,0 +1,55 @@
+# 环评固废 · 避坑速读 第02集：环评的固废章节，到底要写哪些？
+# 配音：配音_环评固废（男10号，VoxCPM2），见那里的 说明.md。资料和核对见 画城_环评固废_7集计划与配音稿.md。
+title: 环评的固废章节，到底要写哪些？
+ep: 2
+series: 环评固废 · 避坑速读 02
+style: audit
+audio_dir: ../../配音_环评固废
+spoken: ../../配音_环评固废/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../gf/素材清单_A.txt, ../gf/素材清单_B.txt, ../qt/素材清单_A.txt, ../qt/素材清单_B.txt, ../ls/素材清单_A.txt, ../ls/素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 613530_presentation_corporate_atlasaudio.mp3, start: 16, open_db: -14, duck_db: -25}
+lead: 2.4
+end_card: 5.0
+next: 可能是危废，却写成一般固废？
+
+lines:
+  - {id: HP02_01, cap: "按指南征求意见稿，编报告书、报告表的项目，环评要写明一般工业固废的九项信息。", keys: [九项信息], pause: 0.5}
+  - {id: HP02_02, cap: "先是「从哪来」：产生环节、种类、名称、物理性状。", keys: [从哪来], pause: 0.4}
+  - {id: HP02_03, cap: "再是「有多少」「怎么存」：年度产生量，贮存方式。", keys: [年度产生量], pause: 0.4}
+  - {id: HP02_04, cap: "最后是「去哪了」：利用方式和去向、利用或处置量，以及环境管理要求。", keys: [去哪了], pause: 0.5}
+  - {id: HP02_05, cap: "产生环节要写具体：不是一句「生产中产生一般固废」，而是哪道工序、产生什么。", keys: [哪道工序], pause: 0.4}
+  - {id: HP02_06, cap: "比如熔炼工序产生炉渣，除尘系统产生除尘灰。", keys: [炉渣, 除尘灰], pause: 0.5}
+  - {id: HP02_07, cap: "只填环境影响登记表的项目，也要写明固废种类和最终流向。", keys: [最终流向], pause: 0.4}
+  - {id: HP02_08, cap: "拟建贮存场、填埋场的，还要对照GB 18599，在环评里分析合规建设的可行性。", keys: [GB 18599], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 6100897, in: 2}}
+  - {at: HP02_01, clip: {px: 7841639, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP02_02, clip: {px: 5121742, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP02_03, clip: {px: 32268491, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP02_04, clip: {px: 29702750, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP02_05, clip: {px: 5846302, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP02_06, clip: {px: 35069263, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP02_07, clip: {px: 31007195, in: 2}, dim: 0.38, blur: 2}
+  - {at: HP02_08, clip: {px: 5441302, in: 1}, dim: 0.38, blur: 2}
+end: {clip: {px: 35025189, in: 3}}
+
+cards:
+  - {kind: hook, from: 0, to: [HP02_01, 0.25], num: "02", kicker: "避坑速读 · 02", title: "环评的固废章节\n到底要*写哪些*？", line: "九项信息"}
+  - {kind: tag, from: [HP02_01, 0.3], to: HP02_01, text: "报告书 · 报告表 → *九项信息*", sub: "指南征求意见稿 · 一、1", y: 440}
+  - {kind: check, from: HP02_02, to: HP02_02, title: "*从哪来*", y: 400,
+     items: [{text: "产生环节", at: [HP02_02, 0.35]}, {text: "种类", at: [HP02_02, 0.55]}, {text: "名称", at: [HP02_02, 0.67]}, {text: "物理性状", at: [HP02_02, 0.8]}]}
+  - {kind: tiles, from: HP02_03, to: HP02_03, at: [HP02_03, 0.2], y: 460,
+     items: [{text: "有多少", sub: "年度产生量", at: [HP02_03, 0.5]}, {text: "怎么存", sub: "贮存方式", at: [HP02_03, 0.75]}]}
+  - {kind: check, from: HP02_04, to: HP02_04, title: "*去哪了*", y: 420,
+     items: [{text: "利用方式和去向", at: [HP02_04, 0.3]}, {text: "利用或处置量", at: [HP02_04, 0.55]}, {text: "环境管理要求", at: [HP02_04, 0.8]}]}
+  - {kind: myth, from: HP02_05, to: HP02_05, at: [HP02_05, 0.6], y: 400, mythLabel: "太笼统", factLabel: "要具体",
+     myth: "生产过程中\n产生一般固废", fact: "哪道工序\n*产生什么*"}
+  - {kind: tiles, from: HP02_06, to: HP02_06, at: [HP02_06, 0.2], y: 460, sub: "产生环节 · *写到工序*",
+     items: [{text: "炉渣", sub: "熔炼工序", at: [HP02_06, 0.3]}, {text: "除尘灰", sub: "除尘系统", at: [HP02_06, 0.75]}]}
+  - {kind: check, from: HP02_07, to: HP02_07, title: "登记表：写明*最终流向*", y: 400,
+     items: [{text: "自行利用", at: [HP02_07, 0.7]}, {text: "委托利用", at: [HP02_07, 0.76]}, {text: "自行处置", at: [HP02_07, 0.82]}, {text: "委托处置", at: [HP02_07, 0.88]}]}
+  - {kind: quote, from: HP02_08, to: "HP02_08+0.3", at: [HP02_08, 0.7], label: "指南征求意见稿", y: 400,
+     text: "对照《一般工业固体废物贮存和\n填埋污染控制标准》（GB18599），\n在环境影响评价文件中分析\n*合规建设设施的可行性*", src: "一般工业固体废物规范化环境管理指南 · 一、5"}
+  - {kind: note, from: [HP02_01, 0.3], to: "HP02_08+0.3", text: "依据生态环境部征求意见稿 · 以正式文件为准 · 仅供参考"}

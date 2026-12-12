@@ -1,0 +1,49 @@
+# 低硫铜钴矿焙烧 · 行业观察 第05集：富氧浓度，凭什么是技术核心？
+# 配音：配音_低硫铜钴矿（男10号，VoxCPM2），见那里的 说明.md。
+title: 富氧浓度，凭什么是技术核心？
+ep: 5
+series: 低硫铜钴矿焙烧 · 行业观察 05
+audio_dir: ../../配音_低硫铜钴矿
+spoken: ../../配音_低硫铜钴矿/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt]
+music_dir: ../../music
+music: {file: 499582_technology_bombinsound.mp3, start: 0, open_db: -9, duck_db: -20}
+lead: 2.4
+end_card: 5.0
+next: 热量和烟气，怎么都用起来？
+
+lines:
+  - {id: TG05_01, cap: "富氧强化悬浮焙烧的第二层，也是整套技术的核心：控温度、控气氛。", keys: [控温度, 控气氛], pause: 0.6}
+  - {id: TG05_02, cap: "传统焙烧炉的温度和氧化气氛，基本被入炉矿石的硫含量牵着走。", keys: [牵着走], pause: 0.4}
+  - {id: TG05_03, cap: "富氧焙烧则可以通过调整富氧浓度，主动调控炉内的氧化气氛和温度分布。", keys: [主动调控], pause: 0.4}
+  - {id: TG05_04, cap: "富氧环境能加快硫的氧化反应速度。", keys: [加快], pause: 0.4}
+  - {id: TG05_05, cap: "即使入炉矿石硫品位偏低，也能维持足够的反应强度。", keys: [反应强度], pause: 0.6}
+  - {id: TG05_06, cap: "气氛控制得准，铜钴矿物就能按预期方向转化。", keys: [预期方向], pause: 0.4}
+  - {id: TG05_07, cap: "氧化反应和硫酸化反应有选择地进行，避免过度焙烧把钴的浸出率拖下来。", keys: [有选择地进行, 过度焙烧], pause: 0.4}
+  - {id: TG05_08, cap: "从被动跟着矿石走，到主动调控炉况，这是富氧焙烧最关键的一步。", keys: [主动调控炉况], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 5846316, in: 1}}
+  - {at: TG05_01, clip: {px: 18330604, in: 1}, dim: 0.35, blur: 2}
+  - {at: TG05_02, clip: {px: 9667285, in: 1}, dim: 0.45, blur: 4}
+  - {at: [TG05_03, 0.5], clip: {px: 31025174, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG05_04, clip: {px: 34270976, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG05_05, clip: {px: 10672536, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG05_06, clip: {px: 8326609, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG05_07, clip: {px: 5201915, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG05_08, clip: {px: 38779095, in: 1}, dim: 0.35, blur: 2}
+end: {clip: {px: 30598870, in: 1}}
+
+cards:
+  - {kind: hook, from: 0, to: [TG05_01, 0.25], kicker: "铜钴焙烧 · 05", title: "富氧浓度\n凭什么是\n*技术核心*？", line: "行业观察"}
+  - {kind: tag, from: [TG05_01, 0.35], to: TG05_01, text: "第二层：*控温度 · 控气氛*", y: 400}
+  - {kind: compare, from: TG05_02, to: "TG05_03+0.3", y: 420, rowH: 130, at: [[TG05_02, 0.4], [TG05_03, 0.4]],
+     left: {title: "传统焙烧", tone: bad, items: ["炉况随硫含量走", "被动"]}, right: {title: "富氧焙烧", tone: g, items: ["调富氧浓度", "*主动调控*"]}}
+  - {kind: points, from: TG05_04, to: "TG05_05+0.5", title: "富氧带来*什么*", y: 430, rowH: 130,
+     items: [{num: "1", text: "硫氧化更快", at: [TG05_04, 0.3]}, {num: "2", text: "低硫也能保反应强度", at: [TG05_05, 0.3]}]}
+  - {kind: flow, from: TG05_06, to: "TG05_07+0.5", title: "*定向*物相转化", y: 380, h: 760,
+     nodes: [{id: a, text: "精准控气氛", x: 486, y: 150, tone: in, at: [TG05_06, 0.1]}, {id: b, text: "氧化反应", x: 270, y: 390, at: [TG05_07, 0.1]},
+             {id: c, text: "硫酸化反应", x: 702, y: 390, at: [TG05_07, 0.25]}, {id: d, text: "避免过度焙烧", x: 486, y: 630, tone: prod, at: [TG05_07, 0.6]}],
+     edges: [[a, b, "有选择"], [a, c, ""], [b, d, ""], [c, d, ""]]}
+  - {kind: tag, from: [TG05_08, 0.3], to: TG05_08, text: "被动 → *主动*", sub: "最关键的一步", y: 400}
+  - {kind: note, from: [TG05_01, 0.3], to: "TG05_08+0.3", text: "内容参考行业公开资料，属行业观点"}

@@ -1,0 +1,48 @@
+# 测试用：style: audit（报告页）的样子，卡片和 brief.yaml 一样。
+# 台词和配音沿用 jz5.yaml。卡片里的文字都是示意。
+title: 报告页风格测试
+ep: 97
+style: audit
+series: 简报风格测试 · 示意
+audio_dir: ../../../work/demo/voice
+footage: ../../../work/demo/footage
+music_dir: ../../../work/demo/music
+music: {file: demo_pad.wav, start: 10, open_db: -9, duck_db: -20}
+next: 下一集的标题写在这里
+
+lines:
+  - {id: JZ05_01, cap: "工地上做决定，环保价值只是一面，另一面是责任边界。", keys: [责任边界], pause: 0.6}
+  - {id: JZ05_02, cap: "用了再生材料，后来出现裂缝、强度波动，或者验收有争议，这个责任算谁的？", keys: [裂缝, 强度波动], pause: 0.7}
+  - {id: JZ05_03, cap: "设计、施工、搅拌站、材料供应商、检测机构，没有明确的标准撑腰，谁都会倾向保守。", keys: [明确的标准], pause: 0.6}
+  - {id: JZ05_04, cap: "目前，再生产品的应用标准、检验方法、使用部位、掺配比例，都还在不断完善。", keys: [应用标准], pause: 0.6}
+  - {id: JZ05_05, cap: "国家和地方都在推进，但落到具体项目上，很多单位还是会问三个问题。", keys: [三个问题], pause: 0.5}
+  - {id: JZ05_06, cap: "能不能用？用到哪里？验收怎么过？", keys: [能不能用], pause: 0.7}
+  - {id: JZ05_07, cap: "这三个问题答不清楚，再生骨料就很难从试点可用，变成常规可用。", keys: [常规可用], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 8964292, in: 1}}
+  - {at: JZ05_01, clip: {px: 8964772, in: 4}, dim: 0.42, blur: 3}
+  - {at: JZ05_02, clip: {px: 7830155, in: 3}, dim: 0.42, blur: 3}
+  - {at: JZ05_03, clip: {px: 8964378, in: 1}, dim: 0.45, blur: 4}
+  - {at: JZ05_04, clip: {px: 30911562, in: 4, x: 0.3}, dim: 0.42, blur: 3}
+  - {at: JZ05_05, clip: {px: 4404097, in: 14}, dim: 0.42, blur: 3}
+  - {at: JZ05_06, clip: {px: 8964792, in: 1}, dim: 0.42, blur: 3}
+  - {at: JZ05_07, clip: {px: 6740074, in: 1, x: 0.72}, dim: 0.42, blur: 3}
+end: {clip: {px: 34271538, in: 2}}
+
+cards:
+  - {kind: hook, from: 0, to: [JZ05_01, 0.25], num: "98", kicker: "政策速读 · 98", title: "再生骨料\n用出问题\n*谁来担责*？", line: "征求意见稿解读"}
+  - {kind: quote, from: [JZ05_01, 0.3], to: JZ05_01, at: [JZ05_01, 0.6], label: "原文摘录", y: 380,
+     text: "对不属于临时性质、缺少后续利用\n去向的堆放场所，*按照填埋场*\n*进行管理*。", src: "征求意见稿 · 第二部分第（五）条"}
+  - {kind: myth, from: JZ05_02, to: JZ05_02, at: [JZ05_02, 0.45], y: 380,
+     myth: "叫「临时贮存场」\n就能长期堆放", fact: "看是否临时、有无去向\n*实质优先于名称*"}
+  - {kind: check, from: JZ05_03, to: JZ05_03, title: "自查*四件事*", y: 400,
+     items: [{text: "流向台账", at: [JZ05_03, 0.1]}, {text: "合作方资质", at: [JZ05_03, 0.3]}, {text: "堆场属性", sub: "临时还是填埋", at: [JZ05_03, 0.5]}, {text: "分类鉴别资料", at: [JZ05_03, 0.7]}]}
+  - {kind: steps, from: JZ05_04, to: JZ05_04, title: "时间线", y: 400,
+     items: [{k: "2026年1月", text: "启动起草", at: [JZ05_04, 0.1]}, {k: "2026年11月", text: "公开征求意见", at: [JZ05_04, 0.35]}, {k: "2027年年底前", text: "完成*第一轮*年度资料提交", at: [JZ05_04, 0.6]}]}
+  - {kind: tiles, from: JZ05_05, to: JZ05_05, y: 520, at: [JZ05_05, 0.7], sub: "从*七个方面*提出监管措施",
+     items: [{text: "防", at: [JZ05_05, 0.15]}, {text: "疏", at: [JZ05_05, 0.3]}, {text: "管", at: [JZ05_05, 0.45]}]}
+  - {kind: tag, from: [JZ05_06, 0.1], to: JZ05_06, text: "能不能用 · *验收怎么过*", sub: "示意文字", y: 420}
+  - {kind: points, from: JZ05_07, to: "JZ05_07+0.3", title: "两大*高风险端口*", y: 430, rowH: 130,
+     items: [{num: "1", text: "严防*转移*风险", at: [JZ05_07, 0.1]}, {num: "2", text: "严防*填埋*风险", at: [JZ05_07, 0.4]}]}
+  - {kind: note, from: [JZ05_01, 0.3], to: "JZ05_07+0.3", text: "依据生态环境部征求意见稿 · 以正式文件为准 · 仅供参考"}

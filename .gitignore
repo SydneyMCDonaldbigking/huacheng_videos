@@ -8,3 +8,6 @@ voice/
 成片*/
 __pycache__/
 *.pyc
+# Grok Bot / R2 的 webhook 和密钥
+render_server.json
+grok_chat.json

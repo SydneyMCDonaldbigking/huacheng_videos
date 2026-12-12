@@ -1,0 +1,47 @@
+# 低硫铜钴矿焙烧 · 行业观察 第01集：刚果（金）铜钴矿，冶炼难在哪？
+# 配音：配音_低硫铜钴矿（男10号，VoxCPM2），见那里的 说明.md。
+title: 刚果（金）铜钴矿，冶炼难在哪？
+ep: 1
+series: 低硫铜钴矿焙烧 · 行业观察 01
+audio_dir: ../../配音_低硫铜钴矿
+spoken: ../../配音_低硫铜钴矿/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt]
+music_dir: ../../music
+music: {file: 499582_technology_bombinsound.mp3, start: 0, open_db: -9, duck_db: -20}
+lead: 2.4
+end_card: 5.0
+next: 硫不够，炉子为什么烧不起来？
+
+lines:
+  - {id: TG01_01, cap: "刚果（金）的铜钴矿带，是全球规模最大的铜钴资源聚集区。", keys: [全球规模最大], pause: 0.4}
+  - {id: TG01_02, cap: "资源虽然丰富，矿石却不好对付：硫品位波动大，杂质成分也复杂多变。", keys: [硫品位波动大, 复杂多变], pause: 0.6}
+  - {id: TG01_03, cap: "这些特点，在冶炼环节集中体现在焙烧这一步。", keys: [], pause: 0.4}
+  - {id: TG01_04, cap: "传统焙烧处理低硫矿物，很难让炉子自己维持反应温度。", keys: [低硫矿物], pause: 0.4}
+  - {id: TG01_05, cap: "热量不够，就得外购燃料补进去，生产成本随之抬升。", keys: [外购燃料, 成本], pause: 0.4}
+  - {id: TG01_06, cap: "同时，焙烧产物里钴的浸出率偏低，资源回收效益也受到制约。", keys: [钴的浸出率偏低], pause: 0.6}
+  - {id: TG01_07, cap: "一头是成本，一头是回收率，低硫铜钴矿的冶炼难题就卡在这里。", keys: [成本, 回收率], pause: 0.4}
+  - {id: TG01_08, cap: "要弄清它为什么难，得先看看炉子里的热量从哪儿来。", keys: [热量], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 35840967, in: 1}}
+  - {at: TG01_01, clip: {px: 35362239, in: 1}, dim: 0.35, blur: 2}
+  - {at: TG01_02, clip: {px: 30911561, in: 1}, dim: 0.45, blur: 4}
+  - {at: [TG01_02, 0.5], clip: {px: 33412692, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG01_03, clip: {px: 29308411, in: 1}}
+  - {at: TG01_04, clip: {px: 5846316, in: 1}, dim: 0.35, blur: 2}
+  - {at: TG01_05, clip: {px: 5121701, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG01_06, clip: {px: 27114647, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG01_07, clip: {px: 8431825, in: 1}, dim: 0.35, blur: 2}
+  - {at: TG01_08, clip: {px: 9667285, in: 1}}
+end: {clip: {px: 17094379, in: 1}}
+
+cards:
+  - {kind: hook, from: 0, to: [TG01_01, 0.25], kicker: "铜钴焙烧 · 01", title: "刚果（金）\n铜钴矿冶炼\n*难在哪*？", line: "行业观察"}
+  - {kind: tag, from: [TG01_01, 0.35], to: TG01_01, text: "全球最大的*铜钴资源*聚集区", y: 400}
+  - {kind: points, from: TG01_02, to: "TG01_02+0.5", title: "矿石*不好对付*", y: 430, rowH: 130,
+     items: [{num: "1", text: "硫品位波动大", at: [TG01_02, 0.45]}, {num: "2", text: "杂质成分复杂多变", at: [TG01_02, 0.72]}]}
+  - {kind: tag, from: [TG01_04, 0.2], to: TG01_04, text: "低硫矿 · *炉温难维持*", y: 400}
+  - {kind: points, from: TG01_05, to: "TG01_06+0.5", title: "传统焙烧*两个痛点*", y: 430, rowH: 130, bad: true,
+     items: [{num: "1", text: "外购燃料", sub: "成本抬升", at: [TG01_05, 0.2]}, {num: "2", text: "钴浸出率偏低", sub: "回收受限", at: [TG01_06, 0.25]}]}
+  - {kind: tag, from: [TG01_07, 0.2], to: TG01_07, text: "一头是*成本* · 一头是*回收率*", y: 400}
+  - {kind: note, from: [TG01_01, 0.3], to: "TG01_08+0.3", text: "内容参考行业公开资料，属行业观点"}

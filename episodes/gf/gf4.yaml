@@ -1,0 +1,53 @@
+# 固废监管 · 政策速读 第04集：叫「贮存场」，就能一直堆吗？
+# 配音：配音_固废监管（男10号，VoxCPM2），见那里的 说明.md。资料：生态环境部 2026 年 11 月的征求意见稿和编制说明。
+title: 叫「贮存场」，就能一直堆吗？
+ep: 4
+style: brief
+series: 固废监管 · 政策速读 04
+audio_dir: ../../配音_固废监管
+spoken: ../../配音_固废监管/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../qt/素材清单_A.txt, ../qt/素材清单_B.txt, ../ls/素材清单_A.txt, ../ls/素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 636586_industrial_percussion_studiokolomna.mp3, start: 16, open_db: -19, duck_db: -30}
+lead: 2.4
+end_card: 5.0
+next: 停用的老渣场，怎么「销号」？
+
+lines:
+  - {id: GF04_01, cap: "生态环境法典要求，最大限度降低固体废物填埋量。", keys: [降低固体废物填埋量], pause: 0.5}
+  - {id: GF04_02, cap: "征求意见稿要求，严格界定贮存场和填埋场的技术边界。", keys: [技术边界], pause: 0.4}
+  - {id: GF04_03, cap: "不属于临时性质、缺少后续利用去向的堆放场所，按填埋场管理。", keys: [按填埋场管理], pause: 0.5}
+  - {id: GF04_04, cap: "目的是防止以贮存场的名义，建设填埋场。", keys: [贮存场的名义], pause: 0.6}
+  - {id: GF04_05, cap: "误区：叫「临时贮存场」，就能长期堆放。正解：看实质，不看名称。", keys: [看实质], pause: 0.6}
+  - {id: GF04_06, cap: "地方生态环境部门要对入场固废监督检查，严禁混入不符合要求的固废。", keys: [严禁混入], pause: 0.4}
+  - {id: GF04_07, cap: "贮存场、填埋场的运营单位，要定期开展环境污染隐患排查。", keys: [隐患排查], pause: 0.5}
+  - {id: GF04_08, cap: "堆场运营方，最好现在就按实质，重新判定自己场地的属性。", keys: [重新判定], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 12159247, in: 1}}
+  - {at: GF04_01, clip: {px: 5441308, in: 2}, dim: 0.38, blur: 2}
+  - {at: GF04_02, clip: {px: 6034122, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF04_03, clip: {px: 12159148, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF04_04, clip: {px: 3186590, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF04_05, clip: {px: 12159369, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF04_06, clip: {px: 29974688, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF04_07, clip: {px: 5424853, in: 20}, dim: 0.38, blur: 2}
+  - {at: GF04_08, clip: {px: 4686755, in: 1}, dim: 0.38, blur: 2}
+end: {clip: {px: 29587930, in: 10}}
+
+cards:
+  - {kind: hook, from: 0, to: [GF04_01, 0.25], num: "04", kicker: "政策速读 · 04", title: "叫「贮存场」\n就能*一直堆*吗？", line: "严防填埋风险"}
+  - {kind: quote, from: [GF04_01, 0.3], to: GF04_01, at: [GF04_01, 0.6], label: "法典要求", y: 420,
+     text: "最大限度降低\n*固体废物填埋量*", src: "《生态环境法典》第四百六十七条（据编制说明）"}
+  - {kind: tiles, from: GF04_02, to: GF04_02, at: [GF04_02, 0.75], y: 450, sub: "严格界定*技术边界*",
+     items: [{text: "贮存场", at: [GF04_02, 0.45]}, {text: "填埋场", at: [GF04_02, 0.6]}]}
+  - {kind: quote, from: GF04_03, to: GF04_03, at: [GF04_03, 0.7], y: 400,
+     text: "对不属于临时性质、缺少后续利用\n去向的一般工业固体废物堆放场所，\n*按照填埋场进行管理*", src: "征求意见稿 · 二（五）"}
+  - {kind: tag, from: [GF04_04, 0.1], to: GF04_04, text: "防止以贮存场名义 · *建设填埋场*", y: 440}
+  - {kind: myth, from: GF04_05, to: GF04_05, at: [GF04_05, 0.52], y: 400, myth: "叫「临时贮存场」\n就能长期堆放", fact: "看是否临时、有无去向\n*实质优先于名称*"}
+  - {kind: points, from: GF04_06, to: GF04_06, title: "入场*监督检查*", y: 450, rowH: 140,
+     items: [{num: "1", text: "依法检查入场固废", at: [GF04_06, 0.3]}, {num: "2", text: "严禁混入*不合要求*的固废", at: [GF04_06, 0.65]}]}
+  - {kind: tag, from: [GF04_07, 0.1], to: GF04_07, text: "运营单位 · *定期隐患排查*", sub: "贮存场、填埋场都要做", y: 440}
+  - {kind: check, from: GF04_08, to: "GF04_08+0.3", title: "堆场运营方*自查*", y: 420,
+     items: [{text: "是不是临时性质", at: [GF04_08, 0.35]}, {text: "有没有后续利用去向", at: [GF04_08, 0.55]}, {text: "重新判定场地属性", at: [GF04_08, 0.8]}]}
+  - {kind: note, from: [GF04_01, 0.3], to: "GF04_08+0.3", text: "依据生态环境部征求意见稿 · 以正式文件为准 · 仅供参考"}

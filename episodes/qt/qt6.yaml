@@ -1,0 +1,55 @@
+# 球团粘结剂 · 行业方案 第06集：铁品位多了0.8个点，靠的是什么？
+# 配音：配音_球团粘结剂（男10号，VoxCPM2），见那里的 说明.md。资料：粘结剂企业官网的技改案例（表 1、表 2）；不点名任何公司。
+title: 铁品位多了0.8个点，靠的是什么？
+ep: 6
+series: 球团粘结剂 · 行业方案 06
+audio_dir: ../../配音_球团粘结剂
+spoken: ../../配音_球团粘结剂/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../ls/素材清单_A.txt, ../ls/素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 499582_technology_bombinsound.mp3, start: 0, open_db: -9, duck_db: -20}
+lead: 2.4
+end_card: 5.0
+next: 球团粘结剂，下一步往哪走？
+
+lines:
+  - {id: QT06_01, cap: "再看化学成分。膨润土组的全铁品位是61.60%。", keys: [61.60%], pause: 0.4}
+  - {id: QT06_02, cap: "换成复合材料后，分别是62.29%和62.42%，高了约0.7和0.8个百分点。", keys: [0.8个百分点], pause: 0.6}
+  - {id: QT06_03, cap: "二氧化硅从5.77%降到5.12%和4.96%。", keys: [二氧化硅], pause: 0.3}
+  - {id: QT06_04, cap: "氧化铝从1.59%降到1.48%和1.40%。脉石少了，品位稀释就轻了。", keys: [脉石少了], pause: 0.6}
+  - {id: QT06_05, cap: "FeO含量也在下降，从0.86%降到0.77%和0.60%。", keys: [FeO], pause: 0.4}
+  - {id: QT06_06, cap: "还原度指数，配方一从56.2提到61.6；配方二是53.2，反而略低。", keys: [反而略低], pause: 0.6}
+  - {id: QT06_07, cap: "硫、磷、锌这几项，变化都很小。", keys: [变化都很小], pause: 0.4}
+  - {id: QT06_08, cap: "品位高一点、杂质少一点，高炉的燃料消耗和排渣压力就能降一点。", keys: [燃料消耗], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 8852698, in: 1}}
+  - {at: QT06_01, clip: {px: 39976023, in: 1}, dim: 0.45, blur: 4}
+  - {at: QT06_02, clip: {px: 39933091, in: 1}, dim: 0.45, blur: 4}
+  - {at: [QT06_02, 0.5], clip: {px: 40615772, in: 1}, dim: 0.45, blur: 4}
+  - {at: QT06_03, clip: {px: 10189092, in: 1}, dim: 0.45, blur: 4}
+  - {at: QT06_04, clip: {px: 4715931, in: 1}, dim: 0.45, blur: 4}
+  - {at: QT06_05, clip: {px: 6791697, in: 1}, dim: 0.45, blur: 4}
+  - {at: QT06_06, clip: {px: 5121753, in: 1}, dim: 0.45, blur: 4}
+  - {at: QT06_07, clip: {px: 33938968, in: 1}, dim: 0.35, blur: 2}
+  - {at: QT06_08, clip: {px: 33938964, in: 1}, dim: 0.35, blur: 2}
+end: {clip: {px: 30899940, in: 1}}
+
+cards:
+  - {kind: hook, from: 0, to: [QT06_01, 0.25], kicker: "球团粘结剂 · 06", title: "铁品位\n多了0.8个点\n*靠什么*？", line: "行业方案"}
+  - {kind: stats, from: [QT06_01, 0.3], to: "QT06_02+0.3", title: "全铁品位 TFe", y: 420, rowH: 220,
+     items: [{value: "61.60", suffix: "%", count: false, label: "传统膨润土 · 2.7%", at: [QT06_01, 0.6]},
+             {value: "62.29", suffix: "%", count: false, label: "配方一 · 1.5%", sub: "高约0.7个百分点", at: [QT06_02, 0.15]},
+             {value: "62.42", suffix: "%", count: false, label: "配方二 · 1.5%", sub: "高约0.8个百分点", at: [QT06_02, 0.35]}]}
+  - {kind: bars, from: QT06_03, to: "QT06_04+0.3", title: "脉石杂质（%）", y: 420, rowH: 200, la: "SiO₂", lb: "Al₂O₃",
+     series: [{label: "传统膨润土 · 2.7%", a: 5.77, b: 1.59, dec: 2, at: [QT06_03, 0.15]}, {label: "配方一 · 1.5%", a: 5.12, b: 1.48, dec: 2, at: [QT06_03, 0.45]},
+              {label: "配方二 · 1.5%", a: 4.96, b: 1.40, dec: 2, at: [QT06_03, 0.7]}]}
+  - {kind: bars, from: QT06_05, to: "QT06_05+0.3", title: "FeO（%）", y: 420, rowH: 210, legend: false,
+     series: [{label: "传统膨润土 · 2.7%", a: 0.86, dec: 2, at: [QT06_05, 0.4]}, {label: "配方一 · 1.5%", a: 0.77, dec: 2, at: [QT06_05, 0.6]},
+              {label: "配方二 · 1.5%", a: 0.60, dec: 2, hi: true, at: [QT06_05, 0.75]}]}
+  - {kind: bars, from: QT06_06, to: "QT06_06+0.3", title: "还原度指数", y: 420, rowH: 210, legend: false,
+     series: [{label: "传统膨润土 · 2.7%", a: 56.2, dec: 1, at: [QT06_06, 0.2]}, {label: "配方一 · 1.5%", a: 61.6, dec: 1, hi: true, at: [QT06_06, 0.3]},
+              {label: "配方二 · 1.5%", a: 53.2, dec: 1, at: [QT06_06, 0.6]}]}
+  - {kind: tag, from: [QT06_07, 0.15], to: QT06_07, text: "硫 · 磷 · 锌 · *变化很小*", y: 400}
+  - {kind: tag, from: [QT06_08, 0.2], to: QT06_08, text: "品位高一点 · *杂质少一点*", sub: "高炉燃料消耗和排渣压力降一点", y: 400}
+  - {kind: note, from: [QT06_01, 0.3], to: "QT06_08+0.3", text: "案例数据来自行业公开资料 · 不同矿源效果存在差异"}

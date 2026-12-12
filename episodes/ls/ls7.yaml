@@ -1,0 +1,49 @@
+# 硫磷工程 · 行业观察 第07集：海外大项目，供应商要过几道门槛？
+# 配音：配音_硫磷工程（男10号，VoxCPM2），见那里的 说明.md。资料来源：马后炮化工；不点名任何公司。
+title: 海外大项目，供应商要过几道门槛？
+ep: 7
+series: 硫磷工程 · 行业观察 07
+audio_dir: ../../配音_硫磷工程
+spoken: ../../配音_硫磷工程/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 499582_technology_bombinsound.mp3, start: 0, open_db: -9, duck_db: -20}
+lead: 2.4
+end_card: 5.0
+
+lines:
+  - {id: LS07_01, cap: "这家公司同时连着国内项目，和海外高端业主的采购通道。", keys: [采购通道], pause: 0.4}
+  - {id: LS07_02, cap: "对供应商来说，这是两个门槛完全不同的市场。", keys: [两个门槛], pause: 0.6}
+  - {id: LS07_03, cap: "基础门槛，是进入集团采购平台的准入，这是参与国内项目的通票。", keys: [通票], pause: 0.4}
+  - {id: LS07_04, cap: "如果目标是海外业主的项目，还要额外满足三件事。", keys: [三件事], pause: 0.4}
+  - {id: LS07_05, cap: "业主的物资准入、第三方检验，以及一整套和国内完全不同的资料体系。", keys: [物资准入, 第三方检验, 资料体系], pause: 0.6}
+  - {id: LS07_06, cap: "前者看你是不是合格供应商，后者看你能不能和国际工程体系对接。", keys: [合格供应商, 国际工程体系], pause: 0.4}
+  - {id: LS07_07, cap: "这也是不少国内企业进得了平台，却很少做进海外业主项目的原因。", keys: [], pause: 0.6}
+  - {id: LS07_08, cap: "回头看，它没有换赛道，而是守着硫磷和硫黄回收，一点点向外延伸。", keys: [没有换赛道], pause: 0.4}
+  - {id: LS07_09, cap: "一项几十年的成熟技术，因为一直没丢手，今天仍然能卖出新市场。", keys: [一直没丢手], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 13681970, in: 1}}
+  - {at: LS07_01, clip: {px: 4778067, in: 1}, dim: 0.35, blur: 2}
+  - {at: LS07_02, clip: {px: 32332169, in: 1}, dim: 0.35, blur: 2}
+  - {at: LS07_03, clip: {px: 8725793, in: 1}, dim: 0.35, blur: 2}
+  - {at: LS07_04, clip: {px: 5846664, in: 1}, dim: 0.45, blur: 4}
+  - {at: [LS07_05, 0.4], clip: {px: 7104084, in: 1}, dim: 0.45, blur: 4}
+  - {at: LS07_06, clip: {px: 11585107, in: 1}, dim: 0.45, blur: 4}
+  - {at: LS07_07, clip: {px: 3977979, in: 1}, dim: 0.45, blur: 4}
+  - {at: LS07_08, clip: {px: 14004541, in: 1}, dim: 0.35, blur: 2}
+  - {at: LS07_09, clip: {px: 37595901, in: 1}, dim: 0.35, blur: 2}
+end: {clip: {px: 35664639, in: 1}}
+
+cards:
+  - {kind: hook, from: 0, to: [LS07_01, 0.25], kicker: "硫磷工程 · 07", title: "海外大项目\n供应商要过\n*几道门槛*？", line: "行业观察"}
+  - {kind: tag, from: [LS07_01, 0.3], to: LS07_01, text: "国内项目 + *海外高端业主*", sub: "两条采购通道", y: 400}
+  - {kind: tag, from: [LS07_02, 0.2], to: LS07_02, text: "两个市场 · *门槛完全不同*", y: 400}
+  - {kind: tag, from: [LS07_03, 0.2], to: LS07_03, text: "基础门槛 · *平台准入*", sub: "参与国内项目的通票", y: 400}
+  - {kind: points, from: LS07_04, to: "LS07_05+0.3", title: "海外业主 · 另加*三件事*", y: 430, rowH: 130,
+     items: [{num: "1", text: "物资准入", at: [LS07_05, 0.1]}, {num: "2", text: "第三方检验", at: [LS07_05, 0.3]}, {num: "3", text: "整套国际资料体系", at: [LS07_05, 0.6]}]}
+  - {kind: compare, from: LS07_06, to: "LS07_07+0.3", y: 420, rowH: 130, at: [[LS07_06, 0.3]],
+     left: {title: "国内", items: ["合格供应商"]}, right: {title: "海外", items: ["*对接国际工程体系*"]}}
+  - {kind: tag, from: [LS07_08, 0.2], to: LS07_08, text: "没换赛道 · *守着硫磷向外延伸*", y: 400}
+  - {kind: tag, from: [LS07_09, 0.2], to: LS07_09, text: "成熟技术 · *一直没丢手*", y: 400}
+  - {kind: note, from: [LS07_01, 0.3], to: "LS07_09+0.3", text: "资料来源：马后炮化工 · 具体规则以招标文件为准"}

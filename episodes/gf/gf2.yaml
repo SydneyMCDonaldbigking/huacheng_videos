@@ -1,0 +1,54 @@
+# 固废监管 · 政策速读 第02集：固废出了厂门，责任就甩掉了吗？
+# 配音：配音_固废监管（男10号，VoxCPM2），见那里的 说明.md。资料：生态环境部 2026 年 11 月的征求意见稿和编制说明。
+title: 固废出了厂门，责任就甩掉了吗？
+ep: 2
+style: brief
+series: 固废监管 · 政策速读 02
+audio_dir: ../../配音_固废监管
+spoken: ../../配音_固废监管/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../qt/素材清单_A.txt, ../qt/素材清单_B.txt, ../ls/素材清单_A.txt, ../ls/素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 614884_financial_news_kulakovka.mp3, start: 40, open_db: -14, duck_db: -25}
+lead: 2.4
+end_card: 5.0
+next: 副产物、退役光伏，算不算固废？
+
+lines:
+  - {id: GF02_01, cap: "梳理典型的非法转移案件，问题常出在源头：台账缺失、记录不实。", keys: [源头], pause: 0.4}
+  - {id: GF02_02, cap: "征求意见稿要求，台账如实记录种类、数量、流向，以及贮存、利用、处置。", keys: [流向], pause: 0.5}
+  - {id: GF02_03, cap: "委托别人运输、利用、处置，要先核实对方的主体资格和技术能力。", keys: [主体资格, 技术能力], pause: 0.4}
+  - {id: GF02_04, cap: "签书面合同，约定污染防治要求，受托方要把运输、利用、处置情况告知产废单位。", keys: [告知产废单位], pause: 0.5}
+  - {id: GF02_05, cap: "付款方式也要防倾倒：比如固废运到利用、处置单位以后，再付运费。", keys: [再付运费], pause: 0.5}
+  - {id: GF02_06, cap: "不得委托没有资格和能力的「中间商」，避免层层转包、去向不明。", keys: [中间商], pause: 0.4}
+  - {id: GF02_07, cap: "打击上，加强行政执法和刑事司法双向衔接，完善跨省执法协作。", keys: [双向衔接], pause: 0.5}
+  - {id: GF02_08, cap: "一句话：委托处置不等于免责，合同、单据、付款，要能对上去向。", keys: [不等于免责], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 31007195, in: 1}}
+  - {at: GF02_01, clip: {px: 9029219, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF02_02, clip: {px: 6326847, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF02_03, clip: {px: 8293014, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF02_04, clip: {px: 7685212, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF02_05, clip: {px: 5981287, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF02_06, clip: {px: 8457857, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF02_07, clip: {px: 6699964, in: 3.5}, dim: 0.38, blur: 2}
+  - {at: GF02_08, clip: {px: 8426047, in: 1}, dim: 0.38, blur: 2}
+end: {clip: {px: 40576330, in: 1}}
+
+cards:
+  - {kind: hook, from: 0, to: [GF02_01, 0.25], num: "02", kicker: "政策速读 · 02", title: "固废出了厂门\n责任就*甩掉*了吗？", line: "严防转移风险"}
+  - {kind: tag, from: [GF02_01, 0.3], to: GF02_01, text: "典型案件 · 问题在*源头*", sub: "台账缺失、记录不实", y: 440}
+  - {kind: check, from: GF02_02, to: GF02_02, title: "台账要记*什么*", y: 400,
+     items: [{text: "种类", at: [GF02_02, 0.38]}, {text: "数量", at: [GF02_02, 0.45]}, {text: "*流向*", at: [GF02_02, 0.53]}, {text: "贮存、利用、处置", at: [GF02_02, 0.75]}]}
+  - {kind: points, from: GF02_03, to: GF02_03, title: "委托之前，先*核实*", y: 450, rowH: 140,
+     items: [{num: "1", text: "主体资格", at: [GF02_03, 0.7]}, {num: "2", text: "技术能力", at: [GF02_03, 0.88]}]}
+  - {kind: quote, from: GF02_04, to: GF02_04, at: [GF02_04, 0.65], y: 400,
+     text: "签订书面合同并约定污染防治要求，\n明确受托方应当将运输、利用、\n处置情况*告知产废单位*", src: "征求意见稿 · 一（一）"}
+  - {kind: steps, from: GF02_05, to: GF02_05, title: "付款方式也要*防倾倒*", y: 420,
+     items: [{k: "先", text: "固废运到利用、处置单位", at: [GF02_05, 0.35]}, {k: "后", text: "*再付运费*", at: [GF02_05, 0.85]}]}
+  - {kind: tag, from: [GF02_06, 0.1], to: GF02_06, text: "不得委托「*中间商*」", sub: "层层转包、去向不明", y: 440}
+  - {kind: tiles, from: GF02_07, to: GF02_07, y: 470,
+     items: [{text: "行刑衔接", sub: "行政执法 + 刑事司法", at: [GF02_07, 0.3]}, {text: "跨省协作", sub: "省际和重点区域执法协作", at: [GF02_07, 0.75]}]}
+  - {kind: check, from: GF02_08, to: "GF02_08+0.3", title: "委托处置*不等于免责*", y: 420,
+     items: [{text: "合同", sub: "约定污染防治要求", at: [GF02_08, 0.5]}, {text: "单据", sub: "运输、处置情况", at: [GF02_08, 0.6]}, {text: "付款", sub: "运到以后再付", at: [GF02_08, 0.7]}]}
+  - {kind: note, from: [GF02_01, 0.3], to: "GF02_08+0.3", text: "依据生态环境部征求意见稿 · 以正式文件为准 · 仅供参考"}

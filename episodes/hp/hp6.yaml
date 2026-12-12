@@ -1,0 +1,54 @@
+# 环评固废 · 避坑速读 第06集：环评说建库房，现场建了吗？
+# 配音：配音_环评固废（男10号，VoxCPM2），见那里的 说明.md。资料和核对见 画城_环评固废_7集计划与配音稿.md。
+title: 环评说建库房，现场建了吗？
+ep: 6
+series: 环评固废 · 避坑速读 06
+style: audit
+audio_dir: ../../配音_环评固废
+spoken: ../../配音_环评固废/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../gf/素材清单_A.txt, ../gf/素材清单_B.txt, ../qt/素材清单_A.txt, ../qt/素材清单_B.txt, ../ls/素材清单_A.txt, ../ls/素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 629772_education_monume.mp3, start: 12, open_db: -12, duck_db: -23}
+lead: 2.4
+end_card: 5.0
+next: 环评的承诺，为什么是「军令状」？
+
+lines:
+  - {id: HP06_01, cap: "第四个坑：贮存设施「缩水」。环评写标准化库房，现场却是简易棚，甚至露天堆着。", keys: [缩水], pause: 0.4}
+  - {id: HP06_02, cap: "指南征求意见稿要求：用库房、包装工具贮存的，要设一般工业固废贮存库。", keys: [贮存库], pause: 0.4}
+  - {id: HP06_03, cap: "贮存库要有雨棚、围堰或围墙，地面硬化或做其他防渗处理。", keys: [防渗处理], pause: 0.4}
+  - {id: HP06_04, cap: "做到防扬散、防流失、防渗漏、防雨淋，不应露天堆放一般工业固废。", keys: [不应露天堆放], pause: 0.5}
+  - {id: HP06_05, cap: "在显著位置张贴环境保护图形标志，注明固废类别。", keys: [图形标志], pause: 0.4}
+  - {id: HP06_06, cap: "分类分区贮存，不得混入生活垃圾和危险废物。", keys: [分类分区], pause: 0.4}
+  - {id: HP06_07, cap: "鼓励在出入口、磅秤等关键节点装视频监控，配智能称重设备。", keys: [视频监控], pause: 0.5}
+  - {id: HP06_08, cap: "环评写的和现场建的对不上，在业内看来，正是验收和检查的重点。", keys: [验收和检查], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 33893660, in: 2}}
+  - {at: HP06_01, clip: {px: 31025267, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP06_02, clip: {px: 37208842, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP06_03, clip: {px: 31458496, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP06_04, clip: {px: 41565432, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP06_05, clip: {px: 4291725, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP06_06, clip: {px: 29702469, in: 3}, dim: 0.38, blur: 2}
+  - {at: HP06_07, clip: {px: 40538289, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP06_08, clip: {px: 34037856, in: 3}, dim: 0.38, blur: 2}
+end: {clip: {px: 3968975, in: 5}}
+
+cards:
+  - {kind: hook, from: 0, to: [HP06_01, 0.25], num: "06", kicker: "避坑速读 · 06", title: "环评说建库房\n现场*建了吗*？", line: "坑四 · 贮存设施"}
+  - {kind: compare, from: [HP06_01, 0.3], to: HP06_01, y: 470, rowH: 130, at: [[HP06_01, 0.55], [HP06_01, 0.8]],
+     left: {title: "环评写的", tone: g, items: ["标准化库房"]}, right: {title: "现场", tone: plain, items: ["简易棚", "露天堆放"]}}
+  - {kind: tag, from: [HP06_02, 0.1], to: HP06_02, text: "库房、包装工具贮存 → 设*贮存库*", sub: "罐、桶、包装袋等", y: 440}
+  - {kind: check, from: HP06_03, to: HP06_03, title: "贮存库*要有*", y: 420,
+     items: [{text: "雨棚", at: [HP06_03, 0.2]}, {text: "围堰或围墙", at: [HP06_03, 0.35]}, {text: "地面硬化或*防渗*", at: [HP06_03, 0.65]}]}
+  - {kind: tiles, from: HP06_04, to: HP06_04, at: [HP06_04, 0.75], y: 460, sub: "不应*露天堆放*",
+     items: [{text: "防扬散", at: [HP06_04, 0.08]}, {text: "防流失", at: [HP06_04, 0.18]}, {text: "防渗漏", at: [HP06_04, 0.28]}, {text: "防雨淋", at: [HP06_04, 0.38]}]}
+  - {kind: tag, from: [HP06_05, 0.1], to: HP06_05, text: "环境保护*图形标志*", sub: "显著位置张贴 · 注明固废类别", y: 440}
+  - {kind: points, from: HP06_06, to: HP06_06, bad: true, title: "分类分区 · *不得混入*", y: 450, rowH: 140,
+     items: [{num: "1", text: "生活垃圾", at: [HP06_06, 0.55]}, {num: "2", text: "危险废物", at: [HP06_06, 0.8]}]}
+  - {kind: check, from: HP06_07, to: HP06_07, title: "鼓励：*关键节点*", y: 420,
+     items: [{text: "视频监控", sub: "出入口、磅秤等", at: [HP06_07, 0.5]}, {text: "智能称重设备", at: [HP06_07, 0.8]}]}
+  - {kind: myth, from: HP06_08, to: "HP06_08+0.3", at: [HP06_08, 0.55], y: 400, mythLabel: "批建不符", factLabel: "业内看来",
+     myth: "环评写一套\n现场建一套", fact: "正是验收和检查的\n*重点*"}
+  - {kind: note, from: [HP06_01, 0.3], to: "HP06_08+0.3", text: "依据生态环境部征求意见稿 · 以正式文件为准 · 仅供参考"}

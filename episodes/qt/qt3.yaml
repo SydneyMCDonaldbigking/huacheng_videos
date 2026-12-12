@@ -1,0 +1,49 @@
+# 球团粘结剂 · 行业方案 第03集：不改设备、不停产，技改怎么落地？
+# 配音：配音_球团粘结剂（男10号，VoxCPM2），见那里的 说明.md。资料：粘结剂企业官网的技改案例；不点名任何公司。
+title: 不改设备、不停产，技改怎么落地？
+ep: 3
+series: 球团粘结剂 · 行业方案 03
+audio_dir: ../../配音_球团粘结剂
+spoken: ../../配音_球团粘结剂/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../ls/素材清单_A.txt, ../ls/素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 499582_technology_bombinsound.mp3, start: 0, open_db: -9, duck_db: -20}
+lead: 2.4
+end_card: 5.0
+next: 2.7%降到1.5%，试验怎么做才算数？
+
+lines:
+  - {id: QT03_01, cap: "这次技改，钢厂先定了四条原则。", keys: [四条原则], pause: 0.6}
+  - {id: QT03_02, cap: "不改设备，不动工艺，低风险落地，不影响正常产能。", keys: [不改设备], pause: 0.8}
+  - {id: QT03_03, cap: "粘结材料不是拿来就用的通用品，而是按这条线的情况定制。", keys: [定制], pause: 0.6}
+  - {id: QT03_04, cap: "要看铁精矿的原料特性、矿源的波动，还有生产线的焙烧工况参数。", keys: [原料特性], pause: 0.8}
+  - {id: QT03_05, cap: "经过多轮工业试验和工况对标，方案才最终定下来。", keys: [多轮工业试验], pause: 0.8}
+  - {id: QT03_06, cap: "复合粘结材料掺1.5%，替代原来2.7%的膨润土。", keys: [1.5%], pause: 0.8}
+  - {id: QT03_07, cap: "整个切换可以在正常生产班次里完成，没有停产风险。", keys: [没有停产风险], pause: 0.8}
+  - {id: QT03_08, cap: "门槛低、风险小、适配性强，这是轻量化技改推得开的关键。", keys: [轻量化技改], pause: 0.6}
+
+shots:
+  - {at: 0, clip: {px: 10040029, in: 1}}
+  - {at: QT03_01, clip: {px: 14453291, in: 1}, dim: 0.45, blur: 4}
+  - {at: QT03_02, clip: {px: 28886877, in: 1}, dim: 0.45, blur: 4}
+  - {at: QT03_03, clip: {px: 27676678, in: 1}, dim: 0.45, blur: 4}
+  - {at: QT03_04, clip: {px: 4198781, in: 1}, dim: 0.45, blur: 4}
+  - {at: QT03_05, clip: {px: 38779103, in: 1}, dim: 0.35, blur: 2}
+  - {at: QT03_06, clip: {px: 32245125, in: 1}, dim: 0.45, blur: 4}
+  - {at: QT03_07, clip: {px: 30900354, in: 1}, dim: 0.35, blur: 2}
+  - {at: QT03_08, clip: {px: 28827687, in: 1}, dim: 0.35, blur: 2}
+end: {clip: {px: 39933091, in: 1}}
+
+cards:
+  - {kind: hook, from: 0, to: [QT03_01, 0.25], kicker: "球团粘结剂 · 03", title: "不改设备\n不停产\n技改*怎么落地*？", line: "行业方案"}
+  - {kind: quad, from: [QT03_01, 0.3], to: "QT03_02+0.3", title: "技改的*四条原则*", y: 400, ch: 230,
+     items: [{label: "设备", value: "不改造", at: [QT03_02, 0.05]}, {label: "核心工艺", value: "不改动", at: [QT03_02, 0.25]},
+             {label: "落地风险", value: "低", at: [QT03_02, 0.5]}, {label: "正常产能", value: "不影响", at: [QT03_02, 0.75]}]}
+  - {kind: points, from: QT03_03, to: "QT03_04+0.3", title: "按这条线*定制*", y: 430, rowH: 130,
+     items: [{num: "1", text: "铁精矿原料特性", at: [QT03_04, 0.1]}, {num: "2", text: "矿源波动", at: [QT03_04, 0.35]}, {num: "3", text: "焙烧工况参数", at: [QT03_04, 0.65]}]}
+  - {kind: tag, from: [QT03_05, 0.2], to: QT03_05, text: "多轮工业试验 · *工况对标*", y: 400}
+  - {kind: compare, from: QT03_06, to: "QT03_06+0.3", y: 420, rowH: 130, at: [[QT03_06, 0.2]],
+     left: {title: "原来", items: ["膨润土 2.7%"]}, right: {title: "现在", items: ["复合粘结材料 1.5%"]}}
+  - {kind: tag, from: [QT03_07, 0.2], to: QT03_07, text: "正常班次里切换 · *不停产*", y: 400}
+  - {kind: tag, from: [QT03_08, 0.2], to: QT03_08, text: "门槛低 · 风险小 · *适配性强*", y: 400}
+  - {kind: note, from: [QT03_01, 0.3], to: "QT03_08+0.3", text: "案例数据来自行业公开资料"}

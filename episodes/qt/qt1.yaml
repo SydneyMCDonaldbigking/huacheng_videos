@@ -1,0 +1,50 @@
+# 球团粘结剂 · 行业方案 第01集：钢厂降本，为什么盯上球团里的一把土？
+# 配音：配音_球团粘结剂（男10号，VoxCPM2），见那里的 说明.md。资料：粘结剂企业官网的技改案例；不点名任何公司。
+title: 钢厂降本，为什么盯上球团里的一把土？
+ep: 1
+series: 球团粘结剂 · 行业方案 01
+audio_dir: ../../配音_球团粘结剂
+spoken: ../../配音_球团粘结剂/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../ls/素材清单_A.txt, ../ls/素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 499582_technology_bombinsound.mp3, start: 0, open_db: -9, duck_db: -20}
+lead: 2.4
+end_card: 5.0
+next: 膨润土用了这么多年，问题出在哪？
+
+lines:
+  - {id: QT01_01, cap: "钢铁行业走向微利、低碳、精细化，降本增效成了钢厂的必答题。", keys: [必答题], pause: 0.4}
+  - {id: QT01_02, cap: "球团矿的品质和辅料单耗，直接影响炼铁成本和高炉冶炼效率。", keys: [辅料单耗], pause: 0.6}
+  - {id: QT01_03, cap: "国内多数球团线，长期用膨润土做粘结剂，把铁精矿粉粘成生球。", keys: [膨润土], pause: 0.4}
+  - {id: QT01_04, cap: "但膨润土掺得多、杂质高，会稀释球团的铁品位。", keys: [稀释], pause: 0.6}
+  - {id: QT01_05, cap: "国内一家钢厂的链篦机-回转窑球团线，做了一次替代试验。", keys: [替代试验], pause: 0.4}
+  - {id: QT01_06, cap: "用1.5%的复合粘结材料，替代原来2.7%的膨润土。", keys: [1.5%, 2.7%], pause: 0.4}
+  - {id: QT01_07, cap: "不改设备、不动核心工艺、不停产，粘结辅料少用了四成多。", keys: [四成多], pause: 0.6}
+  - {id: QT01_08, cap: "接下来几集，把这次技改拆开看：痛点在哪，怎么试，数据怎么说。", keys: [拆开看], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 4198767, in: 1}}
+  - {at: QT01_01, clip: {px: 5121753, in: 1}, dim: 0.35, blur: 2}
+  - {at: QT01_02, clip: {px: 30911577, in: 1}, dim: 0.35, blur: 2}
+  - {at: QT01_03, clip: {px: 39933091, in: 1}, dim: 0.35, blur: 2}
+  - {at: QT01_04, clip: {px: 30911562, in: 1}, dim: 0.35, blur: 2}
+  - {at: QT01_05, clip: {px: 32122315, in: 1, x: 0.6}, dim: 0.35, blur: 2}
+  - {at: QT01_06, clip: {px: 32245124, in: 1}, dim: 0.45, blur: 4}
+  - {at: QT01_07, clip: {px: 31802320, in: 1}, dim: 0.45, blur: 4}
+  - {at: QT01_08, clip: {px: 6473936, in: 1}, dim: 0.45, blur: 4}
+end: {clip: {px: 29308487, in: 1}}
+
+cards:
+  - {kind: hook, from: 0, to: [QT01_01, 0.25], kicker: "球团粘结剂 · 01", title: "钢厂降本\n为什么盯上\n*一把土*？", line: "行业方案"}
+  - {kind: tag, from: [QT01_01, 0.3], to: QT01_01, text: "微利 · 低碳 · *精细化*", sub: "降本增效成了必答题", y: 400}
+  - {kind: tag, from: [QT01_02, 0.2], to: QT01_02, text: "球团品质 · *辅料单耗*", sub: "直接影响炼铁成本和高炉效率", y: 400}
+  - {kind: tag, from: [QT01_03, 0.2], to: QT01_03, text: "膨润土 · 把*铁精矿粉*粘成生球", y: 400}
+  - {kind: tag, from: [QT01_04, 0.2], to: QT01_04, text: "掺得多 · 杂质高 → *稀释铁品位*", y: 400}
+  - {kind: tag, from: [QT01_05, 0.2], to: QT01_05, text: "链篦机-回转窑 · *替代试验*", sub: "国内一家钢厂的球团线", y: 400}
+  - {kind: bars, from: QT01_06, to: "QT01_06+0.3", title: "粘结辅料掺量（%）", y: 420, rowH: 210, legend: false,
+     series: [{label: "传统膨润土", a: 2.7, dec: 1, at: [QT01_06, 0.55]}, {label: "复合粘结材料", a: 1.5, dec: 1, hi: true, at: [QT01_06, 0.15]}]}
+  - {kind: points, from: QT01_07, to: "QT01_07+0.3", title: "辅料少用*四成多*", y: 430, rowH: 130,
+     items: [{num: "1", text: "不改设备", at: [QT01_07, 0.1]}, {num: "2", text: "不动核心工艺", at: [QT01_07, 0.25]}, {num: "3", text: "不停产", at: [QT01_07, 0.45]}]}
+  - {kind: points, from: QT01_08, to: "QT01_08+0.3", title: "拆开看这次*技改*", y: 430, rowH: 130,
+     items: [{num: "1", text: "痛点在哪", at: [QT01_08, 0.45]}, {num: "2", text: "怎么试", at: [QT01_08, 0.65]}, {num: "3", text: "数据怎么说", at: [QT01_08, 0.8]}]}
+  - {kind: note, from: [QT01_01, 0.3], to: "QT01_08+0.3", text: "案例数据来自行业公开资料"}

@@ -1,0 +1,52 @@
+# 球团粘结剂 · 行业方案 第04集：2.7%降到1.5%，试验怎么做才算数？
+# 配音：配音_球团粘结剂（男10号，VoxCPM2），见那里的 说明.md。资料：粘结剂企业官网的技改案例；不点名任何公司。
+title: 2.7%降到1.5%，试验怎么做才算数？
+ep: 4
+series: 球团粘结剂 · 行业方案 04
+audio_dir: ../../配音_球团粘结剂
+spoken: ../../配音_球团粘结剂/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../ls/素材清单_A.txt, ../ls/素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 499582_technology_bombinsound.mp3, start: 0, open_db: -9, duck_db: -20}
+lead: 2.4
+end_card: 5.0
+next: 辅料少用四成，球团强度掉了没有？
+
+lines:
+  - {id: QT04_01, cap: "换辅料，最怕的是数据好看，生产却不稳。", keys: [生产却不稳], pause: 0.6}
+  - {id: QT04_02, cap: "这次做的是工业对比试验，原料、设备、工况全部统一。", keys: [工业对比试验], pause: 0.4}
+  - {id: QT04_03, cap: "一组用2.7%的传统膨润土，另外两组用两款定制复合粘结材料，掺量都是1.5%。", keys: [两款], pause: 0.6}
+  - {id: QT04_04, cap: "对比覆盖四类指标：生球成型、高温焙烧强度、冶金性能、化学成分。", keys: [四类指标], pause: 0.6}
+  - {id: QT04_05, cap: "生球看抗摔：从0.5米高处落下，摔几次才开裂。", keys: [抗摔], pause: 0.4}
+  - {id: QT04_06, cap: "焙烧看抗压：1200℃焙烧以后，一个球能扛住多大的压力。", keys: [抗压], pause: 0.4}
+  - {id: QT04_07, cap: "冶金性能看还原度，化学成分看铁品位和杂质。", keys: [还原度], pause: 0.6}
+  - {id: QT04_08, cap: "这些数据只来自这一条线。矿源和工况不同，效果会有差异。", keys: [效果会有差异], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 37245728, in: 1}}
+  - {at: QT04_01, clip: {px: 6997592, in: 1}, dim: 0.35, blur: 2}
+  - {at: QT04_02, clip: {px: 30911580, in: 1}, dim: 0.35, blur: 2}
+  - {at: QT04_03, clip: {px: 24800209, in: 1}, dim: 0.45, blur: 4}
+  - {at: [QT04_03, 0.5], clip: {px: 32245124, in: 1}, dim: 0.45, blur: 4}
+  - {at: QT04_04, clip: {px: 3191355, in: 1}, dim: 0.45, blur: 4}
+  - {at: QT04_05, clip: {px: 8597293, in: 1}, dim: 0.35, blur: 2}
+  - {at: QT04_06, clip: {px: 6654776, in: 1}, dim: 0.35, blur: 2}
+  - {at: QT04_07, clip: {px: 8540615, in: 1}, dim: 0.35, blur: 2}
+  - {at: QT04_08, clip: {px: 17094405, in: 20}, dim: 0.35, blur: 2}
+end: {clip: {px: 35493063, in: 1}}
+
+cards:
+  - {kind: hook, from: 0, to: [QT04_01, 0.25], kicker: "球团粘结剂 · 04", title: "2.7%降到1.5%\n试验怎么做\n*才算数*？", line: "行业方案"}
+  - {kind: tag, from: [QT04_01, 0.3], to: QT04_01, text: "最怕：*数据好看，生产不稳*", y: 400}
+  - {kind: tag, from: [QT04_02, 0.2], to: QT04_02, text: "*工业*对比试验", sub: "原料 · 设备 · 工况全部统一", y: 400}
+  - {kind: points, from: QT04_03, to: "QT04_03+0.3", title: "三组*对比*", y: 430, rowH: 130,
+     items: [{num: "1", text: "传统膨润土 · 2.7%", at: [QT04_03, 0.1]}, {num: "2", text: "复合材料配方一 · 1.5%", at: [QT04_03, 0.45]},
+             {num: "3", text: "复合材料配方二 · 1.5%", at: [QT04_03, 0.6]}]}
+  - {kind: points, from: QT04_04, to: "QT04_04+0.3", title: "四类*指标*", y: 430, rowH: 130,
+     items: [{num: "1", text: "生球成型", at: [QT04_04, 0.35]}, {num: "2", text: "高温焙烧强度", at: [QT04_04, 0.5]},
+             {num: "3", text: "冶金性能", at: [QT04_04, 0.7]}, {num: "4", text: "化学成分", at: [QT04_04, 0.85]}]}
+  - {kind: tag, from: [QT04_05, 0.15], to: QT04_05, text: "生球 · *抗摔*", sub: "0.5 米落下，摔几次才开裂", y: 400}
+  - {kind: tag, from: [QT04_06, 0.15], to: QT04_06, text: "焙烧 · *抗压*", sub: "1200℃ 焙烧后能扛多大压力", y: 400}
+  - {kind: tag, from: [QT04_07, 0.15], to: QT04_07, text: "还原度 · *铁品位* · 杂质", sub: "冶金性能 + 化学成分", y: 400}
+  - {kind: tag, from: [QT04_08, 0.15], to: QT04_08, text: "数据只来自*这一条线*", sub: "矿源、工况不同，效果有差异", y: 400}
+  - {kind: note, from: [QT04_01, 0.3], to: "QT04_08+0.3", text: "案例数据来自行业公开资料 · 不同矿源效果存在差异"}

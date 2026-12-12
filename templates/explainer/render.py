@@ -72,7 +72,7 @@ def font_faces():
 # ------------------------------------------------------------------ overlay
 
 def overlay_page(project, project_dir: Path, scale, folder: Path):
-    data = {k: project.get(k) for k in ("canvas", "corp", "caps", "cards", "end", "hook_end")}
+    data = {k: project.get(k) for k in ("canvas", "corp", "caps", "cards", "end", "hook_end", "style")}
     data["scale"] = scale
     logo = (project_dir / project["assets"]["logo"]).resolve()
     css = "".join(f'@font-face{{font-family:HC;src:url("{path.resolve().as_uri()}");font-weight:{weight};}}'

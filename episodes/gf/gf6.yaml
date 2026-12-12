@@ -1,0 +1,54 @@
+# 固废监管 · 政策速读 第06集：井下充填、矿坑回填，能随便填吗？
+# 配音：配音_固废监管（男10号，VoxCPM2），见那里的 说明.md。资料：生态环境部 2026 年 11 月的征求意见稿和编制说明。
+title: 井下充填、矿坑回填，能随便填吗？
+ep: 6
+style: brief
+series: 固废监管 · 政策速读 06
+audio_dir: ../../配音_固废监管
+spoken: ../../配音_固废监管/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../qt/素材清单_A.txt, ../qt/素材清单_B.txt, ../ls/素材清单_A.txt, ../ls/素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 610019_background_music_atlasaudio.mp3, start: 20, open_db: -16, duck_db: -27}
+lead: 2.4
+end_card: 5.0
+next: 2027年底前，产废单位要交什么？
+
+lines:
+  - {id: GF06_01, cap: "大宗固废消纳难，一些地方在探索井下充填、矿坑回填、生态修复。", keys: [消纳难], pause: 0.4}
+  - {id: GF06_02, cap: "征求意见稿把它作为规模化消纳利用的渠道，但强调「稳妥有序」。", keys: [稳妥有序], pause: 0.5}
+  - {id: GF06_03, cap: "前提是符合环境质量标准、污染风险管控要求和安全生产要求。", keys: [前提], pause: 0.4}
+  - {id: GF06_04, cap: "还要和生态修复、土地复垦等需求相协调，做好防扬散、防流失、防渗漏。", keys: [防扬散, 防流失, 防渗漏], pause: 0.5}
+  - {id: GF06_05, cap: "地方按「科学论证、制定规范、主动公开、全程监督」的程序推进。", keys: [科学论证], pause: 0.4}
+  - {id: GF06_06, cap: "鼓励用视频监控、车辆定位、卫星遥感、无人机巡查，全过程实时可追溯。", keys: [实时可追溯], pause: 0.5}
+  - {id: GF06_07, cap: "防止混填不符合要求的固废，防止借规模化消纳的名义非法倾倒。", keys: [非法倾倒], pause: 0.6}
+  - {id: GF06_08, cap: "误区：规模化回填就能随便倒。正解：论证、公开、留痕，一样不能少。", keys: [一样不能少], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 5074382, in: 1}}
+  - {at: GF06_01, clip: {px: 17100487, in: 10}, dim: 0.38, blur: 2}
+  - {at: GF06_02, clip: {px: 5407524, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF06_03, clip: {px: 31108285, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF06_04, clip: {px: 37453578, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF06_05, clip: {px: 8061370, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF06_06, clip: {px: 40538289, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF06_07, clip: {px: 30937724, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF06_08, clip: {px: 39953977, in: 5}, dim: 0.38, blur: 2}
+end: {clip: {px: 3210061, in: 1}}
+
+cards:
+  - {kind: hook, from: 0, to: [GF06_01, 0.25], num: "06", kicker: "政策速读 · 06", title: "井下充填、矿坑回填\n能*随便填*吗？", line: "规模化消纳"}
+  - {kind: tiles, from: [GF06_01, 0.3], to: GF06_01, y: 460,
+     items: [{text: "井下充填", at: [GF06_01, 0.55]}, {text: "矿坑回填", at: [GF06_01, 0.7]}, {text: "生态修复", at: [GF06_01, 0.85]}]}
+  - {kind: tag, from: [GF06_02, 0.1], to: GF06_02, text: "规模化消纳 · *稳妥有序*", y: 440}
+  - {kind: check, from: GF06_03, to: GF06_03, title: "三个*前提*", y: 420,
+     items: [{text: "环境质量标准", at: [GF06_03, 0.3]}, {text: "污染风险管控要求", at: [GF06_03, 0.55]}, {text: "安全生产要求", at: [GF06_03, 0.8]}]}
+  - {kind: tiles, from: GF06_04, to: GF06_04, at: [GF06_04, 0.15], y: 460, sub: "和生态修复、土地复垦*相协调*",
+     items: [{text: "防扬散", at: [GF06_04, 0.65]}, {text: "防流失", at: [GF06_04, 0.78]}, {text: "防渗漏", at: [GF06_04, 0.9]}]}
+  - {kind: steps, from: GF06_05, to: GF06_05, title: "四步*程序*", y: 400, rowH: 124,
+     items: [{text: "科学论证", at: [GF06_05, 0.15]}, {text: "制定规范", at: [GF06_05, 0.33]}, {text: "主动公开", at: [GF06_05, 0.5]}, {text: "全程监督", at: [GF06_05, 0.67]}]}
+  - {kind: check, from: GF06_06, to: GF06_06, title: "全过程*实时可追溯*", y: 400,
+     items: [{text: "视频监控", at: [GF06_06, 0.15]}, {text: "车辆定位", at: [GF06_06, 0.28]}, {text: "卫星遥感", at: [GF06_06, 0.42]}, {text: "无人机巡查", at: [GF06_06, 0.56]}]}
+  - {kind: points, from: GF06_07, to: GF06_07, bad: true, title: "两个*防止*", y: 450, rowH: 140,
+     items: [{num: "1", text: "混填不合要求的固废", at: [GF06_07, 0.15]}, {num: "2", text: "借消纳名义非法倾倒", at: [GF06_07, 0.6]}]}
+  - {kind: myth, from: GF06_08, to: "GF06_08+0.3", at: [GF06_08, 0.45], y: 400, myth: "规模化回填\n就能随便倒", fact: "论证、公开、留痕\n*一样不能少*"}
+  - {kind: note, from: [GF06_01, 0.3], to: "GF06_08+0.3", text: "依据生态环境部征求意见稿 · 以正式文件为准 · 仅供参考"}

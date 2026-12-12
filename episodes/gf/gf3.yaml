@@ -1,0 +1,52 @@
+# 固废监管 · 政策速读 第03集：副产物、退役光伏，算不算固废？
+# 配音：配音_固废监管（男10号，VoxCPM2），见那里的 说明.md。资料：生态环境部 2026 年 11 月的征求意见稿和编制说明。
+title: 副产物、退役光伏，算不算固废？
+ep: 3
+style: brief
+series: 固废监管 · 政策速读 03
+audio_dir: ../../配音_固废监管
+spoken: ../../配音_固废监管/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../qt/素材清单_A.txt, ../qt/素材清单_B.txt, ../ls/素材清单_A.txt, ../ls/素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 576219_science_prettyjohn1.mp3, start: 12, open_db: -16, duck_db: -27}
+lead: 2.4
+end_card: 5.0
+next: 叫「贮存场」，就能一直堆吗？
+
+lines:
+  - {id: GF03_01, cap: "有的企业把工业废盐、废酸，伪装成「副产物」来逃避监管。", keys: [副产物], pause: 0.4}
+  - {id: GF03_02, cap: "征求意见稿要求依法开展固废鉴别，经鉴定属于固废的副产物，纳入固废管理。", keys: [固废鉴别], pause: 0.5}
+  - {id: GF03_03, cap: "误区：叫副产物，就不用按固废管。正解：看鉴别结论，名字说了不算。", keys: [鉴别结论], pause: 0.6}
+  - {id: GF03_04, cap: "不再用于原发电用途的退役光伏组件、风电设备，依法纳入工业固废管理。", keys: [退役光伏组件, 风电设备], pause: 0.4}
+  - {id: GF03_05, cap: "误区：退役光伏、风电设备都算固废。正解：前提是不再用于原发电用途。", keys: [不再用于原发电用途], pause: 0.6}
+  - {id: GF03_06, cap: "产生、贮存、利用、处置固废的单位，要做检测、监测。", keys: [检测、监测], pause: 0.4}
+  - {id: GF03_07, cap: "再按Ⅰ类、Ⅱ类一般固废或危险废物，分类采取污染防治措施。", keys: [分类], pause: 0.5}
+  - {id: GF03_08, cap: "环评要详细分析固废的种类、数量，排污许可证要写明贮存、利用、处置要求。", keys: [环评, 排污许可证], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 5092285, in: 2}}
+  - {at: GF03_01, clip: {px: 6034112, in: 10}, dim: 0.38, blur: 2}
+  - {at: GF03_02, clip: {px: 41046698, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF03_03, clip: {px: 6034111, in: 2}, dim: 0.38, blur: 2}
+  - {at: GF03_04, clip: {px: 20653303, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF03_05, clip: {px: 30993522, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF03_06, clip: {px: 10639704, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF03_07, clip: {px: 20310429, in: 1}, dim: 0.38, blur: 2}
+  - {at: GF03_08, clip: {px: 35608904, in: 2}, dim: 0.38, blur: 2}
+end: {clip: {px: 31111118, in: 1}}
+
+cards:
+  - {kind: hook, from: 0, to: [GF03_01, 0.25], num: "03", kicker: "政策速读 · 03", title: "副产物、退役光伏\n算不算*固废*？", line: "固废属性怎么认"}
+  - {kind: tag, from: [GF03_01, 0.3], to: GF03_01, text: "废盐、废酸 → 伪装成「*副产物*」", sub: "编制说明点出的问题", y: 440}
+  - {kind: quote, from: GF03_02, to: GF03_02, at: [GF03_02, 0.6], y: 400,
+     text: "依法开展固体废物鉴别，经鉴定属于\n固体废物的工业副产物应*纳入工业*\n*固体废物管理*", src: "征求意见稿 · 一（一）"}
+  - {kind: myth, from: GF03_03, to: GF03_03, at: [GF03_03, 0.48], y: 400, myth: "叫「副产物」\n就不用按固废管", fact: "看*鉴别结论*\n名字说了不算"}
+  - {kind: tiles, from: GF03_04, to: GF03_04, at: [GF03_04, 0.7], y: 440, sub: "纳入*工业固废管理*",
+     items: [{text: "光伏", sub: "退役光伏组件", at: [GF03_04, 0.4]}, {text: "风电", sub: "退役风电设备", at: [GF03_04, 0.55]}]}
+  - {kind: myth, from: GF03_05, to: GF03_05, at: [GF03_05, 0.5], y: 400, myth: "退役光伏、风电设备\n都算固废", fact: "前提是\n*不再用于原发电用途*"}
+  - {kind: tag, from: [GF03_06, 0.1], to: GF03_06, text: "检测 · *监测*", sub: "产生、贮存、利用、处置固废的单位", y: 440}
+  - {kind: tiles, from: GF03_07, to: GF03_07, at: [GF03_07, 0.7], y: 460, sub: "分类采取*污染防治措施*",
+     items: [{text: "Ⅰ类", sub: "第Ⅰ类一般固废", at: [GF03_07, 0.12]}, {text: "Ⅱ类", sub: "第Ⅱ类一般固废", at: [GF03_07, 0.25]}, {text: "危废", sub: "危险废物", at: [GF03_07, 0.42]}]}
+  - {kind: compare, from: GF03_08, to: "GF03_08+0.3", y: 470, rowH: 200, at: [[GF03_08, 0.3]],
+     left: {title: "环评", tone: g, items: ["详细分析\n固废种类、数量"]}, right: {title: "排污许可证", tone: g, items: ["写明贮存、利用、\n处置要求"]}}
+  - {kind: note, from: [GF03_01, 0.3], to: "GF03_08+0.3", text: "依据生态环境部征求意见稿 · 以正式文件为准 · 仅供参考"}

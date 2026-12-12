@@ -1,0 +1,127 @@
+4454069|3840x2160|122s|29.97|Tom Fisk|Drone Footage of Dumpsite|4454069/4454069-hd_1920_1080_30fps.mp4|4454069/4454069-uhd_3840_2160_30fps.mp4|无人机低飞掠过覆盖整座山坡的垃圾填埋堆体，远处是绿色树林|填埋场,固废堆场|待复查：仅看预览帧，画面较均匀
+5424850|3840x2160|195s|29.97|Tom Fisk|Aerial View of a Bulldozer Working on a Dump Site|5424850/5424850-hd_1920_1080_30fps.mp4|5424850/5424850-uhd_3840_2160_30fps.mp4|航拍大型填埋场，履带推土机在垃圾堆面上来回推平压实|填埋场,固废堆场|待复查：推土机车身有无字样；时间长可截取中段
+29974688|3840x2160|43s|23.98|Everett Bumstead|Bulldozer Operating at Landfill Site|29974688/12862920_1920_1080_24fps.mp4|29974688/12862924_3840_2160_24fps.mp4|压实机在高耸的堆体顶部作业，灰天背景，侧面远景|填埋场,固废堆场|待复查：机身有无品牌字样；机器偏左，裁切建议 x=0.4
+29974686|3840x2160|56s|23.98|Everett Bumstead|Bulldozer Operating at Large Landfill Site|29974686/12862900_1920_1080_24fps.mp4|29974686/12862902_3840_2160_24fps.mp4|重型压实机在垃圾堆顶缓缓推进，扬起尘土|填埋场,固废堆场|待复查：机身有无品牌字样
+3181041|3840x2160|82s|29.97|Tom Fisk|A Pile Of Trash In Bird's Eye View|3181041/3181041-hd_1920_1080_30fps.mp4|3181041/3181041-uhd_3840_2160_30fps.mp4|俯拍黄色挖掘机在填埋堆面作业，随后镜头拉升露出坡面与道路|填埋场,固废堆场|待复查：挖机有无字样
+3186590|3840x2160|36s|29.97|Tom Fisk|A Hill Of Waste Materials|3186590/3186590-hd_1920_1080_30fps.mp4|3186590/3186590-uhd_3840_2160_30fps.mp4|航拍大垃圾山，推土机和挖机在坡顶作业，远处是居民区|填埋场,固废堆场|待复查：机器字样；仅看预览帧
+5441302|3840x2160|63s|29.97|Tom Fisk|Drone Footage of a Dump Site|5441302/5441302-hd_1920_1080_30fps.mp4|5441302/5441302-uhd_3840_2160_30fps.mp4|航拍填埋场斜坡，一侧是黑色防渗膜覆盖区，一侧是敞开的垃圾面|填埋场,固废堆场|待复查：仅看预览帧
+5441304|3840x2160|51s|29.97|Tom Fisk|Drone Footage of a Landscape|5441304/5441304-hd_1920_1080_30fps.mp4|5441304/5441304-uhd_3840_2160_30fps.mp4|俯拍多台挖掘机在垃圾堆面上并排作业|填埋场,固废堆场|待复查：挖机字样
+5433127|3840x2160|42s|29.97|Tom Fisk|Drone Footage of a Dump Site|5433127/5433127-hd_1920_1080_30fps.mp4|5433127/5433127-uhd_3840_2160_30fps.mp4|航拍大型填埋场全景，垃圾堆面与重型机械作业|填埋场,固废堆场|待复查：仅看预览帧
+5441308|3840x2160|66s|29.97|Tom Fisk|Drone Footage of a Dump Site|5441308/5441308-hd_1920_1080_30fps.mp4|5441308/5441308-uhd_3840_2160_30fps.mp4|日出时航拍填埋场，推土机与挖机在坡面作业|填埋场,固废堆场|待复查：机器字样
+5424853|3840x2160|109s|29.97|Tom Fisk|Drone Footage of a Dump Site|5424853/5424853-hd_1920_1080_30fps.mp4|5424853/5424853-uhd_3840_2160_30fps.mp4|航拍填埋场，镜头从垃圾堆面摇到黑色防渗膜铺设的坡面|填埋场,渗漏风险|待复查：仅看预览帧
+12159148|1920x1080|22s|50|Andrey Kirievskiy|Drone Footage of a Dumping Ground|12159148/12159148-hd_1920_1080_50fps.mp4||低空航拍一座灰黑色大型堆场山体，前景是树林，阴天|固废堆场,历史堆场|待复查：到底是生活垃圾还是工业渣堆未证实；仅看单张缩略图
+12159173|1920x1080|28s|50|Andrey Kirievskiy|Drone Video of a Dumpsite|12159173/12159173-hd_1920_1080_50fps.mp4||航拍露天开采式的大型渣堆与盘山运输路|固废堆场,历史堆场|待复查：同上，仅看单张缩略图
+12159247|1920x1080|25s|50|Andrey Kirievskiy|Drone View of a Landfill|12159247/12159247-hd_1920_1080_50fps.mp4||航拍树林中的废弃物堆场，旁边有蓄水坑和道路|固废堆场,非法倾倒|待复查：仅看单张缩略图
+12159369|1920x1080|27s|50|Andrey Kirievskiy|Drone Video of a Large Landfill|12159369/12159369-hd_1920_1080_50fps.mp4||航拍灰色堆体沿山坡堆高，边缘有排水沟|固废堆场,渗漏风险|待复查：仅看单张缩略图
+5092285|3840x2160|51s|29.97|Tom Fisk|Top Angle View of Forklift on Work|5092285/5092285-hd_1920_1080_30fps.mp4|5092285/5092285-uhd_3840_2160_30fps.mp4|俯拍工业场地里成堆的物料堆和围挡，旁边是绿色水渠|固废堆场|待复查：标题是叉车作业，料堆是否为固废未证实；仅看预览帧
+6618021|3840x2160|55s|24|K|Aerial View of Heavy Equipment Working on the Sand|6618021/6618021-hd_1920_1080_24fps.mp4|6618021/6618021-uhd_3840_2160_24fps.mp4|航拍斗轮取料机沿黑色煤堆移动，料场全景|固废堆场|待复查：煤堆属煤炭料场、不一定是固废；仅看预览帧
+36525705|3840x2160|15s|23.98|K|Aerial View of Vast Construction Site|36525705/15488090_1920_1080_24fps.mp4|36525705/15488101_3840_2160_24fps.mp4|低角度远拍红褐色渣土带和黑色杂物堆，远处是平地|固废堆场,非法倾倒|待复查：仅看预览帧
+30992049|3840x2160|15s|29.97|K|Piles of Red Brick Debris at Construction Site|30992049/13248864_1920_1080_30fps.mp4|30992049/13248866_3840_2160_30fps.mp4|俯拍整片红砖碎块铺成的建筑垃圾堆|固废堆场,非法倾倒|待复查：是否为拆除废料未证实；仅看单张缩略图
+6034122|2688x1512|52s|29.97|ŠIBaj TV|Aerial Footage of a Junk Yard in Sibenik|6034122/6034122-hd_1920_1080_30fps.mp4||俯拍分层的填埋库区，黑色防渗膜与白色衬垫铺在梯田式坑底|填埋场,渗漏风险|待复查：标题写作 junk yard，实为分层库区，是否是填埋库区未证实；仅看预览帧
+20310429|1920x1080|22s|59.94|Edgar Romero|An aerial view of a construction site with a large amount of dirt|20310429/20310429-hd_1920_1080_60fps.mp4||俯拍工地上大片黑色防渗膜铺在平整土面，旁边有挖机|填埋场|待复查：是否为填埋库区防渗铺设未证实；机身字样
+15100723|3840x2160|30s|23.98|K|Houses near a Landfill|15100723/15100723-hd_1920_1080_24fps.mp4|15100723/15100723-uhd_3840_2160_24fps.mp4|航拍沿路边的填埋场，白色垃圾堆紧挨着道路与房屋|填埋场,非法倾倒|待复查：房屋上有无字样；仅看单张缩略图
+31025187|3840x2160|31s|24|K|Aerial View of Industrial Site and Quarry Landscape|31025187/13261472_1920_1080_24fps.mp4|31025187/13261474_3840_2160_24fps.mp4|航拍工业园区旁的一池浅水沉淀池，周围是停车场和厂房|尾矿库,渗漏风险|待复查：仅看预览帧；厂房字样
+34357280|3840x2160|16s|29.97|Jesus  Alfonso|Aerial View of Serene Abandoned Lagoon|34357280/14554991_1920_1080_30fps.mp4|34357280/14554995_3840_2160_30fps.mp4|俯拍一个废弃的深色泻湖，水边有白色沉积物|尾矿库,历史堆场,渗漏风险|待复查：仅看预览帧
+29587930|3840x2160|118s|30|David Pickup|Aerial View of Industrial Quarry with Ponds|29587930/12735895_1920_1080_30fps.mp4|29587930/12735897_3840_2160_30fps.mp4|航拍采石坑里的浅水池和浅色沉积带，镜头缓慢前移|尾矿库,历史堆场|待复查：时间长可截取；仅看单张预览
+27469581|3840x2160|27s|29.97|David Pickup|Aerial view of flooded quarry|27469581/12150826_1920_1080_30fps.mp4|27469581/12150828_3840_2160_30fps.mp4|航拍废弃采石坑里的积水池和白色台阶|尾矿库,历史堆场|待复查：仅看预览帧
+32964758|3840x2160|18s|59.94|Toàn BDS|Aerial View of Rocky Quarry with Pools|32964758/14049778_1920_1080_60fps.mp4|32964758/14049780_3840_2160_60fps.mp4|航拍岩石坑底的绿色积水池，周围是植被|尾矿库,历史堆场|待复查：仅看预览帧
+36525700|3840x2160|29s|23.98|K|Stunning Aerial View of a Large Quarry Site|36525700/15488064_1920_1080_24fps.mp4|36525700/15488067_3840_2160_24fps.mp4|航拍采石场里青绿色的水池和台阶式坑壁|尾矿库,矿坑回填|待复查：仅看预览帧
+39687228|3840x2160|15s|30|Jozef Papp|Aerial View of Mountain Quarry and Lake|39687228/16921888_1920_1080_30fps.mp4|39687228/16921890_3840_2160_30fps.mp4|航拍山间采坑里的绿色积水，周围是梯级边坡|尾矿库,历史堆场|待复查：仅看单张缩略图
+30810997|3840x2160|21s|59.94|Toàn BDS|Aerial View of Industrial Mining Area|30810997/13178469_1920_1080_60fps.mp4|30810997/13178471_3840_2160_60fps.mp4|航拍大片红色与白色的料床和土池，像赤泥堆场的格局|磷石膏赤泥,尾矿库|待复查：到底是赤泥未证实；仅看预览帧
+10394114|4096x2160|60s|29.97|Engin Akyurt|Overhead Shot of a Dirty Body of Water|10394114/10394114-hd_2048_1080_30fps.mp4|10394114/10394114-uhd_4096_2160_30fps.mp4|俯拍灰暗水面上的油膜和浮沫纹理，镜头缓慢移动|渗漏风险|待复查：水体污染是否明显未证实；仅看单张缩略图
+5535467|3840x2160|29s|29.97|Tom Fisk|Sewer Pipes Releasing Water in the River|5535467/5535467-hd_1920_1080_30fps.mp4|5535467/5535467-uhd_3840_2160_30fps.mp4|俯拍管口向河里排出浑浊泡沫水|渗漏风险|待复查：管口附近有无字样
+15070474|3840x2160|46s|23.98|K|A Drone Footage of a River Streaming Between Trees at the Forest|15070474/15070474-hd_1920_1080_24fps.mp4|15070474/15070474-uhd_3840_2160_24fps.mp4|林间小溪里水流浑浊，岸边有塑料垃圾|渗漏风险|待复查：仅看单张缩略图
+3723657|4096x2160|23s|24|K|Top View Footage Of A Waterfalls With Garbage|3723657/3723657-hd_2048_1080_24fps.mp4|3723657/3723657-uhd_4096_2160_24fps.mp4|石缝间流淌的污染溪水，水面有杂物|渗漏风险|待复查：仅看预览帧
+13702844|3840x2160|25s|59.94|utopia 36|Aerial View of Green Algae in the Dnieper River, Ukraine|13702844/13702844-hd_1920_1080_60fps.mp4|13702844/13702844-uhd_3840_2160_60fps.mp4|航拍被绿藻染成荧光绿的河岸水面|渗漏风险|待复查：仅看单张缩略图
+37415701|3840x2160|13s|25|Huey Freeman|Muddy Stream Water Flowing Outdoors|37415701/15846384_1920_1080_25fps.mp4|37415701/15846388_3840_2160_25fps.mp4|褐黄色泥水冲过沙面和石头|渗漏风险|待复查：仅看预览帧，仅13秒
+4855723|1920x1080|12s|25|attapun_an|Wastes on the Canal|4855723/4855723-hd_1920_1080_25fps.mp4||俯拍河岸旁堆积的塑料垃圾和竹栅栏，水面发黑|渗漏风险,非法倾倒|待复查：仅11秒；仅看预览帧
+16486650|3840x2160|17s|59.94|Serg Alesenko|An aerial view of a dirt road with a red dirt|16486650/16486650-hd_1920_1080_60fps.mp4|16486650/16486650-uhd_3840_2160_60fps.mp4|航拍红色土坡上冲出的深沟，水土流失|渗漏风险|待复查：仅看单张缩略图
+17283587|3840x2160|9s|59.94|Serg Alesenko|A river is shown in this aerial photo|17283587/17283587-hd_1920_1080_60fps.mp4|17283587/17283587-uhd_3840_2160_60fps.mp4|航拍红色荒地被雨水冲刷出的沟壑纹路|渗漏风险|待复查：仅9秒；仅看单张缩略图
+40990804|2160x3840|12s|59.94|Rajesh rewired|Rainy Forest Road with Landslide Scenery|40990804/17534069_1080_1920_60fps.mp4|40990804/17534077_2160_3840_60fps.mp4|雨中林间道路旁山体滑坡露出的碎石坡|渗漏风险|待复查：竖屏2160x3840；仅看预览帧
+13663507|3840x2160|35s|60|Teo Laza|Quarry Encampment near Rocks|13663507/13663507-hd_1920_1080_60fps.mp4|13663507/13663507-uhd_3840_2160_60fps.mp4|航拍废弃采石场里烧焦发黑的地面和碎石|历史堆场|待复查：标题为采石场营地，画面里有无帐篷人物未确认；仅看单张缩略图
+33990836|3840x2160|35s|59.94|David Pickup|Aerial View of Quarry and Surrounding Fields|33990836/14419484_1920_1080_60fps.mp4|33990836/14419486_3840_2160_60fps.mp4|航拍长满绿草的废弃采石坑，坑壁裸露白色岩层|历史堆场,生态修复|待复查：仅看预览帧
+38039549|3840x2160|17s|23.98|K|Aerial View of Abandoned Quarry in the Mountains|38039549/16144897_1920_1080_24fps.mp4|38039549/16144901_3840_2160_24fps.mp4|航拍山间一座废弃采石坑，坑底发白、小路盘绕|历史堆场,矿坑回填|待复查：仅看预览帧
+33289534|3840x2160|13s|59.94|Alex Moliski|Drone View of Abandoned Quarry in Lush Forest|33289534/14179503_1920_1080_60fps.mp4|33289534/14179505_3840_2160_60fps.mp4|航拍密林里废弃采石坑和残留建筑|历史堆场,生态修复|待复查：残留建筑有无字样；仅看预览帧
+33990833|3840x2160|40s|59.94|David Pickup|Aerial View of Green and Rocky Quarry Landscape|33990833/14419520_1920_1080_60fps.mp4|33990833/14419522_3840_2160_60fps.mp4|航拍植被覆盖的老采石坑与周围农田|历史堆场,生态修复|待复查：仅看预览帧
+13449112|3840x2160|36s|23.98|Strange Happenings|Drone Video of an Abandoned Mine in the Arizona Desert|13449112/13449112-hd_1920_1080_24fps.mp4|13449112/13449112-uhd_3840_2160_24fps.mp4|航拍荒山里废弃的老矿井架和土路|历史堆场|待复查：仅看单张缩略图
+31246008|3840x2160|21s|30|Kiwi Blue|Scenic View of Historic Mountain Mining Site at Dusk|31246008/13345418_1920_1080_30fps.mp4|31246008/13345420_3840_2160_30fps.mp4|航拍山头上锈蚀的老矿山设备，夕阳照在上面|历史堆场|待复查：仅看预览帧
+31246012|3840x2160|19s|30|Kiwi Blue|Rustic Mining Site at Sunset with Ocean View|31246012/13345348_1920_1080_30fps.mp4|31246012/13345350_3840_2160_30fps.mp4|航拍山上废弃采矿遗址，生锈的机械与土墙|历史堆场|待复查：仅看预览帧
+6034111|2688x1512|24s|29.97|ŠIBaj TV|Drone Footage of an Abandoned Industrial Zone in Sibenik|6034111/6034111-hd_1920_1080_30fps.mp4||航拍荒废的工业场地，黑色煤渣地面和零散堆放的设备|历史堆场,固废堆场|待复查：仅看预览帧
+6034112|2688x1512|84s|29.97|ŠIBaj TV|Aerial Footage of an Abandoned Industrial Zone|6034112/6034112-hd_1920_1080_30fps.mp4||航拍废弃工业区黑色渣土和蓝色杂物|历史堆场,固废堆场|待复查：仅看预览帧
+20408421|3840x2160|77s|29.97|David Pickup|Quarry in Leeds|20408421/20408421-hd_1920_1080_30fps.mp4|20408421/20408421-uhd_3840_2160_30fps.mp4|航拍废弃采石坑和坑底积水|历史堆场,尾矿库|待复查：地名可能出现在标题，画面无文字待确认；仅看单张缩略图
+11596308|1920x1080|47s|29.97|Grigoriy Bunkov|Man Unloading Sand from Truck|11596308/11596308-hd_1920_1080_30fps.mp4||橙色自卸卡车车斗升起卸沙，近距离侧拍|运输车辆|待复查：驾驶室前脸可能有品牌标识，需裁切或放弃；仅看单张缩略图
+37964160|1080x1920|30s|59.94|Harrun  Muhammad|Construction Site Dump Truck Action Footage|37964160/16109083_1080_1920_60fps.mp4||俯拍自卸卡车缓缓抬起车斗卸料|运输车辆|待复查：竖屏2160x3840；车身字样
+5407510|3840x2160|21s|23.98|K|Aerial Video of a Truck Dumping Soil|5407510/5407510-hd_1920_1080_24fps.mp4|5407510/5407510-uhd_3840_2160_24fps.mp4|航拍红色自卸卡车在土黄色施工场地运行|运输车辆,矿坑回填|待复查：车身字样
+5407524|3840x2160|25s|23.98|K|Top View of Bulldozer Machine Moving Sand|5407524/5407524-hd_1920_1080_24fps.mp4|5407524/5407524-uhd_3840_2160_24fps.mp4|航拍自卸车在大片橙黄色土面上留下车辙|运输车辆,矿坑回填|待复查：仅看预览帧
+34380790|3840x2160|14s|60|Rasheed|Rural Dump Truck at Work on Farm Field|34380790/14565062_1920_1080_60fps.mp4|34380790/14565064_3840_2160_60fps.mp4|自卸卡车在田边卸下土方|运输车辆,非法倾倒|待复查：卡车前脸有无品牌标识；仅看预览帧
+39568720|3840x2160|54s|50|Wilfried Strang|Dump Truck Unloading Stones in River Crossing|39568720/16864384_1920_1080_50fps.mp4|39568720/16864386_3840_2160_50fps.mp4|自卸卡车在浅水边卸石头铺成通路|运输车辆|待复查：车身有无字样；仅看预览帧
+6565442|3840x2160|25s|29.97|Rhys Abel|A Back Hoe Excavator Putting Soil in a Truck|6565442/6565442-hd_1920_1080_30fps.mp4|6565442/6565442-uhd_3840_2160_30fps.mp4|航拍沙坑里装载机往自卸卡车上装料|运输车辆,矿坑回填|待复查：车身字样
+8382438|3840x2160|47s|29.97|Musko io|Drone Footage of  Front Loader and Dump Trucks|8382438/8382438-hd_1920_1080_30fps.mp4|8382438/8382438-uhd_3840_2160_30fps.mp4|航拍矿区里自卸卡车和重型机械往返作业|运输车辆,矿坑回填|待复查：仅看单张缩略图
+39681999|1920x1080|18s|25|Harshal  .|Industrial Dump Truck in Rocky Quarry Setting|39681999/16921398_1920_1080_25fps.mp4||自卸卡车行驶在裸露岩石的采石场里|运输车辆,矿坑回填|待复查：车身字样；仅看预览帧
+33961069|1920x1080|15s|25|Özgür Sürmeli|Construction Trucks in Barren Landscape|33961069/14410047_1920_1080_25fps.mp4||航拍大片裸土场地上卡车与挖机运土|运输车辆,矿坑回填|待复查：仅看预览帧
+31007195|3840x2160|22s|59.94|Toàn BDS|Aerial View of Truck on New Road Construction|31007195/13253769_1920_1080_60fps.mp4|31007195/13253771_3840_2160_60fps.mp4|航拍一辆满载卡车行驶在新铺沥青路上|运输车辆|待复查：车牌可能看不清，需复查
+18749847|3840x2160|101s|59.94|Alex Kad|Semi-truck climbing a mountain on west coast in Oregon.|18749847/18749847-hd_1920_1080_60fps.mp4|18749847/18749847-uhd_3840_2160_60fps.mp4|航拍多辆半挂卡车行驶在荒凉高速上，日落|运输车辆|待复查：车牌字样；仅看单张缩略图
+8457857|3840x2160|17s|23.98|K|Drone Footage of a a Highway|8457857/8457857-hd_1920_1080_24fps.mp4|8457857/8457857-uhd_3840_2160_24fps.mp4|航拍高速公路上货车往来，两旁是绿树|运输车辆|待复查：车牌字样；仅看单张缩略图
+38502680|2160x3840|15s|59.94|Efrem  Efre|Aerial View of Highway Traffic Movement|38502680/16351835_1080_1920_60fps.mp4|38502680/16351837_2160_3840_60fps.mp4|竖屏俯拍绿树间的高速车流|运输车辆|待复查：竖屏2160x3840；车牌；仅看单张缩略图
+6560557|3840x2160|27s|29.97|Tom Fisk|Aerial Shot of Motor Vehicles Passing By the Road|6560557/6560557-hd_1920_1080_30fps.mp4|6560557/6560557-uhd_3840_2160_30fps.mp4|航拍山间公路上的货车队列|运输车辆|待复查：仅看预览帧
+38845212|1080x1920|29s|30|Nelson Mota|Trucks on Scenic Mountain Highway|38845212/16512235_1080_1920_30fps.mp4||竖屏拍山区公路上一队货车驶来|运输车辆|待复查：竖屏1080x1920；车牌、车身字样
+28823535|1080x1920|15s|59.94|Furkan Özavcı|Highway Drive with Overcast Sky|28823535/12486030_1080_1920_60fps.mp4||竖屏拍阴天高速上货车与小车来往|运输车辆|待复查：竖屏1080x1920；车牌
+20593707|2160x3840|9s|29.97|Amanat Ali Warraich|A truck is driving down the highway with a large orange container|20593707/20593707-hd_1080_1920_30fps.mp4|20593707/20593707-uhd_2160_3840_30fps.mp4|航拍装满货物的卡车行驶在公路上|运输车辆|待复查：仅9秒；车牌；仅看单张缩略图
+30993522|1080x1920|15s|59.94|Kunsulu Saurtaeva|Transporting Massive Wind Turbine Blade on Highway|30993522/13249785_1080_1920_60fps.mp4||竖屏拍卡车沿公路运送一支白色风机叶片|运输车辆,退役光伏风电|待复查：竖屏1080x1920；车牌
+13619351|3840x2160|24s|29.97|Eric Kerman|Excavator and Trolley on Construction Site|13619351/13619351-hd_1920_1080_30fps.mp4|13619351/13619351-uhd_3840_2160_30fps.mp4|航拍挖掘机往自卸卡车上装土，矿坑边作业|运输车辆,矿坑回填|待复查：机身字样；仅看单张缩略图
+36525712|3840x2160|19s|23.98|K|Aerial View of Construction Site with Heavy Machinery|36525712/15488173_1920_1080_24fps.mp4|36525712/15488176_3840_2160_24fps.mp4|航拍红土矿坑里推土机和自卸车作业|运输车辆,磷石膏赤泥,矿坑回填|待复查：仅看预览帧
+28827618|1920x1080|12s|30|Thanh Văn|Burning Garbage Piles on Rural Pathway|28827618/12487565_1920_1080_30fps.mp4||路边成堆的垃圾被点燃，冒出浓烟|非法倾倒|待复查：只拍到烟火和垃圾，注意画面是否过于刺激；仅看预览帧
+28827617|1920x1080|28s|30|Thanh Văn|Burning Garbage Pile in Industrial Area|28827617/12487581_1920_1080_30fps.mp4||路边垃圾堆在燃烧，旁边是工业区|非法倾倒|待复查：仅看预览帧
+28827616|1920x1080|25s|30|Thanh Văn|Urban Waste Burning in Open Area|28827616/12487573_1920_1080_30fps.mp4||户外一大堆垃圾燃烧，浓烟升起|非法倾倒|待复查：仅看预览帧
+30937724|3840x2160|24s|29.97|K|Aerial View of Nature With Litter and Debris|30937724/13228887_1920_1080_30fps.mp4|30937724/13228889_3840_2160_30fps.mp4|无人机俯拍树林里散落的垃圾和碎片|非法倾倒|待复查：仅看预览帧
+2952132|4096x2160|12s|23.98|K|A Pile Of Garbage In A Backyard|2952132/2952132-hd_2048_1080_24fps.mp4|2952132/2952132-uhd_4096_2160_24fps.mp4|林地边缘散落的垃圾堆，镜头缓慢移动|非法倾倒|待复查：仅看单张缩略图
+29623360|1920x1080|42s|24|K|Aerial View of Urban Riverbank with Debris|29623360/12747554_1920_1080_24fps.mp4||航拍河岸边堆满碎杂物和垃圾|非法倾倒,渗漏风险|待复查：旁边有涂鸦，需确认无文字；仅看预览帧
+4279368|1920x1080|18s|29.97|LUIS ADOLFO BURGOS|Garbage On The Street|4279368/4279368-hd_1920_1080_30fps.mp4||近拍一大堆黑色垃圾袋和纸箱|非法倾倒|待复查：包装上有无品牌字样；仅看预览帧
+35271499|1920x1080|19s|23.98|Rodolfo Gaion|Aerial View of Construction Debris Disposal Site|35271499/14941689_1920_1080_24fps.mp4||航拍红土地上被丢弃的建筑废料堆|非法倾倒,固废堆场|待复查：旁边像居民房，需确认无文字；仅看预览帧
+17275464|3840x2160|9s|30|Siarhei Dalivelia|An aerial view of a quarry with trucks|17275464/17275464-hd_1920_1080_30fps.mp4|17275464/17275464-uhd_3840_2160_30fps.mp4|航拍露天矿坑边坡和料堆，运输路沿坑壁盘绕|矿坑回填,固废堆场|待复查：仅9秒；仅看单张缩略图
+4474926|3840x2160|16s|29.97|Alexander Lutkov|Truck Driving on Dirt Road|4474926/4474926-hd_1920_1080_30fps.mp4|4474926/4474926-uhd_3840_2160_30fps.mp4|航拍大型露天矿区，坑壁分层、运输路蜿蜒|矿坑回填|待复查：标题是卡车行驶土路，画面主体是露天矿坑；仅看预览帧
+31108285|3840x2160|18s|29.97|David Pickup|Aerial View of Vast Quarry in Winter Landscape|31108285/13291858_1920_1080_30fps.mp4|31108285/13291860_3840_2160_30fps.mp4|航拍冬季里的大采石坑和周围山地|矿坑回填|待复查：仅看预览帧
+5074382|3840x2160|34s|29.97|Karl Gerber|Aerial Shot of a Landscape|5074382/5074382-hd_1920_1080_30fps.mp4|5074382/5074382-uhd_3840_2160_30fps.mp4|航拍巨大的露天矿区和边上的林地|矿坑回填|待复查：仅看预览帧
+5074385|3840x2160|34s|29.97|Karl Gerber|Aerial Shot of a Landscape|5074385/5074385-hd_1920_1080_30fps.mp4|5074385/5074385-uhd_3840_2160_30fps.mp4|广角拍一座巨型露天矿坑，层层台阶|矿坑回填|待复查：仅看预览帧
+17100487|1920x1080|104s|29.97|Tom Schönmann|An aerial view of a quarry with a road running through it|17100487/17100487-hd_1920_1080_30fps.mp4||航拍大采石坑和作业中的机械|矿坑回填|待复查：仅看单张缩略图
+39953977|3840x2160|60s|59.94|Tom Fisk|Aerial View of Industrial Sand Excavation Site|39953977/17049347_1920_1080_60fps.mp4|39953977/17049349_3840_2160_60fps.mp4|航拍多台推土机在大片沙坑里推平土层|矿坑回填|待复查：机器很小，字样应不可见；仅看预览帧
+39979462|3840x2160|42s|59.94|Tom Fisk|Aerial View of Industrial Sand Extraction|39979462/17062080_1920_1080_60fps.mp4|39979462/17062083_3840_2160_60fps.mp4|航拍沙坑里推土机沿台阶推土，坑底有积水|矿坑回填|待复查：仅看预览帧
+31025463|3840x2160|44s|30|Ferhat Murat DAĞLI|Aerial View of Construction Site with Heavy Machinery|31025463/13261814_1920_1080_30fps.mp4|31025463/13261816_3840_2160_30fps.mp4|航拍灰色岩坑边推土机推料，卡车在旁|矿坑回填|待复查：机身字样；仅看单张缩略图
+31914438|3840x2160|16s|25|TimePRO TV|Excavator Digging at a Construction Site|31914438/13594456_1920_1080_25fps.mp4|31914438/13594458_3840_2160_25fps.mp4|大型挖掘机在土堆上取土，树林背景|矿坑回填|待复查：机身字样；仅看预览帧
+30911528|3840x2160|15s|29.97|K|Excavator Operating on a Construction Site|30911528/13223613_1920_1080_30fps.mp4|30911528/13223615_3840_2160_30fps.mp4|航拍黄色挖机在红土堆上挖土|矿坑回填,磷石膏赤泥|待复查：机身字样；仅看预览帧
+30911536|3840x2160|16s|29.97|K|Aerial View of Excavator on Red Clay Hill|30911536/13223445_1920_1080_30fps.mp4|30911536/13223447_3840_2160_30fps.mp4|航拍挖机把红土堆推平，扬起灰尘|矿坑回填,磷石膏赤泥|待复查：机身字样；仅看预览帧
+28931446|1920x1080|38s|29.97|Igna Ocampo|Drone Aerial View of Construction Site with Excavators|28931446/12520638_1920_1080_30fps.mp4||航拍几台挖掘机在晴天里推土、整地|矿坑回填|待复查：机身字样；仅看预览帧
+38895156|2560x1440|12s|30|23  Audiovisual|Industrial Excavation Site with Heavy Machinery|38895156/16538180_1920_1080_30fps.mp4||宽景拍挖机和卡车在碎石坑里作业|矿坑回填|待复查：机身字样；仅看预览帧
+19042414|1920x1080|21s|30|Cory Clean|An aerial view of a truck in the dirt|19042414/19042414-hd_1920_1080_30fps.mp4||航拍推土机往卡车上装土|矿坑回填,运输车辆|待复查：机身字样；仅看单张缩略图
+33931385|3840x2160|12s|23.98|K|Aerial View of Bulldozer on Construction Site|33931385/14398959_1920_1080_24fps.mp4|33931385/14398963_3840_2160_24fps.mp4|航拍推土机推平橙色土地|矿坑回填|待复查：仅12秒；仅看预览帧
+28917667|3840x2160|86s|29.97|David Pickup|Aerial View of Quarry Site with Excavation|28917667/12516024_1920_1080_30fps.mp4|28917667/12516026_3840_2160_30fps.mp4|航拍大型采石场挖掘面和水坑，镜头缓慢移动|矿坑回填,尾矿库|待复查：仅看预览帧
+31752063|3840x2160|22s|25|Dominik Zítka|Excavator Operating in Tunnel Construction Site|31752063/13527801_1920_1080_25fps.mp4|31752063/13527803_3840_2160_25fps.mp4|拱形隧道里黄色挖机作业，灯光昏暗|井下充填|待复查：机身有无字样；非真正井下充填，仅作隧道施工替代
+31752064|3840x2160|11s|25|Dominik Zítka|Underground Tunnel Construction with Heavy Machinery|31752064/13527813_1920_1080_25fps.mp4|31752064/13527815_3840_2160_25fps.mp4|昏暗地下隧道里重型机械缓缓前行|井下充填|待复查：替代镜头；仅看预览帧
+31752065|3840x2160|11s|25|Dominik Zítka|Heavy Construction Equipment in Underground Tunnel|31752065/13527807_1920_1080_25fps.mp4|31752065/13527809_3840_2160_25fps.mp4|隧道里推土机在黑暗中推进，头灯照亮岩壁|井下充填|待复查：替代镜头；仅看预览帧
+27956648|3840x2160|38s|23.98|Darina Evstafeva|Horror tunnel, creepy undergrounds|27956648/12272837_1920_1080_24fps.mp4|27956648/12272839_3840_2160_24fps.mp4|沿废弃地下隧道缓慢前进，两侧是潮湿岩壁|井下充填|待复查：仅看预览帧
+16035622|3840x2160|18s|29.97|Sururi Ballıdağ Director|A crane is lifting a large metal box into a tunnel|16035622/16035622-hd_1920_1080_30fps.mp4|16035622/16035622-uhd_3840_2160_30fps.mp4|俯视深井筒里起重设备在地下隧道环境中工作|井下充填|待复查：仅看单张缩略图
+34831849|1920x1080|19s|23.98|TR Studio|Concrete Pouring with Pump Truck on Construction Site|34831849/14771226_1920_1080_24fps.mp4||航拍混凝土泵车伸出长臂向基坑泵送混凝土|井下充填|待复查：泵车身上字样；替代镜头；仅看预览帧
+36521967|1920x1080|11s|29.98|Erkan Avanoğlu|Construction Site with Concrete Pumping Equipment|36521967/15486516_1920_1080_30fps.mp4||混凝土泵车向场地泵送混凝土，蓝天背景|井下充填|待复查：泵车身字样；替代镜头
+31972553|1920x1080|32s|29.97|JIUN-JE LIN|Volunteers Planting Trees in Open Field|31972553/13623731_1920_1080_30fps.mp4||多名志愿者在荒地里分散种植树苗，远景|生态修复|待复查：人物较小；仅看预览帧
+31972591|1920x1080|53s|29.97|JIUN-JE LIN|Community Reforestation Effort in Action|31972591/13623727_1920_1080_30fps.mp4||志愿者蹲下在红褐色土地上栽种树苗，戴帽子看不到脸|生态修复|待复查：近景人物，脸部是否被帽子遮挡；仅看预览帧
+7002694|1920x1080|20s|23.98|Everett Bumstead|Person Planting in the Forest|7002694/7002694-hd_1920_1080_24fps.mp4||伐空的山坡上有人在种树|生态修复|待复查：人物较小；仅看预览帧
+3210061|3840x2160|34s|25|Pressmaster|Ranges Of Hills Cover In Green Grass|3210061/3210061-hd_1920_1080_25fps.mp4|3210061/3210061-uhd_3840_2160_25fps.mp4|航拍起伏的绿色草坡丘陵，云影缓缓移动|生态修复|待复查：仅看预览帧
+37453578|3840x2160|26s|29.97|HÜSEYİN AVCI|Scenic Aerial View of Verdant Hillsides|37453578/15863648_1920_1080_30fps.mp4|37453578/15863650_3840_2160_30fps.mp4|航拍山坡上梯级植被带，林地向山下延伸|生态修复|待复查：仅看预览帧
+38348278|3840x2160|11s|29.97|Ht Jiang|Aerial View of Terraced Hills with Erosion Control|38348278/16284022_1920_1080_30fps.mp4|38348278/16284024_3840_2160_30fps.mp4|航拍山坡上的梯级种植带，防止水土流失|生态修复,渗漏风险|待复查：仅11秒；仅看预览帧
+40579802|3840x2160|17s|29.97|Marc Espejo|Aerial View of Lush Green Forest Edge|40579802/17340672_1920_1080_30fps.mp4|40579802/17340674_3840_2160_30fps.mp4|航拍森林逐渐过渡到开阔地|生态修复|待复查：仅看预览帧
+20663024|3840x2160|18s|23.98|Everett Bumstead|Tree Seedling in Tree Nursery Overtop Pan of Baby Trees|20663024/20663024-hd_1920_1080_24fps.mp4|20663024/20663024-uhd_3840_2160_24fps.mp4|航拍一排排整齐的树苗苗圃|生态修复|待复查：仅看单张缩略图
+34082104|3840x2160|11s|23.98|Richard Monteiro|Aerial View of Lush Forest Plantation|34082104/14455707_1920_1080_24fps.mp4|34082104/14455709_3840_2160_24fps.mp4|航拍整齐种植的林木行列，中间有红色小路|生态修复|待复查：仅看预览帧
+29820144|1920x1080|20s|25|film icabı|Aerial Views of Renewable Energy Sites|29820144/12808704_1920_1080_25fps.mp4||航拍风光场建设现场，光伏支架、风机塔筒与吊机|退役光伏风电|待复查：吊机字样；仅看预览帧
+20653303|3840x2160|17s|29.97|Tamoor Ahmed|Solar Plates|20653303/20653303-hd_1920_1080_30fps.mp4|20653303/20653303-uhd_3840_2160_30fps.mp4|俯拍工人在大片光伏板上作业，吊起一块白色板|退役光伏风电|待复查：是安装不是拆除，当作替代镜头；仅看单张缩略图
+8853463|1920x1080|19s|23.98|Los Muertos Crew|Three Men Safely Carrying Up A Solar Panel|8853463/8853463-hd_1920_1080_24fps.mp4||两名工人在屋顶抬着一块光伏板，戴安全帽|退役光伏风电|待复查：安装镜头，当作替代；人脸是否清晰；仅看单张缩略图
+8853484|1080x1920|10s|23.98|Los Muertos Crew|Man With Helmet Installing Solar Panels|8853484/8853484-hd_1080_1920_24fps.mp4||竖屏拍工人趴在屋顶光伏板上作业，戴黄色安全帽|退役光伏风电|待复查：竖屏1080x1920；安装镜头，当作替代；仅看单张缩略图
+9790070|3840x2160|33s|30|Kindel Media|Aerial View of a Solar Panel Parking Lot|9790070/9790070-hd_1920_1080_30fps.mp4|9790070/9790070-uhd_3840_2160_30fps.mp4|航拍停车场上空的一片光伏板|退役光伏风电|待复查：仅看单张缩略图
+9310079|3840x2160|48s|29.97|Kevin Krämer|Aerial view of a solar farm|9310079/9310079-hd_1920_1080_30fps.mp4|9310079/9310079-uhd_3840_2160_30fps.mp4|草地上一块块光伏板排开，黄昏|退役光伏风电|待复查：仅看单张缩略图
+12675044|1080x1920|56s|29.97|Altaf Shah|Drone Shot of a Solar Farm in a Countryside|12675044/12675044-hd_1080_1920_30fps.mp4||竖屏航拍一座光伏电站，一排排光伏板|退役光伏风电|待复查：竖屏1080x1920；仅看预览帧
+12665179|1080x1920|59s|29.97|Altaf Shah|Fields near Town|12665179/12665179-hd_1080_1920_30fps.mp4||竖屏航拍田野里的光伏板阵列和风机|退役光伏风电|待复查：竖屏1080x1920；仅看预览帧
+8382432|3840x2160|21s|29.97|Musko io|Windmills Near a Mining Site|8382432/8382432-hd_1920_1080_30fps.mp4|8382432/8382432-uhd_3840_2160_30fps.mp4|航拍风力发电机与旁边采石坑|退役光伏风电,矿坑回填|待复查：仅看单张缩略图
+12635601|1080x1920|36s|29.97|Altaf Shah|Wind Turbines on Field|12635601/12635601-hd_1080_1920_30fps.mp4||竖屏航拍田野上的一片风力发电机|退役光伏风电|待复查：竖屏1080x1920；风机机舱有无品牌；仅看预览帧
+39917077|3840x2160|13s|29.97|Clément Proust|Aerial View of Wind Turbine Maintenance in Scenic Landscape|39917077/17027480_1920_1080_30fps.mp4|39917077/17027482_3840_2160_30fps.mp4|航拍工人在风机塔下做检修|退役光伏风电|待复查：风机机舱品牌；仅看预览帧
+10342412|1920x1080|62s|24|Alex  Midence|Quarry of Cement|10342412/10342412-hd_1920_1080_24fps.mp4||航拍采石坑边几块白色废料堆区，前景是农田|磷石膏赤泥,固废堆场|待复查：是否为磷石膏堆未证实，只能当白色堆体替代；仅看单张缩略图
+32208156|2160x3840|38s|30|MELQUIZEDEQUE ALMEIDA|Heavy Machinery Operating on Red Earth Hills|32208156/13736728_1080_1920_30fps.mp4|32208156/13736730_2160_3840_30fps.mp4|竖屏拍红土丘陵上挖机与推土机作业|磷石膏赤泥,矿坑回填|待复查：竖屏2160x3840；红土是否像赤泥未证实；机身字样
+11841271|1920x1080|16s|59.94|Braeson Holland|Drone Footage of an Excavation|11841271/11841271-hd_1920_1080_60fps.mp4|"|航拍浅色大型料坑和积水池|磷石膏赤泥,尾矿库|待复查：白色粉状堆体未证实；仅看单张缩略图

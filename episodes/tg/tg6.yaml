@@ -1,0 +1,47 @@
+# 低硫铜钴矿焙烧 · 行业观察 第06集：热量和烟气，怎么都用起来？
+# 配音：配音_低硫铜钴矿（男10号，VoxCPM2），见那里的 说明.md。
+title: 热量和烟气，怎么都用起来？
+ep: 6
+series: 低硫铜钴矿焙烧 · 行业观察 06
+audio_dir: ../../配音_低硫铜钴矿
+spoken: ../../配音_低硫铜钴矿/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt]
+music_dir: ../../music
+music: {file: 499582_technology_bombinsound.mp3, start: 0, open_db: -9, duck_db: -20}
+lead: 2.4
+end_card: 5.0
+next: 六个项目跑下来，指标怎么样？
+
+lines:
+  - {id: TG06_01, cap: "第三层，是把热量和烟气都用起来，让整个系统算得过账。", keys: [热量和烟气], pause: 0.6}
+  - {id: TG06_02, cap: "富氧焙烧产出的烟气，二氧化硫浓度明显提升，制酸装置运行更经济。", keys: [明显提升], pause: 0.4}
+  - {id: TG06_03, cap: "系统里的热量也能梯级回收。", keys: [梯级回收], pause: 0.4}
+  - {id: TG06_04, cap: "余热可以用来预热入炉空气，也可以副产蒸汽。", keys: [预热入炉空气, 副产蒸汽], pause: 0.6}
+  - {id: TG06_05, cap: "这样一来，整套流程就形成了一个闭环。", keys: [闭环], pause: 0.4}
+  - {id: TG06_06, cap: "焙烧反应放出的热量维持焙烧本身，烟气送去制酸。", keys: [], pause: 0.4}
+  - {id: TG06_07, cap: "制酸工序产生的废酸，再循环回到前端给料系统。", keys: [循环回到前端], pause: 0.4}
+  - {id: TG06_08, cap: "热量、烟气、酸，各有去处，全流程能够自洽运行。", keys: [自洽运行], pause: 0.6}
+  - {id: TG06_09, cap: "思路讲完了，它在实际工程里表现怎么样？", keys: [实际工程], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 6432890, in: 1}}
+  - {at: TG06_01, clip: {px: 5501696, in: 1}, dim: 0.35, blur: 2}
+  - {at: TG06_02, clip: {px: 12891228, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG06_03, clip: {px: 37208838, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG06_04, clip: {px: 15536876, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG06_05, clip: {px: 7467279, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG06_06, clip: {px: 5846395, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG06_07, clip: {px: 16988587, in: 1}, dim: 0.45, blur: 4}
+  - {at: [TG06_08, 0.3], clip: {px: 10407687, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG06_09, clip: {px: 29308412, in: 1}, dim: 0.35, blur: 2}
+end: {clip: {px: 6618333, in: 1}}
+
+cards:
+  - {kind: hook, from: 0, to: [TG06_01, 0.25], kicker: "铜钴焙烧 · 06", title: "热量和烟气\n怎么都\n*用起来*？", line: "行业观察"}
+  - {kind: tag, from: [TG06_01, 0.35], to: TG06_01, text: "第三层：*热量和烟气都用起来*", y: 400}
+  - {kind: points, from: TG06_02, to: "TG06_04+0.5", title: "两样*都不浪费*", y: 430, rowH: 130,
+     items: [{num: "1", text: "SO₂ 浓度提升，制酸更经济", at: [TG06_02, 0.3]}, {num: "2", text: "余热预热入炉空气", at: [TG06_04, 0.15]}, {num: "3", text: "余热副产蒸汽", at: [TG06_04, 0.6]}]}
+  - {kind: cycle, from: TG06_05, to: "TG06_08+0.5", y: 800, r: 280, center: "全流程\n*闭环*",
+     items: [{text: "焙烧放热", at: [TG06_06, 0.1]}, {text: "烟气制酸", at: [TG06_06, 0.6]}, {text: "废酸返回", at: [TG06_07, 0.2]}, {text: "给料入炉", at: [TG06_07, 0.7]}]}
+  - {kind: tag, from: [TG06_09, 0.3], to: TG06_09, text: "实际工程*表现如何*？", y: 400}
+  - {kind: note, from: [TG06_01, 0.3], to: "TG06_09+0.3", text: "内容参考行业公开资料，属行业观点"}

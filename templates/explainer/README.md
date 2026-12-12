@@ -27,11 +27,23 @@ $py = "D:\anaconda\envs\huacheng\python.exe"
 | `render.py` | 用 Playwright 驱动 Edge/Chromium 逐帧画叠加层，ffmpeg 合成：压暗模糊、叠加层、暗角、颗粒、淡出、编码；出联系表 |
 | `check.py` | 帧数、规格、色彩标记、响度、冻帧、时长、SRT，写 `out/check.json` |
 | `deliver.py` | 复制成 docs/06 的交付文件夹，写 `素材来源.md` |
+| `relay.py`、`relay_far.py`、`s3.py`、`setup_far.sh` | 经 R2 中转、在 Grok Bot 的电脑上渲染：本机这边、远端那边、桶的客户端、远端装环境 |
 | `make_logo.py` | 从官网 logo 抠出透明底图标 `assets/logo_icon.png` |
 | `common.py` | 共用：找 ffmpeg、读 YAML、时间锚点换算 |
 | `demo/` | 测试用的两集 YAML 和生成测试素材的 `make_demo.py` |
 
 产物都在 `build/<名字>/`，成片在 `build/<名字>/out/`。`build/`、`work/`、`footage/`、`music/` 都不进 git。
+
+## 三套样式
+
+分集 YAML 顶层的 `style` 选样式，不写就是 `classic`：
+
+- `classic`：绿色高亮、深墨绿圆角卡片、白字描边字幕。建筑垃圾、球团等系列都是这套。
+- `brief`：「政策速读」样式，2026-12 固废监管系列首用。琥珀色笔刷高亮、炭黑方角卡片、深色字幕条，hook 右上角加描边大号集数，多了 `quote`（原文摘录）、`myth`（误区 / 正解）、`check`（打勾清单）、`steps`（步骤竖线）、`tiles`（大方块）五种卡片。角标和片尾卡还是品牌绿。
+
+- `audit`：「报告页」样式，2026-12 环评固废系列首用。卡片画成纸页：暖白纸、深蓝黑墨字、红笔下划线、红笔勾、印章，字幕在纸条上，hook 右上角一个红色集数印章。卡片写法和 brief 一样。
+
+写法见 [docs/03](../../docs/03_分集脚本格式.md) 的「style: brief」，样子见 [docs/04](../../docs/04_模板说明.md)。`demo/brief.yaml` 用到了所有新卡片，可以拿来试。
 
 ## 环境
 
@@ -43,6 +55,24 @@ conda env create -p D:/anaconda/envs/huacheng -f templates/explainer/environment
 - 浏览器：先找 Playwright 自带的 Chromium，没有就用本机的 Edge 或 Chrome，不用另外下载。
 - 字体：按顺序找思源黑体（Source Han Sans SC）、Noto Sans SC（Windows 11 自带 `NotoSansSC-VF.ttf`）、微软雅黑粗体。要指定就设环境变量 `HC_FONT` 指向字体文件。
 - 素材默认在仓库根目录的 `footage/<Pexels 编号>.mp4`，配乐在 `music/`；分集 YAML 可以用 `footage:`、`music_dir:` 改。
+
+## 在 Grok Bot 的电脑上渲染
+
+`relay.py` 把渲染交给 Grok Bot 的电脑，经 Cloudflare R2 中转（做法沿用 sop_creater 的中转）。配置在仓库根目录的 `render_server.json`（不进 git）：`r2` 一段是桶，`webhook` 一段是 routine 的地址和 `Authorization: Bearer …`。Grok 那边接受的任务格式写在 [给GrokBot_渲染任务格式.md](给GrokBot_渲染任务格式.md)。
+
+```powershell
+& $py -X utf8 templates/explainer/relay.py check                       # 只查配置和桶，不叫 Grok
+& $py -X utf8 templates/explainer/relay.py ping                        # 空跑一单：第一次顺便在那边装环境（10～20 分钟）
+& $py -X utf8 templates/explainer/relay.py prefetch episodes/tg/*.yaml # 让 Grok 先把这几集的 Pexels 素材下好
+& $py -X utf8 templates/explainer/relay.py render build/tg1 build/tg2  # 渲染，取回 build/<名字>/out/，跑 check.py
+& $py -X utf8 templates/explainer/relay.py render build/tg1 --preview  # 只出预览和联系表
+```
+
+- **素材不放本机：** 分集 YAML 写 `footage_list: 素材清单.txt`（docs/05 的格式），本机没有 `footage/<编号>.mp4` 的镜头，`build.py` 就记下它的 Pexels 下载链接，Grok 那边直接从 `videos.pexels.com` 下。镜头要 4K 版本就在 `clip` 里写 `k4: true`。
+- **上传的：** 程序、`setup_far.sh`、字体、logo、配音（按内容命名，传过不再传）。配乐在本机混进 `mix.wav`，所以配乐文件要在本机。
+- **出错就停：** 7 分钟没开工、5 分钟没心跳、超过 120 分钟或 Grok 报错，本机在桶里放取消标记并报原因；远端日志存到 `build/_relay_logs/`。这时可以改用本机 `render.py`。
+- **测试：** `relay.py render build/jz5 --preview --simulate` 不叫 Grok，在本机扮演远端走完整个来回（真的经过 R2），用来查中转本身。
+- 每叫一次算一次 Grok 的 routine 运行；配音和素材会经过 R2 和 Grok 在美国的电脑。
 
 ## 测试
 

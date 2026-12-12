@@ -1,0 +1,50 @@
+# 低硫铜钴矿焙烧 · 行业观察 第04集：不加燃料，低硫矿怎么自己烧起来？
+# 配音：配音_低硫铜钴矿（男10号，VoxCPM2），见那里的 说明.md。
+title: 不加燃料，低硫矿怎么自己烧起来？
+ep: 4
+series: 低硫铜钴矿焙烧 · 行业观察 04
+audio_dir: ../../配音_低硫铜钴矿
+spoken: ../../配音_低硫铜钴矿/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt]
+music_dir: ../../music
+music: {file: 499582_technology_bombinsound.mp3, start: 0, open_db: -9, duck_db: -20}
+lead: 2.4
+end_card: 5.0
+next: 富氧浓度，凭什么是技术核心？
+
+lines:
+  - {id: TG04_01, cap: "针对这些难题，国内科研团队开发了一项富氧强化悬浮焙烧技术。", keys: [富氧强化悬浮焙烧], pause: 0.4}
+  - {id: TG04_02, cap: "它的思路不是往炉子里补燃料，而是重新设计焙烧的反应路径。", keys: [反应路径], pause: 0.4}
+  - {id: TG04_03, cap: "用富氧空气代替普通空气，用悬浮强化反应代替传统焙烧。", keys: [富氧空气, 悬浮强化反应], pause: 0.6}
+  - {id: TG04_04, cap: "传统沸腾焙烧调节气氛，反应往往慢半拍。", keys: [慢半拍], pause: 0.4}
+  - {id: TG04_05, cap: "悬浮焙烧则精准控制气流速度、浆化给料和颗粒的悬浮停留。", keys: [气流速度, 浆化给料, 悬浮停留], pause: 0.4}
+  - {id: TG04_06, cap: "炉温和氧势因此能快速跟着调整，这是低硫矿实现自持焙烧的关键。", keys: [自持焙烧], pause: 0.7}
+  - {id: TG04_07, cap: "这套技术可以拆成三层来看，第一层是给料。", keys: [给料], pause: 0.4}
+  - {id: TG04_08, cap: "矿浆浆化后喷入炉内，和循环含酸溶液混合，进入反应区。", keys: [含酸溶液], pause: 0.4}
+  - {id: TG04_09, cap: "硫品位、钴铜比不同的矿石，都能靠给料动态调节，匹配合适的炉内条件。", keys: [动态调节], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 19923954, in: 1}}
+  - {at: TG04_01, clip: {px: 8852606, in: 0.5}, dim: 0.35, blur: 2}
+  - {at: TG04_02, clip: {px: 10187915, in: 1}, dim: 0.45, blur: 4}
+  - {at: [TG04_03, 0.5], clip: {px: 20522546, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG04_04, clip: {px: 39747457, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG04_05, clip: {px: 15168373, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG04_06, clip: {px: 7341421, in: 0.5}, dim: 0.45, blur: 4}
+  - {at: TG04_07, clip: {px: 4324080, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG04_08, clip: {px: 10407687, in: 1}, dim: 0.45, blur: 4}
+  - {at: TG04_09, clip: {px: 855239, in: 1}, dim: 0.45, blur: 4}
+end: {clip: {px: 10386895, in: 2}}
+
+cards:
+  - {kind: hook, from: 0, to: [TG04_01, 0.25], kicker: "铜钴焙烧 · 04", title: "不加燃料\n低硫矿怎么\n*自己烧起来*？", line: "行业观察"}
+  - {kind: tag, from: [TG04_01, 0.35], to: TG04_01, text: "富氧强化*悬浮焙烧*", sub: "国内科研团队开发", y: 400}
+  - {kind: compare, from: TG04_02, to: "TG04_03+0.5", y: 420, rowH: 116, at: [[TG04_02, 0.3], [TG04_03, 0.2], [TG04_03, 0.6]],
+     left: {title: "老办法", tone: bad, items: ["补燃料", "普通空气", "传统焙烧"]}, right: {title: "新思路", tone: g, items: ["*重构反应路径*", "*富氧空气*", "*悬浮强化*"]}}
+  - {kind: points, from: TG04_04, to: "TG04_06+0.5", title: "悬浮焙烧*控什么*", y: 430, rowH: 130,
+     items: [{num: "1", text: "气流速度", at: [TG04_05, 0.2]}, {num: "2", text: "浆化给料", at: [TG04_05, 0.45]}, {num: "3", text: "颗粒悬浮停留", at: [TG04_05, 0.75]}]}
+  - {kind: flow, from: TG04_07, to: "TG04_09+0.5", title: "第一层：*柔性给料*", y: 380, h: 760,
+     nodes: [{id: a, text: "矿浆浆化", x: 486, y: 150, tone: in, at: [TG04_08, 0.05]}, {id: b, text: "混合含酸溶液", x: 486, y: 330, at: [TG04_08, 0.55]},
+             {id: c, text: "喷入反应区", x: 486, y: 510, tone: prod, at: [TG04_08, 0.85]}, {id: d, text: "按矿石动态调节", x: 486, y: 680, tone: prod, at: [TG04_09, 0.5]}],
+     edges: [[a, b, ""], [b, c, ""], [c, d, "硫品位 · 钴铜比"]]}
+  - {kind: note, from: [TG04_01, 0.3], to: "TG04_09+0.3", text: "内容参考行业公开资料，属行业观点"}

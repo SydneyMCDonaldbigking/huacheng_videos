@@ -1,0 +1,104 @@
+5519941|3840x2160|10s|29.97|Pavel Danilyuk|A Person Signing a Contract|5519941/5519941-hd_1920_1080_30fps.mp4|5519941/5519941-uhd_3840_2160_30fps.mp4|手持笔在合同上签字的特写，旁边另一只手按住纸张|签约|
+8471105|1920x1080|25s|25|Thirdman|Close Up Video of a Person Signing a Document|8471105/8471105-hd_1920_1080_25fps.mp4||桌边双手按在文件旁，商务洽谈的手部镜头|签约|手与袖口，无脸；待复查：仅有单张缩略图
+8731585|1080x1920|13s|25|Mikhail Nilov|People Signing Documents|8731585/8731585-hd_1080_1920_25fps.mp4||竖屏，戴戒指的手握笔在文件上签字，近景|签约|竖屏；待复查：文件上字很小，需确认是否可读；仅有单张缩略图
+8440330|3840x2160|20s|25|Kampus Production|People Shaking Hands on a Business Deal|8440330/8440330-hd_1920_1080_25fps.mp4|8440330/8440330-uhd_3840_2160_25fps.mp4|特写：一只手压着合同、另一只手握笔，桌面上的签约场景|签约|待复查：仅有单张缩略图
+6101696|4096x2160|17s|30|KATRIN BOLOVTSOVA|People Shaking Hands|6101696/6101696-hd_2048_1080_30fps.mp4|6101696/6101696-uhd_4096_2160_30fps.mp4|深色背景里两人握手，手中拿着文件，只拍到躯干和手|签约|画面上半段无脸；1080p文件为2048x1080
+6615523|3840x2160|10s|25|Tima Miroshnichenko|Blue Plans|6615523/6615523-hd_1920_1080_25fps.mp4|6615523/6615523-uhd_3840_2160_25fps.mp4|深色蓝图平铺在桌面，手在图纸上移动|图纸设计|
+6615304|3840x2160|20s|25|Tima Miroshnichenko|Female Architect Hands Working on Project|6615304/6615304-hd_1920_1080_25fps.mp4|6615304/6615304-uhd_3840_2160_25fps.mp4|女建筑师的双手在平铺的蓝图上指点绘制|图纸设计|无脸
+4941456|1920x1080|12s|25|Tima Miroshnichenko|A Man Working on a Machine Design|4941456/4941456-hd_1920_1080_25fps.mp4||双手用尺和量角器在图纸上制图|图纸设计|
+6615508|3840x2160|14s|25|Tima Miroshnichenko|Person Using Compass to Measure|6615508/6615508-hd_1920_1080_25fps.mp4|6615508/6615508-uhd_3840_2160_25fps.mp4|圆规与手在建筑立面图上作图|图纸设计|
+6281080|3840x2160|23s|24|Yaroslav Shuraev|Video of Floor Plan Drawings|6281080/6281080-hd_1920_1080_24fps.mp4|6281080/6281080-uhd_3840_2160_24fps.mp4|桌面上的平面图、三角尺与眼镜，手在图纸上比画|图纸设计|
+7646443|3840x2160|12s|25|Alena Darmel|Close-Up View of People Checking a Blueprint|7646443/7646443-hd_1920_1080_25fps.mp4|7646443/7646443-uhd_3840_2160_25fps.mp4|几只手同时指着桌上的施工图纸讨论|图纸设计|
+31575760|3840x2160|13s|29.97|Allan González|3D Engineering Design on Laptop at University|31575760/13456489_1920_1080_30fps.mp4|31575760/13456491_3840_2160_30fps.mp4|笔记本电脑屏幕上的三维工程设计模型，旁边有人|图纸设计|待复查：屏幕界面有无品牌字；旁边人物面部是否入镜
+12719031|3840x2160|20s|23.98|K|Roofs of Industrial Buildings|12719031/12719031-hd_1920_1080_24fps.mp4|12719031/12719031-uhd_3840_2160_24fps.mp4|俯拍破旧厂房的锈蚀屋顶，周边空地|老厂房|无招牌；仅有单张缩略图
+34383400|3840x2160|61s|59.94|Wayne Speedy|Aerial View of Abandoned Industrial Factory Site|34383400/14566098_1920_1080_60fps.mp4|34383400/14566100_3840_2160_60fps.mp4|航拍旧厂区，红砖建筑与高烟囱，晴天|老厂房,航拍|待复查：建筑立面上有无字
+10672816|1920x1080|18s|29.97|Amar Preciado|Old Factory in Town|10672816/10672816-hd_1920_1080_30fps.mp4||俯拍老厂区与高耸的砖烟囱，周围农田与房屋|老厂房,航拍|待复查：仅有单张缩略图，地面有无字
+33405903|3840x2160|16s|29.97|David Pickup|Aerial View of Industrial Brick Factory|33405903/14219875_1920_1080_30fps.mp4|33405903/14219879_3840_2160_30fps.mp4|航拍红砖老工厂，烟囱林立，晴天|老厂房,航拍|待复查：有无招牌字
+29055924|3840x2160|11s|29.97|David Pickup|Aerial View of Historic Industrial Chimney|29055924/12559612_1920_1080_30fps.mp4|29055924/12559614_3840_2160_30fps.mp4|绕拍老式砖砌烟囱，蓝天|老厂房,烟囱|
+32460367|2160x3840|12s|30|David Pickup|Dramatic Industrial Brick Chimney Aerial View|32460367/13844389_1080_1920_30fps.mp4|32460367/13844391_2160_3840_30fps.mp4|竖屏，两根老砖烟囱在草地上，蓝天|老厂房,烟囱|竖屏
+31025169|3840x2160|16s|24|K|Aerial View of Industrial Chemical Plant|31025169/13261394_1920_1080_24fps.mp4|31025169/13261396_3840_2160_24fps.mp4|航拍化工厂全貌，管廊与罐区，晴天|化工厂外景,航拍|
+30282136|3840x2160|46s|59.94|Toàn BDS|Aerial View of Large Industrial Chemical Plant|30282136/12981357_1920_1080_60fps.mp4|30282136/12981360_3840_2160_60fps.mp4|航拍大型化工园区，球罐与厂房|化工厂外景,航拍|待复查：蓝色厂房顶是否有字
+29959331|3840x2160|31s|59.94|Toàn BDS|Aerial View of Industrial Manufacturing Plant|29959331/12856541_1920_1080_60fps.mp4|29959331/12856543_3840_2160_60fps.mp4|航拍化工装置区，塔与管廊密集|化工厂外景,航拍|
+14004541|3840x2160|106s|59.94|Jaxon Matthew Willis|Drone Footage of an Industrial Plant|14004541/14004541-hd_1920_1080_60fps.mp4|14004541/14004541-uhd_3840_2160_60fps.mp4|航拍蓝天下的工业厂区，冷却塔与大型设备|化工厂外景,航拍|长片，可截取一段
+30282132|3840x2160|32s|59.94|Toàn BDS|Aerial View of Industrial Complex with Storage Tanks|30282132/12981339_1920_1080_60fps.mp4|30282132/12981342_3840_2160_60fps.mp4|航拍化工厂，储罐与装置错落|化工厂外景,航拍|
+30899937|3840x2160|40s|59.94|Toàn BDS|Aerial View of Industrial Production Plant|30899937/13212141_1920_1080_60fps.mp4|30899937/13212147_3840_2160_60fps.mp4|航拍大型钢结构厂房屋顶，橙蓝相间|化工厂外景,航拍|待复查：屋顶有无字
+5486799|3840x2160|25s|23.98|K|Aerial View of Industrial Area|5486799/5486799-hd_1920_1080_24fps.mp4|5486799/5486799-uhd_3840_2160_24fps.mp4|航拍化工装置高塔与管道，近景推进|化工厂外景,航拍|
+6060194|3840x2160|31s|29.97|Tom Fisk|Aerial Footage of An Industrial Complex|6060194/6060194-hd_1920_1080_30fps.mp4|6060194/6060194-uhd_3840_2160_30fps.mp4|航拍工业园区，建筑与设备群|化工厂外景,航拍|待复查：下方小车是否有字
+34527269|4096x2160|65s|23.98|SHOX ART|Sunset Industrial Skyline with Smoke|34527269/14628669_2048_1080_24fps.mp4|34527269/14628671_4096_2160_24fps.mp4|日落时分工厂烟囱冒烟的远景|化工厂外景,烟囱尾气|偏暗，适合收尾；1080p文件为2048x1080
+12891229|3840x2160|15s|30|Luke Nomad|Clear Sky over Refinery|12891229/12891229-hd_1920_1080_30fps.mp4|12891229/12891229-uhd_3840_2160_30fps.mp4|晴空下炼油厂装置与白色储罐，远处山脉|炼油厂,化工厂外景,航拍|待复查：仅有单张缩略图，未逐帧确认
+12891231|3840x2160|40s|30|Luke Nomad|Drone Shot of an Oil Refinery|12891231/12891231-hd_1920_1080_30fps.mp4|12891231/12891231-uhd_3840_2160_30fps.mp4|航拍炼油厂装置区|炼油厂,航拍|待复查：仅有单张缩略图，未逐帧确认
+10396407|3840x2160|33s|29.97|Tom Fisk|Aerial View of Oil Refinery Plant|10396407/10396407-hd_1920_1080_30fps.mp4|10396407/10396407-hd_3840_2160_30fps.mp4|夜间灯光通明的炼油装置航拍|炼油厂,航拍|夜景；待复查：仅有单张缩略图
+10386901|3840x2160|36s|29.97|Tom Fisk|Drone Footage of an Oil Refinery|10386901/10386901-hd_1920_1080_30fps.mp4|10386901/10386901-hd_3840_2160_30fps.mp4|航拍炼油厂橙红色塔群|炼油厂,航拍|待复查：仅有单张缩略图
+29959248|3840x2160|39s|59.94|Toàn BDS|Aerial View of Coastal Industrial Complex|29959248/12856501_1920_1080_60fps.mp4|29959248/12856503_3840_2160_60fps.mp4|航拍沿海炼化一体化厂区，装置与绿地|炼油厂,航拍|
+29959194|3840x2160|65s|59.94|Toàn BDS|Aerial View of Industrial Refinery Complex|29959194/12856471_1920_1080_60fps.mp4|29959194/12856473_3840_2160_60fps.mp4|航拍大型炼油综合体，远处有山|炼油厂,航拍|长片
+30899591|3840x2160|26s|59.94|Toàn BDS|Aerial View of Industrial Plant and Storage Tanks|30899591/13210834_1920_1080_60fps.mp4|30899591/13210838_3840_2160_60fps.mp4|航拍炼油厂高塔与一排白色球罐|炼油厂,航拍|
+4404093|3840x2160|69s|24|K|A Drone Shot Over the Refinery by the River|4404093/4404093-hd_1920_1080_24fps.mp4|4404093/4404093-uhd_3840_2160_24fps.mp4|正上方俯拍炼油装置与蒸汽|炼油厂,航拍|待复查：下方有无字
+4631982|4096x2160|81s|25|cottonbro studio|A person holding yellow powder in their hands|4631982/4631982-hd_2048_1080_25fps.mp4|4631982/4631982-uhd_4096_2160_25fps.mp4|特写：白衣人双手捧着黄色粉末|硫黄|待复查：并非工业硫黄原料，仅作黄色粉粒形似替代；1080p文件为2048x1080
+16291674|3840x2160|15s|59.94|Bhupendra Kumar|A man holding a sack of yellow grains|16291674/16291674-hd_1920_1080_60fps.mp4|16291674/16291674-uhd_3840_2160_60fps.mp4|麻袋里的黄色颗粒特写|硫黄|待复查：实为黄色谷物颗粒，仅形似硫黄；仅有单张缩略图
+30911532|3840x2160|28s|29.97|K|Aerial View of Quarry Stone Conveyor System|30911532/13223619_1920_1080_30fps.mp4|30911532/13223621_3840_2160_30fps.mp4|航拍矿场破碎筛分与输送带，碎石倾倒|磷矿|矿山替代，非磷矿专属
+17275455|3840x2160|12s|30|Siarhei Dalivelia|An aerial view of a large sand dune and a large open pit|17275455/17275455-hd_1920_1080_30fps.mp4|17275455/17275455-uhd_3840_2160_30fps.mp4|航拍橘红色土层的大型露天矿坑与运输线|磷矿|矿山替代，非磷矿专属；待复查：仅有单张缩略图
+30911544|3840x2160|28s|29.97|K|Industrial Stone Crushing at Quarry Site|30911544/13223321_1920_1080_30fps.mp4|30911544/13223323_3840_2160_30fps.mp4|采石场破碎设备出料与碎石堆|磷矿|矿石加工替代，非磷矿专属
+38633002|3840x2160|48s|29.97|Vlad Vasnetsov|Aerial View of Quarry Conveyor System|38633002/16408628_1920_1080_30fps.mp4|38633002/16408631_3840_2160_30fps.mp4|航拍矿场输送带与破碎线|磷矿|矿石加工替代，非磷矿专属；待复查
+31401863|3840x2160|9s|50|David Pichman|Person Holding Plant Fertilizer in Hand|31401863/13397795_1920_1080_50fps.mp4|31401863/13397797_3840_2160_50fps.mp4|手掌托着黑灰色圆粒肥料近景|化肥颗粒|
+11324000|3840x2160|26s|29.97|emirkhan bal|Bags Going to Trailer from Machine|11324000/11324000-hd_1920_1080_30fps.mp4|11324000/11324000-uhd_3840_2160_30fps.mp4|工厂传送带把袋装成品送上卡车|化肥颗粒|待复查：仅有单张缩略图，袋上有无字
+11326416|3840x2160|17s|29.97|emirkhan bal|White Bags on Conveyor Belt|11326416/11326416-hd_1920_1080_30fps.mp4|11326416/11326416-uhd_3840_2160_30fps.mp4|白色袋装物料在传送带上输送，蓝天背景|化肥颗粒|待复查：仅有单张缩略图
+7152168|3840x2160|19s|24|Rūdolfs Klintsons|A Footage of a Rock Salt Pouring on a Table|7152168/7152168-hd_1920_1080_24fps.mp4|7152168/7152168-uhd_3840_2160_24fps.mp4|白色颗粒倾泻堆成小山，黑底|化肥颗粒|实为岩盐，仅形似白色颗粒
+5121751|3840x2160|14s|25|ArtHouse Studio|Flowing Molten Steel|5121751/5121751-hd_1920_1080_25fps.mp4|5121751/5121751-uhd_3840_2160_25fps.mp4|钢水从炉口奔流而下，火花四溅|电炉熔炼|
+5121754|3840x2160|17s|25|ArtHouse Studio|Flowing Molten Steel|5121754/5121754-hd_1920_1080_25fps.mp4|5121754/5121754-uhd_3840_2160_25fps.mp4|炉前出钢，钢水倾泻并喷出火花|电炉熔炼|
+5121741|3840x2160|14s|25|ArtHouse Studio|Worker controlling the Melted Metal Coming out of Furnace|5121741/5121741-hd_1920_1080_25fps.mp4|5121741/5121741-uhd_3840_2160_25fps.mp4|工人在炉前操控出钢，炽热钢水流出|电炉熔炼|有工人，距离较远
+6997592|1920x1080|15s|25|Mike Sangma|A Video Footage of an Industrial Work|6997592/6997592-hd_1920_1080_25fps.mp4||钢厂车间里炉前钢包与喷溅的火光|电炉熔炼|
+6997690|1920x1080|9s|25|Mike Sangma|People Working on a Heavy Industry|6997690/6997690-hd_1920_1080_25fps.mp4||昏暗钢厂车间里钢包吊运，灯光闪烁|电炉熔炼|9秒，偏短
+33939016|3840x2160|18s|30|aksinfo7 universe|Molten Metal Being Poured in Forging Process|33939016/14402056_1920_1080_30fps.mp4|33939016/14402058_3840_2160_30fps.mp4|坩埚中炽热熔融金属被倾倒的特写|电炉熔炼|
+38842352|1080x1920|9s|59.94|Sathish Kumar|Steel Factory Molten Metal Pouring Process|38842352/16511598_1080_1920_60fps.mp4||竖屏，钢厂车间里钢水浇注的远景|电炉熔炼|竖屏；9秒，偏短
+27513363|3840x2160|22s|30|Sururi Ballıdağ Director|A crane is lifting a large piece of metal|27513363/12156165_1920_1080_30fps.mp4|27513363/12156167_3840_2160_30fps.mp4|黄色汽车吊吊起蓝色大型设备，地面有人|吊装|待复查：吊车或设备上是否有品牌字
+9343478|3840x2160|17s|60|岳威 梁|Video of Metals Hanging in the Crane|9343478/9343478-hd_1920_1080_30fps.mp4|9343478/9343478-uhd_3840_2160_30fps.mp4|蓝天下塔吊吊着钢构件|吊装|待复查：仅有单张缩略图
+28832802|2160x3840|15s|30|shiva rijal|Construction Worker Securing Steel Beam Outdoors|28832802/12490020_1080_1920_30fps.mp4|28832802/12490022_2160_3840_30fps.mp4|竖屏，工人在钢结构上固定吊起的钢梁|吊装,工人|竖屏
+6160043|3840x2160|26s|24|K|Suspended Crane Hook Block|6160043/6160043-hd_1920_1080_24fps.mp4|6160043/6160043-uhd_3840_2160_24fps.mp4|蓝天前摆动的起重吊钩|吊装|
+34298563|1080x1920|55s|23.98|SHOX ART|Tower Crane Lifting at Construction Site|34298563/14530741_1080_1920_24fps.mp4||竖屏，塔吊在施工现场吊运|吊装|竖屏；很长，可截取
+28863648|2160x3840|17s|31.58|shiva rijal|Construction Worker on Industrial Crane Steel Beam|28863648/12498402_1080_1920_32fps.mp4|28863648/12498406_2160_3840_32fps.mp4|竖屏，吊车起吊钢梁，工人在高处作业|吊装,工人|竖屏
+39933088|3840x2160|11s|29.97|Sergei Starostin|Construction Site with Lifting Concrete Pipes Outdoors|39933088/17040340_1920_1080_30fps.mp4|39933088/17040353_3840_2160_30fps.mp4|吊车吊起大型管段，现场作业|吊装,管道|
+31025164|3840x2160|19s|24|K|Aerial View of Large Industrial Storage Tank|31025164/13261694_1920_1080_24fps.mp4|31025164/13261696_3840_2160_24fps.mp4|航拍大型白色立式储罐与防火堤|储罐施工,航拍|偏罐体成品，非施工过程
+33682128|3840x2160|57s|29.97|Toàn BDS|Aerial View of Industrial Storage Tank Facility|33682128/14308536_1920_1080_30fps.mp4|33682128/14308540_3840_2160_30fps.mp4|航拍成片大型储罐区|储罐施工,航拍|偏罐区全景；待复查：罐体上有无字
+4324072|3840x2160|19s|24|K|Drone Footage Of A Circular Storage Tank|4324072/4324072-hd_1920_1080_24fps.mp4|4324072/4324072-uhd_3840_2160_24fps.mp4|俯拍圆形储罐顶部与管道、扶梯|储罐施工,管道,航拍|
+29937349|3840x2160|32s|29.97|Toàn BDS|Aerial View of Industrial Complex with Storage Tanks|29937349/12848732_1920_1080_30fps.mp4|29937349/12848734_3840_2160_30fps.mp4|航拍储罐区与周边装置，绿地|储罐施工,航拍|
+6034674|3840x2160|39s|29.97|Tom Fisk|Storage Tanks In an Industrial Complex|6034674/6034674-hd_1920_1080_30fps.mp4|6034674/6034674-uhd_3840_2160_30fps.mp4|俯拍大型储罐群，由近及远|储罐施工,航拍|
+38779100|1920x1080|16s|25|Kiwi and Camera|High-Tech Traffic Management Control Room|38779100/16477693_1920_1080_25fps.mp4||宽敞的控制中心，操作员坐在成排屏幕前|控制室|交通监控主题，屏幕为通用画面；待复查：屏幕上有无可读字
+38779108|1920x1080|14s|25|Kiwi and Camera|High-Tech Control Room in Action|38779108/16477699_1920_1080_25fps.mp4||操作员背对镜头盯着多块监控屏|控制室|背影；待复查：屏幕上有无可读字
+6442792|1920x1080|12s|24|ArtHouse Studio|Person Operating Button Panel|6442792/6442792-hd_1920_1080_24fps.mp4||手在亮着彩色灯的控制面板上按键|控制室,仪表检测|
+28886877|1920x1080|11s|30|ranjeet .|Technician Operating Electrical Control Panel|28886877/12504681_1920_1080_30fps.mp4||技术员手按控制柜上的红蓝按钮|控制室|面部在画面左边缘，可裁掉
+13550579|1920x1080|10s|50|Ankit Rainloure|Close up of a Panel with Blinking Luminous Buttons|13550579/13550579-hd_1920_1080_50fps.mp4||控制面板上闪烁的发光按键特写|控制室|待复查：仅有单张缩略图
+6046358|3840x2160|35s|24|K|Professional Welding Steel|6046358/6046358-hd_1920_1080_24fps.mp4|6046358/6046358-uhd_3840_2160_24fps.mp4|焊接钢材，火花飞溅的近景|焊接|
+6046350|3840x2160|35s|24|K|A Worker Welding Steel|6046350/6046350-hd_1920_1080_24fps.mp4|6046350/6046350-uhd_3840_2160_24fps.mp4|焊工在钢构件上焊接，蓝白弧光|焊接|面罩遮挡
+31806786|3840x2160|13s|25|Dominik Zítka|Metal Fabrication Welding in Workshop|31806786/13550737_1920_1080_25fps.mp4|31806786/13550741_3840_2160_25fps.mp4|焊接火花与青绿色弧光特写|焊接|
+38533876|1920x1080|13s|50|Om Prakash|Industrial Welding Process in Factory Setting|38533876/16366468_1920_1080_50fps.mp4||工厂内焊接蓝色强光闪现|焊接|
+11800598|1920x1080|13s|30|Somen Sarkar|Welding Device Working|11800598/11800598-hd_1920_1080_30fps.mp4||管道焊接，蓝色弧光与飞溅火花|焊接,管道|待复查：仅有单张缩略图
+4941470|1920x1080|11s|50|Tima Miroshnichenko|Person Welding a Metal Cylinder|4941470/4941470-hd_1920_1080_25fps.mp4||手持焊枪焊接金属圆筒|焊接|
+4159862|1920x1080|19s|29.97|Pawel Film|A Person Welding Steel in the Workshop|4159862/4159862-hd_1920_1080_30fps.mp4||车间内大量焊接火花四射，工人背影|焊接,工人|
+27212748|2160x3840|11s|30|Sururi Ballıdağ Director|A man welding a pipe with a large pipe|27212748/12096246_1080_1920_30fps.mp4|27212748/12096248_2160_3840_30fps.mp4|竖屏，工人焊接大口径钢管|焊接,管道|竖屏
+10590044|1920x1080|20s|60|tejinder ladi photography|Workers Welding at Factory|10590044/10590044-hd_1920_1080_30fps.mp4||工人在厂内焊接，蓝色弧光，红色背景|焊接|待复查：仅有单张缩略图，背景有无字
+29913840|3840x2160|11s|23.98|Mario Spencer|Industrial Welding in Action: Close-Up Shot|29913840/12840126_1920_1080_24fps.mp4|29913840/12840130_3840_2160_24fps.mp4|焊枪在钢结构上焊接，火花红亮|焊接|
+40197522|1080x1920|29s|30|Messiedo Xadinho|Industrial Pipes with Night Sky Background|40197522/17173489_1080_1920_30fps.mp4||竖屏，管道架设在夜空背景下|管道|竖屏
+35596447|2160x3840|11s|30|Mumtaz Niazi|Industrial Power Plant Pipes and Chimneys|35596447/15085085_1080_1920_30fps.mp4|35596447/15085087_2160_3840_30fps.mp4|竖屏，粉色管道与高大设备、烟囱|管道,化工厂外景|竖屏
+10101925|3840x2160|43s|29.97|Tom Fisk|Rising Shot of an Industrial Area|10101925/10101925-hd_1920_1080_30fps.mp4|10101925/10101925-hd_3840_2160_30fps.mp4|航拍上升，设备与管道密集的工业区|管道,化工厂外景,航拍|待复查：仅有单张缩略图
+29466433|1920x1080|54s|30|Max Torque Cans|Industrial Metal Pipe Bending Process|29466433/12684472_1920_1080_30fps.mp4||管道弯制机在作业|管道|待复查：机器上有无品牌字
+5434220|1920x1080|17s|23.98|Everett Bumstead|Back View of Workers Walking in Construction Site|5434220/5434220-hd_1920_1080_24fps.mp4||橙色反光背心的工人背影走进施工现场|工人|背影
+5434223|1920x1080|24s|23.98|Everett Bumstead|Workers Walking in Construction Site|5434223/5434223-hd_1920_1080_24fps.mp4||戴红色安全帽、穿反光背心的工人在施工现场行走|工人|待复查：个别人脸较清晰
+7006397|1920x1080|10s|23.98|Everett Bumstead|A Low Angle Shot of a Person Walking Between Plants|7006397/7006397-hd_1920_1080_24fps.mp4||工人背对镜头在设备与轨道间行走|工人|背影
+32244799|3840x2160|10s|50|Usman AbdulrasheedGambo|Construction Workers on an Elevated Platform|32244799/13752037_1920_1080_50fps.mp4|32244799/13752039_3840_2160_50fps.mp4|多名工人在高处平台作业的中远景|工人|远景
+36093699|2160x3840|18s|29.97|Castra Dem|Factory Chimney Emitting Thick Smoke Under Blue Sky|36093699/15307102_1080_1920_30fps.mp4|36093699/15307104_2160_3840_30fps.mp4|竖屏，浓白色烟尾在蓝天下翻滚|烟囱尾气|竖屏；固定镜头但烟在动
+40434385|3840x2160|22s|29.97|Ike Unger|Aerial View of Industrial Plant with Smoke Emission|40434385/17276684_1920_1080_30fps.mp4|40434385/17276686_3840_2160_30fps.mp4|航拍工厂白色蒸汽升入蓝天，下方是厂区|烟囱尾气,航拍|
+40434388|3840x2160|40s|29.97|Ike Unger|Aerial View of Industrial Plant Emitting Vapor|40434388/17276774_1920_1080_30fps.mp4|40434388/17276776_3840_2160_30fps.mp4|航拍工厂白色蒸汽升腾，蓝天|烟囱尾气,航拍|
+36621694|3840x2160|20s|25|Joerg Hartmann|Chimney Emitting Smoke Against Blue Sky|36621694/15526710_1920_1080_25fps.mp4|36621694/15526712_3840_2160_25fps.mp4|屋顶上的小烟囱冒出细淡的烟，天空明亮|烟囱尾气|固定镜头
+6534497|3840x2160|19s|24|K|Aerial Footage of a Power Plant|6534497/6534497-hd_1920_1080_24fps.mp4|6534497/6534497-uhd_3840_2160_24fps.mp4|航拍电厂冷却塔排出白色水汽，阴云|烟囱尾气,航拍|
+6618025|3840x2160|31s|24|K|A Video Footage of a Smokestack|6618025/6618025-hd_1920_1080_24fps.mp4|6618025/6618025-uhd_3840_2160_24fps.mp4|蓝天下烟囱冒出大团白烟|烟囱尾气|待复查：烟囱旁设备有无字
+19950828|3840x2160|18s|23.98|K|A coal chimney emitting smoke into the sky|19950828/19950828-hd_1920_1080_24fps.mp4|19950828/19950828-uhd_3840_2160_24fps.mp4|蓝天下煤电烟囱喷出浓白蒸汽|烟囱尾气|待复查：仅有单张缩略图
+30528481|1214x2160|18s|29.97|Selim Karadayı|Aerial View of Industrial Chimney at Sunset|30528481/13077302_1080_1922_30fps.mp4||日落天空下一排高烟囱，淡淡烟气|烟囱尾气|竖屏，文件为1080x1922；偏暗
+6791697|3840x2160|21s|24|K|Video of a Rotating Flame|6791697/6791697-hd_1920_1080_24fps.mp4|6791697/6791697-uhd_3840_2160_24fps.mp4|燃烧器火焰旋转，中心红色，周围蓝橙光|燃烧器火焰|
+6791696|3840x2160|11s|24|K|Burning Flame from a Burner|6791696/6791696-hd_1920_1080_24fps.mp4|6791696/6791696-uhd_3840_2160_24fps.mp4|燃烧器内火焰旋转的俯拍近景|燃烧器火焰|
+35451877|1920x1080|51s|29.97|Diego Castro Calderon|Industrial Furnace with Glowing Fire Inside|35451877/15019546_1920_1080_30fps.mp4||工业炉膛内火焰熊熊燃烧|燃烧器火焰|
+5571796|1920x1080|15s|23.98|Monsieur Sylvain|Close Up Video of Blue Flame|5571796/5571796-hd_1920_1080_24fps.mp4||蓝色气体火焰从喷嘴喷出的特写|燃烧器火焰|
+10666165|1080x1920|11s|29.97|Andy Arthur|A Flare Stack under a Cloudy Sky|10666165/10666165-hd_1080_1920_30fps.mp4||竖屏，火炬塔顶端喷出橘色火焰，蓝天|燃烧器火焰,烟囱尾气|竖屏；待复查：仅有单张缩略图
+5499030|1920x1080|26s|50|Bonus Studio|Pressure Gauge of a Machine|5499030/5499030-hd_1920_1080_25fps.mp4||红色设备上的压力表与小仪表|仪表检测|待复查：表盘或铭牌上有无字
+5571842|1920x1080|10s|23.98|Monsieur Sylvain|Close-Up Video of a Pressure Gauge|5571842/5571842-hd_1920_1080_24fps.mp4||墙上并排压力表指针特写|仪表检测|待复查：表盘有无品牌字
+4941365|1920x1080|9s|50|Tima Miroshnichenko|A Gauge Pointer Rising|4941365/4941365-hd_1920_1080_25fps.mp4||配电盘上的模拟表头，指针上升|仪表检测|9秒，偏短；待复查：表头有无字
+9468765|3840x2160|12s|24|K|Closeup Video of a Temperature Gauge|9468765/9468765-hd_1920_1080_24fps.mp4|9468765/9468765-uhd_3840_2160_24fps.mp4|不锈钢温度表盘近景|仪表检测|待复查：仅有单张缩略图，表盘有无字

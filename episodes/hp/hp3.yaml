@@ -1,0 +1,52 @@
+# 环评固废 · 避坑速读 第03集：可能是危废，却写成一般固废？
+# 配音：配音_环评固废（男10号，VoxCPM2），见那里的 说明.md。资料和核对见 画城_环评固废_7集计划与配音稿.md。
+title: 可能是危废，却写成一般固废？
+ep: 3
+series: 环评固废 · 避坑速读 03
+style: audit
+audio_dir: ../../配音_环评固废
+spoken: ../../配音_环评固废/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../gf/素材清单_A.txt, ../gf/素材清单_B.txt, ../qt/素材清单_A.txt, ../qt/素材清单_B.txt, ../ls/素材清单_A.txt, ../ls/素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 331488_serious_business_audiodollar.mp3, start: 24, open_db: -15, duck_db: -26}
+lead: 2.4
+end_card: 5.0
+next: 产废量写少了，会怎样？
+
+lines:
+  - {id: HP03_01, cap: "第一个坑：属性判定模糊，把可能有危险特性的废物，笼统写成一般固废。", keys: [属性判定模糊], pause: 0.4}
+  - {id: HP03_02, cap: "环评阶段，可以参照同类原料、同类工艺的危险特性判定结果，来预测属性。", keys: [同类原料, 同类工艺], pause: 0.5}
+  - {id: HP03_03, cap: "经鉴别不属于危险废物的，再按《固体废物分类与代码目录》分类。", keys: [分类与代码目录], pause: 0.4}
+  - {id: HP03_04, cap: "环评预测只是参考。投运后监管执法需要时，要按国家标准和方法开展属性鉴别。", keys: [属性鉴别], pause: 0.4}
+  - {id: HP03_05, cap: "经鉴别属于危险废物的，就要严格按危险废物的法律制度来管。", keys: [危险废物的法律制度], pause: 0.5}
+  - {id: HP03_06, cap: "误区：环评写了一般固废，就一直按一般固废管。正解：以鉴别结论为准。", keys: [鉴别结论], pause: 0.6}
+  - {id: HP03_07, cap: "所以每一种固废，都要对照《国家危险废物名录》和分类代码目录，逐一判定。", keys: [逐一判定], pause: 0.4}
+  - {id: HP03_08, cap: "拿不准的，建议在环评里写明投运后开展鉴别，鉴别前从严管理。", keys: [从严管理], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 30911567, in: 2}}
+  - {at: HP03_01, clip: {px: 3192080, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP03_02, clip: {px: 7688043, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP03_03, clip: {px: 27130531, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP03_04, clip: {px: 9431234, in: 2}, dim: 0.38, blur: 2}
+  - {at: HP03_05, clip: {px: 3209145, in: 2}, dim: 0.38, blur: 2}
+  - {at: HP03_06, clip: {px: 8852382, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP03_07, clip: {px: 7710596, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP03_08, clip: {px: 8540609, in: 1}, dim: 0.38, blur: 2}
+end: {clip: {px: 39964281, in: 1}}
+
+cards:
+  - {kind: hook, from: 0, to: [HP03_01, 0.25], num: "03", kicker: "避坑速读 · 03", title: "可能是危废\n却写成*一般固废*？", line: "坑一 · 属性判定"}
+  - {kind: tag, from: [HP03_01, 0.3], to: HP03_01, text: "坑一：*属性判定*模糊", sub: "可能有危险特性 → 笼统写成一般固废", y: 440}
+  - {kind: quote, from: HP03_02, to: HP03_02, at: [HP03_02, 0.6], label: "指南征求意见稿", y: 400,
+     text: "可以参照同类原材料、同类生产工艺\n产生的固体废物危险特性判定结果\n*预测分析*工业固体废物的属性", src: "一般工业固体废物规范化环境管理指南 · 一、3"}
+  - {kind: tag, from: [HP03_03, 0.1], to: HP03_03, text: "不属于危废 → 按*分类与代码目录*分类", sub: "《固体废物分类与代码目录》", y: 440}
+  - {kind: steps, from: HP03_04, to: HP03_04, title: "属性怎么*定*", y: 420,
+     items: [{k: "环评阶段", text: "预测 · *作参考*", at: [HP03_04, 0.1]}, {k: "投运以后", text: "按国家标准和方法*鉴别*", at: [HP03_04, 0.5]}]}
+  - {kind: tag, from: [HP03_05, 0.1], to: HP03_05, text: "鉴别属于危废 → 按*危废制度*管", sub: "生态环境部 2021 年《关于加强危险废物鉴别工作的通知》", y: 440}
+  - {kind: myth, from: HP03_06, to: HP03_06, at: [HP03_06, 0.55], y: 400, myth: "环评写了一般固废\n就一直按一般固废管", fact: "以*鉴别结论*为准"}
+  - {kind: tiles, from: HP03_07, to: HP03_07, at: [HP03_07, 0.75], y: 460, sub: "每一种固废 · *逐一判定*",
+     items: [{text: "名录", sub: "国家危险废物名录", at: [HP03_07, 0.3]}, {text: "目录", sub: "固体废物分类与代码目录", at: [HP03_07, 0.55]}]}
+  - {kind: points, from: HP03_08, to: "HP03_08+0.3", title: "拿不准的？*建议*", y: 450, rowH: 140,
+     items: [{num: "1", text: "环评写明*投运后鉴别*", at: [HP03_08, 0.3]}, {num: "2", text: "鉴别前*从严管理*", at: [HP03_08, 0.75]}]}
+  - {kind: note, from: [HP03_01, 0.3], to: "HP03_08+0.3", text: "依据生态环境部征求意见稿 · 以正式文件为准 · 仅供参考"}

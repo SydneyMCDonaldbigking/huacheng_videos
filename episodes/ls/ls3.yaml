@@ -1,0 +1,53 @@
+# 硫磷工程 · 行业观察 第03集：石化现场，最难的到底是什么？
+# 配音：配音_硫磷工程（男10号，VoxCPM2），见那里的 说明.md。资料来源：马后炮化工；不点名任何公司。
+title: 石化现场，最难的到底是什么？
+ep: 3
+series: 硫磷工程 · 行业观察 03
+audio_dir: ../../配音_硫磷工程
+spoken: ../../配音_硫磷工程/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 499582_technology_bombinsound.mp3, start: 0, open_db: -9, duck_db: -20}
+lead: 2.4
+end_card: 5.0
+next: 排放限值400，硫黄回收做到了10？
+
+lines:
+  - {id: LS03_01, cap: "另一条脉络，是新中国最早组建的炼油施工队伍之一，1954年在辽宁抚顺成立。", keys: [1954年], pause: 0.4}
+  - {id: LS03_02, cap: "它参与建设的一套炼油联合装置，1967年建成投产，是当时全国原油加工能力最大的。", keys: [全国原油加工能力最大], pause: 0.6}
+  - {id: LS03_03, cap: "长期扎根石化现场，它打磨出业内熟知的「四大一特」施工能力。", keys: [四大一特], pause: 0.4}
+  - {id: LS03_04, cap: "大型设备吊装、大型机组安装、大型储罐安装、大型DCS/ESD系统安装调试，再加特殊材质焊接。", keys: [], pause: 0.6}
+  - {id: LS03_05, cap: "为什么单列这几项？石化现场最难的，从来不是体力活。", keys: [从来不是体力活], pause: 0.4}
+  - {id: LS03_06, cap: "是几百吨设备的吊装站位，高合金焊接的一次合格率，还有成千上万点位的联锁调试。", keys: [吊装站位, 一次合格率, 联锁调试], pause: 0.4}
+  - {id: LS03_07, cap: "这些地方一旦出错，返工和停工的成本都是按天算的。", keys: [按天算], pause: 0.6}
+  - {id: LS03_08, cap: "这套现场能力，后来成了两条脉络合并时最值钱的筹码。", keys: [最值钱的筹码], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 29959194, in: 1}}
+  - {at: LS03_01, clip: {px: 5434220, in: 1}, dim: 0.35, blur: 2}
+  - {at: LS03_02, clip: {px: 12891231, in: 1}, dim: 0.35, blur: 2}
+  - {at: LS03_03, clip: {px: 34298563, in: 1}, dim: 0.45, blur: 4}
+  - {at: LS03_04, clip: {px: 29937349, in: 1}, dim: 0.45, blur: 4}
+  - {at: [LS03_04, 0.5], clip: {px: 6046350, in: 1}, dim: 0.45, blur: 4}
+  - {at: LS03_05, clip: {px: 9343478, in: 1}, dim: 0.35, blur: 2}
+  - {at: LS03_06, clip: {px: 39933088, in: 1}, dim: 0.45, blur: 4}
+  - {at: [LS03_06, 0.5], clip: {px: 38779108, in: 1}, dim: 0.45, blur: 4}
+  - {at: LS03_07, clip: {px: 31806786, in: 1}, dim: 0.35, blur: 2}
+  - {at: LS03_08, clip: {px: 4324072, in: 1}, dim: 0.35, blur: 2}
+end: {clip: {px: 5989390, in: 1}}
+
+cards:
+  - {kind: hook, from: 0, to: [LS03_01, 0.25], kicker: "硫磷工程 · 03", title: "石化现场\n最难的\n*到底是什么*？", line: "行业观察"}
+  - {kind: tag, from: [LS03_01, 0.35], to: LS03_01, text: "*1954* · 辽宁抚顺", sub: "新中国最早的炼油施工队伍之一", y: 400}
+  - {kind: tag, from: [LS03_02, 0.2], to: LS03_02, text: "1967 · *当时全国最大*", sub: "炼油联合装置", y: 400}
+  - {kind: points, from: LS03_03, to: "LS03_04+0.3", title: "*四大一特*", y: 400, rowH: 116,
+     items: [{num: "1", text: "大型设备吊装", at: [LS03_04, 0.05]}, {num: "2", text: "大型机组安装", at: [LS03_04, 0.18]},
+             {num: "3", text: "大型储罐安装", at: [LS03_04, 0.3]}, {num: "4", text: "大型DCS/ESD调试", at: [LS03_04, 0.45]},
+             {num: "特", text: "特殊材质焊接", at: [LS03_04, 0.78]}]}
+  - {kind: tag, from: [LS03_05, 0.3], to: LS03_05, text: "最难的 · *从来不是体力活*", y: 400}
+  - {kind: points, from: LS03_06, to: "LS03_06+0.3", title: "难在*哪里*", y: 430, rowH: 130, bad: true,
+     items: [{num: "1", text: "吊装站位", sub: "几百吨设备", at: [LS03_06, 0.12]}, {num: "2", text: "一次合格率", sub: "高合金焊接", at: [LS03_06, 0.42]},
+             {num: "3", text: "联锁调试", sub: "成千上万点位", at: [LS03_06, 0.72]}]}
+  - {kind: tag, from: [LS03_07, 0.2], to: LS03_07, text: "一旦出错 · 成本*按天算*", y: 400}
+  - {kind: tag, from: [LS03_08, 0.2], to: LS03_08, text: "现场能力 · *最值钱的筹码*", y: 400}
+  - {kind: note, from: [LS03_01, 0.3], to: "LS03_08+0.3", text: "资料来源：马后炮化工，属行业观点"}

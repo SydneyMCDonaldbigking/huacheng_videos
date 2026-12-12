@@ -1,0 +1,63 @@
+8371852|4096x2160|53s|25|cottonbro studio|Person Looking at Files Inside a Cardboard Box|8371852/8371852-hd_2048_1080_25fps.mp4|8371852/8371852-uhd_4096_2160_25fps.mp4|双手在纸箱里翻找成排码放的档案文件|环评报告|
+8371858|4096x2160|79s|25|cottonbro studio|A Person Checking the Documents|8371858/8371858-hd_2048_1080_25fps.mp4|8371858/8371858-uhd_4096_2160_25fps.mp4|手在档案盒里翻动一叠文件夹，暖色桌面|环评报告|待复查：仅看缩略图，文件上有无可读文字
+7062984|1920x1080|18s|24|Dziana Hasanbekava|Man Looking For A File Folder In A Box|7062984/7062984-hd_1920_1080_24fps.mp4||台灯下一只手在文件盒里翻找文件夹，暗背景暖光|环评报告|
+6538597|4096x2160|18s|25|cottonbro studio|A Woman Getting a File|6538597/6538597-hd_2048_1080_25fps.mp4|6538597/6538597-uhd_4096_2160_25fps.mp4|手指沿着一排活页夹书脊划过，查找档案|环评报告,检查核对|待复查：仅看预览帧，书脊有无文字
+8529094|4096x2160|18s|25|kaboompics|A Person Checking the Documents|8529094/8529094-hd_2048_1080_25fps.mp4|8529094/8529094-uhd_4096_2160_25fps.mp4|一只手把厚活页夹放上办公室白色文件架|环评报告|待复查：仅看缩略图，活页夹脊有无文字
+8539782|4096x2160|26s|25|kaboompics|A Scientist Putting a Binder on a Shelf|8539782/8539782-hd_2048_1080_25fps.mp4|8539782/8539782-uhd_4096_2160_25fps.mp4|穿白大褂的人把黑色活页夹放上办公室文件架|环评报告|待复查：仅看缩略图；人物较近，白板有无文字
+8061380|3840x2160|24s|25|Pavel Danilyuk|A Woman Looking at Folders on Shelves|8061380/8061380-hd_1920_1080_25fps.mp4|8061380/8061380-uhd_3840_2160_25fps.mp4|女士在办公室文件架前抬手取文件夹，近乎背影|环评报告|待复查：仅看缩略图，人脸是否露出
+30117908|1920x1080|22s|25|utopia 36|Close-Up of Hands Flipping Through Old Documents|30117908/12916669_1920_1080_25fps.mp4||昏暗桌面上一只手翻动旧文件，纸页虚化不可读|环评报告|
+30117913|1920x1080|21s|25|utopia 36|Person Writing in Dimly Lit Room with Papers|30117913/12916697_1920_1080_25fps.mp4||昏暗房间里手握笔在成堆旧文件上写字，文件虚化|环评报告|
+6100897|2160x4096|30s|30|KATRIN  BOLOVTSOVA|A Person Flipping Some Documents|6100897/6100897-hd_1080_2048_30fps.mp4|6100897/6100897-uhd_2160_4096_30fps.mp4|办公桌上手翻一叠文件，竖版俯拍|环评报告|待复查：仅看缩略图，纸面有无可读文字
+7593894|1920x1080|34s|25|Pavel Danilyuk|Pile of Documents|7593894/7593894-hd_1920_1080_25fps.mp4||两人在堆满文件的桌前翻看材料，背景书架|环评报告,自查|待复查：仅看预览帧，女性面部较清楚
+9464655|4096x2160|29s|30|Monstera Production|Paper Reports on the Table|9464655/9464655-hd_2048_1080_30fps.mp4|9464655/9464655-uhd_4096_2160_30fps.mp4|木桌上摊开多份带图表的报告，手指点按|环评报告|待复查：仅看缩略图，图表文字是否可读
+7841639|1920x1080|13s|30|RDNE Stock project|A Person Holding Documents|7841639/7841639-hd_1920_1080_30fps.mp4||深色西装的人手持几页文件翻看，无脸|环评报告,合同委托|待复查：仅看预览帧，纸面有无文字
+5532878|4096x2160|11s|25|cottonbro studio|A Man Inspecting Industrial Tanks|5532878/5532878-hd_2048_1080_25fps.mp4|5532878/5532878-uhd_4096_2160_25fps.mp4|男子手持平板在不锈钢罐体设备间逐台查看|检查核对|待复查：仅看预览帧；平板屏幕和设备有无标识
+35682325|3840x2160|10s|30|Mumtaz  Niazi|Industrial Fuel Tank Safety Inspection|35682325/15122248_1920_1080_30fps.mp4|35682325/15122252_3840_2160_30fps.mp4|工业储罐下方的安全检查，镜头缓慢横移|检查核对|待复查：仅看预览帧；罐体有无字样
+3192080|3840x2160|10s|25|Pressmaster|Feet Of People Wearing Protective Suits Walking On Debris|3192080/3192080-hd_1920_1080_25fps.mp4|3192080/3192080-uhd_3840_2160_25fps.mp4|穿防护服的人脚步走过满地废料碎片|检查核对,危废鉴别|待复查：仅看预览帧；确认不是废墟/战争画面
+3209145|4096x2160|21s|25|Pressmaster|Trash And Debris Collected Inside a toxic Warehouse|3209145/3209145-hd_2048_1080_25fps.mp4|3209145/3209145-uhd_4096_2160_25fps.mp4|防护服人员在堆满废料的厂房里走动检查|危废鉴别,检查核对|待复查：仅看预览帧；废料上有无字样
+7651687|3840x2160|10s|30|Kindel Media|A Man Walking Slowly while Reading a Document|7651687/7651687-hd_1920_1080_30fps.mp4|7651687/7651687-uhd_3840_2160_30fps.mp4|男子在玻璃走廊里边走边看手里的文件|检查核对|待复查：仅看预览帧；人脸与屏幕文字
+7735502|1920x1080|18s|25|Mikhail Nilov|Discussing Details Of A Contract|7735502/7735502-hd_1920_1080_25fps.mp4||两人隔桌对照纸质文件，桌面可见手与纸|检查核对,合同委托|待复查：仅看预览帧；人脸较清楚，纸面文字
+7691555|1920x1080|21s|25|Yan Krukau|Team having Discussion while Looking on the Report|7691555/7691555-hd_1920_1080_25fps.mp4||几个人围着白桌对照报告，俯拍手与纸|检查核对,自查|待复查：仅看预览帧；纸面文字
+7688043|3840x2160|10s|30|Kindel Media|Discussion About a Document|7688043/7688043-hd_1920_1080_30fps.mp4|7688043/7688043-uhd_3840_2160_30fps.mp4|两人手指在桌面文件上逐行比对|检查核对,自查|待复查：仅看预览帧；纸面文字
+7710596|4096x2160|13s|25|kaboompics|A Woman Checking the Papers|7710596/7710596-hd_2048_1080_25fps.mp4|7710596/7710596-uhd_4096_2160_25fps.mp4|手拿粉色笔一页页翻看并核对活页文件|检查核对,自查|待复查：仅看预览帧；纸面文字
+6929604|1920x1080|13s|30|Leeloo The First|A Person Magnifying a Document|6929604/6929604-hd_1920_1080_30fps.mp4||放大镜移过一份文件，近景|检查核对|待复查：仅看预览帧；纸面文字
+6657743|4096x2160|21s|25|kaboompics|A Person Using Magnifying Glass on Documents|6657743/6657743-hd_2048_1080_25fps.mp4|6657743/6657743-uhd_4096_2160_25fps.mp4|戴手套的人用放大镜细看成册的纸页|检查核对|待复查：仅看预览帧；纸面文字
+32082737|1920x1080|20s|25|Jakub Zerdzicki|Close-up of Handwriting Completing Checklist|32082737/13675721_1920_1080_25fps.mp4||手握笔在清单本上逐项打勾|检查核对,自查|待复查：仅看预览帧；纸面文字
+5466763|1920x1080|21s|25|olia danilevich|Using a Calculator|5466763/5466763-hd_1920_1080_25fps.mp4||木桌上手指在计算器上按键，俯拍|数据核算|待复查：计算器上有无品牌
+6964247|1920x1080|15s|25|Mikhail Nilov|Man Using Calculator|6964247/6964247-hd_1920_1080_25fps.mp4||手拿笔在纸上记数并用计算器核算|数据核算|待复查：仅看预览帧；纸面文字
+9056542|3840x2160|11s|50|SHVETS production|A Person Typing on Calculator while Writing on a Paper|9056542/9056542-hd_1920_1080_25fps.mp4|9056542/9056542-uhd_3840_2160_25fps.mp4|一只手在计算器上按键，另一只手在表格纸上写数|数据核算|待复查：仅看预览帧；纸面文字、计算器品牌
+7651768|3840x2160|10s|30|Kindel Media|Calculating Report|7651768/7651768-hd_1920_1080_30fps.mp4|7651768/7651768-uhd_3840_2160_30fps.mp4|计算器和带蓝色柱状图的纸，手指按键|数据核算|待复查：图表有无文字
+7423499|3840x2160|12s|30|Gustavo Fring|A Person using Calculator|7423499/7423499-hd_1920_1080_30fps.mp4|7423499/7423499-uhd_3840_2160_30fps.mp4|双手在文件旁按计算器，近景|数据核算|待复查：仅看预览帧；计算器品牌
+7710750|4096x2160|19s|25|kaboompics|A Person Using a Calculator|7710750/7710750-hd_2048_1080_25fps.mp4|7710750/uhd_25fps.mp4|彩色图表纸上手按计算器，俯拍|数据核算|待复查：仅看预览帧；纸面文字；4K路径为页面给出的原始写法
+7593898|1920x1080|32s|25|Pavel Danilyuk|A Woman Computing With A Calculator|7593898/7593898-hd_1920_1080_25fps.mp4||女士面向桌面用计算器和键盘核对数字，只拍手和桌面|数据核算|待复查：仅看预览帧
+3196637|3840x2160|16s|25|Pressmaster|Person Typing Slowly On A Laptop|3196637/3196637-hd_1920_1080_25fps.mp4|3196637/3196637-uhd_3840_2160_25fps.mp4|手在笔记本键盘上缓慢打字，近景|数据核算|待复查：仅看预览帧；屏幕上文字
+8829368|4096x2160|17s|25|Gustavo Fring|A Man in a Cleanroom Suit and Respirator Standing beside a Pile of Garbage|8829368/8829368-hd_2048_1080_25fps.mp4|8829368/8829368-uhd_4096_2160_25fps.mp4|穿防护服戴面具的人站在废料堆场中，手持记录板，夕阳|危废鉴别|待复查：仅看缩略图；确认不是废墟画面
+8829363|4096x2160|18s|25|Gustavo Fring|Man Wearing PPEs in a Dump Site|8829363/8829363-hd_2048_1080_25fps.mp4|8829363/8829363-uhd_4096_2160_25fps.mp4|防护服人员在废料堆场里走动查看|危废鉴别,检查核对|待复查：仅看缩略图；确认不是废墟画面
+8829378|4096x2160|17s|25|Gustavo Fring|Man Standing On A Dump Site With Two Yellow Plastic Containers|8829378/8829378-hd_2048_1080_25fps.mp4|8829378/8829378-uhd_4096_2160_25fps.mp4|防护服人员提着两只黄色塑料桶站在废料堆场|危废鉴别|待复查：仅看缩略图；桶上有无字样
+8829372|4096x2160|20s|25|Gustavo Fring|Man Getting a Sample for Testing of the Trash|8829372/8829372-hd_2048_1080_25fps.mp4|8829372/8829372-uhd_4096_2160_25fps.mp4|防护服人员蹲在废料堆旁采集待检样品|危废鉴别|待复查：仅看缩略图
+8829370|4096x2160|24s|25|Gustavo Fring|Man Wearing Personal Protective Equipment Walking While Looking at the Camera|8829370/8829370-hd_2048_1080_25fps.mp4|8829370/8829370-uhd_4096_2160_25fps.mp4|戴防毒面具的防护服人员站在废料堆前|危废鉴别|待复查：仅看缩略图；人物正面近景，可能需裁掉
+41354964|3840x2160|10s|25|Kaji Rimon|Workers Handling Large Plastic Drums Outdoors|41354964/17731350_1920_1080_25fps.mp4|41354964/17731354_3840_2160_25fps.mp4|工人在室外搬运大塑料桶，桶体成排|危废鉴别|待复查：仅看预览帧；桶上有无标识；10秒
+40965193|3840x2160|10s|24|Mohammad Naeem Hossain|Workers Handling Oil Barrels at Outdoor Site|40965193/17520808_1920_1080_24fps.mp4|40965193/17520810_3840_2160_24fps.mp4|工人在室外油桶堆旁作业|危废鉴别|待复查：仅看预览帧；桶上有无标识；10秒
+41046701|3840x2160|16s|30|Suarez Media|Laboratory Technician Analyzing Samples in Lab|41046701/17565463_1920_1080_30fps.mp4|41046701/17565465_3840_2160_30fps.mp4|穿洁净服的技术员在实验室里分析样品|危废鉴别|待复查：仅看预览帧；屏幕文字
+8091890|1920x1080|24s|24|Radek Černý|A Laboratory Scientist Working with the Sample Vials|8091890/8091890-hd_1920_1080_24fps.mp4||实验员在仪器前处理样品瓶|危废鉴别|待复查：仅看缩略图；仪器有无品牌
+8091894|1920x1080|15s|24|Radek Černý|Man Working In A Laboratory|8091894/8091894-hd_1920_1080_24fps.mp4||实验员在实验台前操作，侧面中景|危废鉴别|待复查：仅看缩略图；人脸
+8852382|1920x1080|12s|60|Mikhail Nilov|A Person Dropping Chemical on a Petri Dish Using a Pipette|8852382/8852382-hd_1920_1080_30fps.mp4||手用移液管向培养皿滴加试剂|危废鉴别|待复查：仅看缩略图
+31767897|1920x1080|12s|25|Dominik Zítka|Scientist Adjusting Laboratory Pipette for Experiment|31767897/13534299_1920_1080_25fps.mp4||戴蓝色手套的手调节移液枪，近景|危废鉴别|待复查：仅看预览帧；移液枪品牌
+9244326|1920x1080|20s|25|Mikhail Nilov|A Man Putting Test Tubes on a Test Tube Rack|9244326/9244326-hd_1920_1080_25fps.mp4||手把试管一支支放上试管架|危废鉴别|待复查：仅看缩略图
+9431234|1920x1080|20s|25|Mikhail Nilov|Close-up Video of Test Tube with Chemicals|9431234/9431234-hd_1920_1080_25fps.mp4||特写：试管里的化学试剂|危废鉴别|待复查：仅看缩略图
+8540609|4096x2160|10s|25|kaboompics|Person Putting Colored Liquid on a Test Tube|8540609/8540609-hd_2048_1080_25fps.mp4|8540609/8540609-uhd_4096_2160_25fps.mp4|手往试管里滴入有色液体，近景|危废鉴别|待复查：仅看缩略图
+5311423|1920x1080|17s|25|olia danilevich|Person Signing a Documents|5311423/5311423-hd_1920_1080_25fps.mp4||深色西装的人坐桌前签署文件，只拍手与桌面|合同委托|待复查：纸面文字
+7821621|1920x1080|12s|30|RDNE Stock project|Businessman Doing a Handshake|7821621/7821621-hd_1920_1080_30fps.mp4||两人隔桌握手，桌上放着文件|合同委托|待复查：仅看预览帧；人脸
+8439239|3840x2160|10s|25|Kampus Production|A Woman Signing A Document|8439239/8439239-hd_1920_1080_25fps.mp4|8439239/8439239-uhd_3840_2160_25fps.mp4|女士在桌前签署文件，手与笔近景|合同委托|待复查：仅看缩略图；人脸与纸面文字
+6693622|3840x2160|10s|25|Tima Miroshnichenko|Handing Over Report and Money|6693622/6693622-hd_1920_1080_25fps.mp4|6693622/6693622-uhd_3840_2160_25fps.mp4|一只手把文件递给另一只手并交接，背景素净|合同委托,中间商倒手|待复查：仅看预览帧
+7231747|3840x2160|11s|25|MART  PRODUCTION|People Exchanging Goods and Money|7231747/7231747-hd_1920_1080_25fps.mp4|7231747/7231747-uhd_3840_2160_25fps.mp4|两只手隔空交换钞票，白色背景|中间商倒手|待复查：仅看预览帧；钞票上有无可读文字
+40523664|3840x2160|19s|50|Altaf Shah|Aerial Night View of Urban Warehouse Area|40523664/17315590_1920_1080_50fps.mp4|40523664/17315593_3840_2160_50fps.mp4|夜间俯瞰的仓储区，暗处有车辆|中间商倒手|待复查：仅看预览帧；车牌与招牌
+4296840|3840x2160|14s|50|Tiger Lily|Men Loading Boxes into the Van|4296840/4296840-hd_1920_1080_25fps.mp4|4296840/4296840-uhd_3840_2160_25fps.mp4|几个人把纸箱搬上厢式货车|中间商倒手|待复查：仅看预览帧；车牌、箱上文字
+41130904|3840x2160|12s|25|Kaji Rimon|Workers Loading Sacks on Truck at Sunrise|41130904/17611060_1920_1080_25fps.mp4|41130904/17611064_3840_2160_25fps.mp4|工人在日出时把麻袋装上卡车|中间商倒手|待复查：仅看预览帧；车牌
+41170365|3840x2160|13s|25|Kaji Rimon|Trucks Loading Sacks of Goods Outdoors|41170365/17632068_1920_1080_25fps.mp4|41170365/17632072_3840_2160_25fps.mp4|卡车旁工人装运成垛的袋装货物|中间商倒手|待复查：仅看预览帧；车牌与袋面文字
+8388278|4096x2160|31s|25|cottonbro studio|A Man Holding a Flashlight and Looking Around|8388278/8388278-hd_2048_1080_25fps.mp4|8388278/8388278-uhd_4096_2160_25fps.mp4|夜里一人举着手电在暗处环顾|中间商倒手|待复查：仅看缩略图；31秒中是否有人脸近景
+31750578|1920x1080|15s|25|Dominik Zítka|Forklift Operating at Night in Container Yard|31750578/13527289_1920_1080_25fps.mp4||夜间集装箱场地里叉车作业|中间商倒手|待复查：仅看预览帧；车身标识
+35408009|3840x2160|28s|60|Altaf Shah|Night Highway Drive Following a Truck|35408009/15002106_1920_1080_60fps.mp4|35408009/15002113_3840_2160_60fps.mp4|夜间公路上跟随一辆货车行驶的车载视角|中间商倒手|待复查：仅看预览帧；车牌与路牌
+7710592|4096x2160|20s|25|kaboompics|Woman Highlighting a Section in a Dcoument|7710592/7710592-hd_2048_1080_25fps.mp4|7710592/7710592-uhd_4096_2160_25fps.mp4|手拿粉色荧光笔在文件上逐行划线，俯拍|自查,检查核对|待复查：仅看预览帧；纸面文字
+7710602|4096x2160|16s|25|kaboompics|A Person Using Pink Highlighter|7710602/7710602-hd_2048_1080_25fps.mp4|7710602/7710602-uhd_4096_2160_25fps.mp4|手握粉色荧光笔在表格文件上标记，俯拍|自查|待复查：仅看预览帧；纸面文字
+8449436|3840x2160|18s|25|ArtHouse Studio|A Person using a Marker while Working with Paperworks|8449436/8449436-hd_1920_1080_25fps.mp4|8449436/8449436-uhd_3840_2160_25fps.mp4|手拿红笔在一叠文件上做标记|自查|待复查：仅看缩略图；纸面文字

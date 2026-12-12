@@ -1,0 +1,51 @@
+# 硫磷工程 · 行业观察 第01集：几十年的老工艺，凭什么还能卖出新市场？
+# 配音：配音_硫磷工程（男10号，VoxCPM2），见那里的 说明.md。资料来源：马后炮化工；不点名任何公司。
+title: 几十年的老工艺，凭什么还能卖出新市场？
+ep: 1
+series: 硫磷工程 · 行业观察 01
+audio_dir: ../../配音_硫磷工程
+spoken: ../../配音_硫磷工程/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 499582_technology_bombinsound.mp3, start: 0, open_db: -9, duck_db: -20}
+lead: 2.4
+end_card: 5.0
+next: 大型硫黄制酸装置，四成出自一家设计院？
+
+lines:
+  - {id: LS01_01, cap: "2026年9月，一份硫黄制高浓度发烟硫酸的设计合同签了下来。", keys: [发烟硫酸], pause: 0.4}
+  - {id: LS01_02, cap: "这是一家国内工程公司的自主硫酸技术，首次在我国台湾地区规模化落地。", keys: [首次], pause: 0.6}
+  - {id: LS01_03, cap: "硫酸是一套发展了几十年的成熟工艺，靠技术迭代，依然能打开新市场。", keys: [打开新市场], pause: 0.6}
+  - {id: LS01_04, cap: "这家公司的来历很特殊：设计和施工两条脉络，各自发展了几十年。", keys: [两条脉络], pause: 0.4}
+  - {id: LS01_05, cap: "设计线1958年起步，施工线1954年从辽宁抚顺出发。", keys: [1958年, 1954年], pause: 0.4}
+  - {id: LS01_06, cap: "2009年，两条线合到了一起。", keys: [2009年], pause: 0.4}
+  - {id: LS01_07, cap: "最终形成「工艺包＋EPC＋专业特种施工」的一体化工程公司。", keys: [一体化], pause: 0.6}
+  - {id: LS01_08, cap: "它没换赛道，只是把硫磷这门老手艺一直做深。", keys: [没换赛道], pause: 0.4}
+  - {id: LS01_09, cap: "接下来几集，顺着这两条线，看一门老工艺是怎么做穿的。", keys: [做穿], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 29959331, in: 1}}
+  - {at: LS01_01, clip: {px: 6101696, in: 1}, dim: 0.35, blur: 2}
+  - {at: LS01_02, clip: {px: 10101925, in: 1}, dim: 0.35, blur: 2}
+  - {at: LS01_03, clip: {px: 14004541, in: 1}, dim: 0.35, blur: 2}
+  - {at: LS01_04, clip: {px: 6615304, in: 1}, dim: 0.45, blur: 4}
+  - {at: [LS01_05, 0.5], clip: {px: 4159862, in: 1}, dim: 0.45, blur: 4}
+  - {at: LS01_06, clip: {px: 33658263, in: 1}, dim: 0.35, blur: 2}
+  - {at: LS01_07, clip: {px: 27513363, in: 1}, dim: 0.45, blur: 4}
+  - {at: LS01_08, clip: {px: 6046358, in: 1}, dim: 0.35, blur: 2}
+  - {at: LS01_09, clip: {px: 29959248, in: 1}, dim: 0.35, blur: 2}
+end: {clip: {px: 17469001, in: 1}}
+
+cards:
+  - {kind: hook, from: 0, to: [LS01_01, 0.25], kicker: "硫磷工程 · 01", title: "几十年老工艺\n凭什么还能\n*卖出新市场*？", line: "行业观察"}
+  - {kind: tag, from: [LS01_01, 0.35], to: LS01_01, text: "硫黄制*高浓度发烟硫酸*", sub: "一份设计合同", y: 400}
+  - {kind: tag, from: [LS01_02, 0.2], to: LS01_02, text: "自主硫酸技术 · *首次规模化落地*", sub: "我国台湾地区", y: 400}
+  - {kind: tag, from: [LS01_03, 0.2], to: LS01_03, text: "成熟工艺 · *靠迭代开新市场*", y: 400}
+  - {kind: compare, from: LS01_04, to: "LS01_05+0.3", y: 420, rowH: 130, at: [[LS01_05, 0.1]],
+     left: {title: "设计线", items: ["1958 起步"]}, right: {title: "施工线", items: ["1954 · 辽宁抚顺"]}}
+  - {kind: tag, from: [LS01_06, 0.1], to: LS01_06, text: "*2009* · 两条线合并", y: 400}
+  - {kind: points, from: LS01_07, to: "LS01_07+0.4", title: "一体化*工程公司*", y: 430, rowH: 130,
+     items: [{num: "1", text: "工艺包", at: [LS01_07, 0.15]}, {num: "2", text: "EPC 总承包", at: [LS01_07, 0.3]}, {num: "3", text: "专业特种施工", at: [LS01_07, 0.5]}]}
+  - {kind: tag, from: [LS01_08, 0.2], to: LS01_08, text: "没换赛道 · *把老手艺做深*", y: 400}
+  - {kind: tag, from: [LS01_09, 0.3], to: LS01_09, text: "顺着*两条线*往下看", y: 400}
+  - {kind: note, from: [LS01_01, 0.3], to: "LS01_09+0.3", text: "资料来源：马后炮化工，属行业观点"}

@@ -1,0 +1,49 @@
+# 硫磷工程 · 行业观察 第02集：大型硫黄制酸装置，四成出自一家设计院？
+# 配音：配音_硫磷工程（男10号，VoxCPM2），见那里的 说明.md。资料来源：马后炮化工；不点名任何公司。
+title: 大型硫黄制酸装置，四成出自一家设计院？
+ep: 2
+series: 硫磷工程 · 行业观察 02
+audio_dir: ../../配音_硫磷工程
+spoken: ../../配音_硫磷工程/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 499582_technology_bombinsound.mp3, start: 0, open_db: -9, duck_db: -20}
+lead: 2.4
+end_card: 5.0
+next: 石化现场，最难的到底是什么？
+
+lines:
+  - {id: LS02_01, cap: "设计线的源头在1958年，班底来自一家老化工厂的设计科。", keys: [1958年], pause: 0.4}
+  - {id: LS02_02, cap: "1962年，化工部明确它要成为全国硫酸专业研究中心，和硫酸、磷肥设计技术中心。", keys: [全国硫酸专业研究中心], pause: 0.6}
+  - {id: LS02_03, cap: "计划经济年代，它是国内磷肥行业设计任务的主要承担者。", keys: [主要承担者], pause: 0.4}
+  - {id: LS02_04, cap: "1975年，广西一套万吨级黄磷装置靠自主设计建成，一次开车成功。", keys: [一次开车成功], pause: 0.4}
+  - {id: LS02_05, cap: "2005年，它参与完成的磷铵国产化装置和成套技术，获国家科技进步二等奖。", keys: [国家科技进步二等奖], pause: 0.6}
+  - {id: LS02_06, cap: "按它的公开口径，国内40%以上的大型硫黄制酸装置出自它的设计。", keys: [40%以上], pause: 0.4}
+  - {id: LS02_07, cap: "国内首套年产30万、40万、80万吨硫黄制酸装置，也都出自它手。", keys: [首套], pause: 0.6}
+  - {id: LS02_08, cap: "硫磷，自始至终是它最难被替代的那部分。", keys: [最难被替代], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 12719031, in: 1}}
+  - {at: LS02_01, clip: {px: 32460367, in: 1}, dim: 0.45, blur: 4}
+  - {at: LS02_02, clip: {px: 6281080, in: 1}, dim: 0.45, blur: 4}
+  - {at: LS02_03, clip: {px: 30911532, in: 1}, dim: 0.45, blur: 4}
+  - {at: LS02_04, clip: {px: 33939016, in: 1}, dim: 0.45, blur: 4}
+  - {at: LS02_05, clip: {px: 30282132, in: 1}, dim: 0.45, blur: 4}
+  - {at: LS02_06, clip: {px: 5486799, in: 1}, dim: 0.45, blur: 4}
+  - {at: LS02_07, clip: {px: 9354647, in: 1}, dim: 0.45, blur: 4}
+  - {at: LS02_08, clip: {px: 30900353, in: 1}, dim: 0.35, blur: 2}
+end: {clip: {px: 18692266, in: 1}}
+
+cards:
+  - {kind: hook, from: 0, to: [LS02_01, 0.25], kicker: "硫磷工程 · 02", title: "大型硫黄制酸\n四成出自\n*一家设计院*？", line: "行业观察"}
+  - {kind: points, from: [LS02_01, 0.3], to: "LS02_02+0.3", title: "设计线的*源头*", y: 430, rowH: 130,
+     items: [{num: "1", text: "1958 · 老化工厂设计科起家", at: [LS02_01, 0.4]}, {num: "2", text: "1962 · 定为技术中心", sub: "全国硫酸、磷肥设计", at: [LS02_02, 0.3]}]}
+  - {kind: points, from: LS02_03, to: "LS02_05+0.3", title: "磷肥设计的*主力*", y: 430, rowH: 130,
+     items: [{num: "1", text: "计划经济年代 · 磷肥设计主力", at: [LS02_03, 0.3]}, {num: "2", text: "1975 · 广西万吨级黄磷装置", sub: "一次开车成功", at: [LS02_04, 0.3]},
+             {num: "3", text: "2005 · 磷铵国产化", sub: "国家科技进步二等奖", at: [LS02_05, 0.4]}]}
+  - {kind: stat, from: LS02_06, to: LS02_06, label: "国内大型硫黄制酸装置", value: 40, suffix: "%以上", sub: "出自它的设计（按其公开口径）", y: 520}
+  - {kind: bars, from: LS02_07, to: "LS02_07+0.4", title: "国内首套硫黄制酸装置（万吨/年）", y: 420, rowH: 210, legend: false,
+     series: [{label: "首套 · 年产30万吨", a: 30, dec: 0, at: [LS02_07, 0.2]}, {label: "首套 · 年产40万吨", a: 40, dec: 0, at: [LS02_07, 0.35]},
+              {label: "首套 · 年产80万吨", a: 80, dec: 0, hi: true, at: [LS02_07, 0.5]}]}
+  - {kind: tag, from: [LS02_08, 0.2], to: LS02_08, text: "硫磷 · *最难被替代*", y: 400}
+  - {kind: note, from: [LS02_01, 0.3], to: "LS02_08+0.3", text: "资料来源：马后炮化工 · 案例数据来自公开资料"}

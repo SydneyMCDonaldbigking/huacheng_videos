@@ -1,0 +1,50 @@
+# 环评固废 · 避坑速读 第07集：环评的承诺，为什么是「军令状」？
+# 配音：配音_环评固废（男10号，VoxCPM2），见那里的 说明.md。资料和核对见 画城_环评固废_7集计划与配音稿.md。
+title: 环评的承诺，为什么是「军令状」？
+ep: 7
+series: 环评固废 · 避坑速读 07
+style: audit
+audio_dir: ../../配音_环评固废
+spoken: ../../配音_环评固废/lines.json
+footage_list: [素材清单_A.txt, 素材清单_B.txt, ../gf/素材清单_A.txt, ../gf/素材清单_B.txt, ../qt/素材清单_A.txt, ../qt/素材清单_B.txt, ../ls/素材清单_A.txt, ../ls/素材清单_B.txt, ../tg/素材清单_A.txt, ../tg/素材清单_B.txt]
+music_dir: ../../music
+music: {file: 613522_inspiration_corporate_atlasaudio.mp3, start: 16, open_db: -15, duck_db: -26}
+lead: 2.4
+end_card: 5.0
+
+lines:
+  - {id: HP07_01, cap: "很多人把环评当成过审批的材料，拿到批复就算完事。", keys: [过审批], pause: 0.4}
+  - {id: HP07_02, cap: "业内文章的说法是：环评里的每一项承诺，都是企业的「军令状」，会被逐条核对。", keys: [逐条核对], pause: 0.5}
+  - {id: HP07_03, cap: "环评说建标准化库房，建了吗？", keys: [建了吗], pause: 0.3}
+  - {id: HP07_04, cap: "环评写的年产生量，台账对得上吗？", keys: [台账对得上吗], pause: 0.3}
+  - {id: HP07_05, cap: "环评说委托处置，合同签了吗？", keys: [合同签了吗], pause: 0.3}
+  - {id: HP07_06, cap: "环评说做防渗，地面做了吗？", keys: [地面做了吗], pause: 0.5}
+  - {id: HP07_07, cap: "写好固废章节，就三个「实」：属性判定实、产量核算实、处置方案实。", keys: [三个「实」], pause: 0.5}
+  - {id: HP07_08, cap: "源头写清楚，后面才走得稳。具体操作，以属地生态环境部门的要求为准。", keys: [源头写清楚], pause: 0.4}
+  - {id: HP07_09, cap: "建议现在就把环评翻出来，对照现场，逐项自查。", keys: [逐项自查], pause: 0.4}
+
+shots:
+  - {at: 0, clip: {px: 33682116, in: 2}}
+  - {at: HP07_01, clip: {px: 8439239, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP07_02, clip: {px: 8449436, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP07_03, clip: {px: 33893537, in: 8}, dim: 0.38, blur: 2}
+  - {at: HP07_04, clip: {px: 9056542, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP07_05, clip: {px: 7821621, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP07_06, clip: {px: 16628347, in: 3}, dim: 0.38, blur: 2}
+  - {at: HP07_07, clip: {px: 7593898, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP07_08, clip: {px: 4473187, in: 1}, dim: 0.38, blur: 2}
+  - {at: HP07_09, clip: {px: 6538597, in: 1}, dim: 0.38, blur: 2}
+end: {clip: {px: 39418897, in: 1}}
+
+cards:
+  - {kind: hook, from: 0, to: [HP07_01, 0.25], num: "07", kicker: "避坑速读 · 07", title: "环评的承诺\n为什么是*军令状*？", line: "逐条核对"}
+  - {kind: myth, from: [HP07_01, 0.3], to: HP07_02, at: [HP07_02, 0.45], y: 400, factLabel: "业内看来",
+     myth: "拿到批复\n就算完事", fact: "每一项承诺\n都是*军令状*"}
+  - {kind: check, from: HP07_03, to: HP07_06, title: "逐条*核对*", y: 380, rowH: 124,
+     items: [{text: "标准化库房", sub: "建了吗？", at: [HP07_03, 0.3]}, {text: "年产生量", sub: "台账对得上吗？", at: [HP07_04, 0.3]},
+             {text: "委托处置", sub: "合同签了吗？", at: [HP07_05, 0.3]}, {text: "防渗", sub: "地面做了吗？", at: [HP07_06, 0.3]}]}
+  - {kind: tiles, from: HP07_07, to: HP07_07, at: [HP07_07, 0.3], y: 460, sub: "三个*实*",
+     items: [{text: "属性判定", at: [HP07_07, 0.45]}, {text: "产量核算", at: [HP07_07, 0.65]}, {text: "处置方案", at: [HP07_07, 0.85]}]}
+  - {kind: tag, from: [HP07_08, 0.1], to: HP07_08, text: "源头写清楚 · 后面*走得稳*", sub: "具体操作以属地生态环境部门要求为准", y: 440}
+  - {kind: tag, from: [HP07_09, 0.1], to: "HP07_09+0.3", text: "把环评*翻出来*", sub: "对照现场 · 逐项自查", y: 440}
+  - {kind: note, from: [HP07_01, 0.3], to: "HP07_09+0.3", text: "依据生态环境部征求意见稿 · 以正式文件为准 · 仅供参考"}

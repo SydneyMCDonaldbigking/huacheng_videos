@@ -38,6 +38,8 @@ TARGET_LUFS, LIMIT_DB = -15.0, -2.0      # the limiter's sample ceiling keeps th
 PUNCT = "，、。？；：！,.?!;:…"
 TAIL = "，、。；：,.;:"                    # dropped at the end of a screen; ？ and ！ stay
 MAX_W = 14                                # about 14 Chinese characters per screen
+SLACK = 3                                 # a screen may run this much wider to avoid a screen of 2–4 characters
+PAIRS = ("《》", "「」", "“”", "（）")       # a caption is never cut inside one of these, if the pair fits on a screen
 # A point or comma between digits (1.406, 14,060) is part of the number: hidden from the splitter as these.
 NUMBER_MARKS = {".": "", ",": ""}
 SOFT_BREAK = "的了和与并及后在是把被就都也还而或"   # a long clause without punctuation prefers to break after these
@@ -60,7 +62,8 @@ def shown(text):
 
 
 def split_long(clause, keys):
-    """A clause wider than one screen, cut into near-equal pieces, never inside a key word or a Latin/number run."""
+    """A clause wider than one screen, cut into near-equal pieces, never inside a key word, a Latin/number run or a
+    《》「」“”（） pair."""
     body = clause
     pieces = math.ceil(width(shown(body)) / MAX_W)
     if pieces <= 1:
@@ -73,6 +76,10 @@ def split_long(clause, keys):
     for i in range(1, len(body)):
         if latin(body[i - 1]) and latin(body[i]) and (body[i - 1] + body[i]).strip():
             banned.add(i)
+    for open_, close in PAIRS:
+        for match in re.finditer(re.escape(open_) + "[^" + re.escape(close) + "]*" + re.escape(close), body):
+            if width(match.group(0)) <= MAX_W + SLACK:
+                banned.update(range(match.start() + 1, match.end()))
     cuts, last = [], 0
     for n in range(1, pieces):
         ideal = round(len(body) * n / pieces)
@@ -99,9 +106,11 @@ def caption_screens(cap, keys):
     for j in range(1, n + 1):
         for i in range(j - 1, -1, -1):
             w = width(shown("".join(parts[i:j])))
-            if w > MAX_W and j - i > 1:
+            if w > MAX_W + SLACK and j - i > 1:
                 break
-            cost = best[i] + 1000 + max(0.0, MAX_W - w) ** 2
+            # Fewer screens first, then even ones. Running past MAX_W costs more than an extra screen, so it only
+            # happens to save a screen of 4 or fewer characters.
+            cost = best[i] + 1000 + max(0.0, MAX_W - w) ** 2 + 1100 * max(0.0, w - MAX_W) + (2500 if w <= 4 else 0)
             if cost < best[j]:
                 best[j], back[j] = cost, i
     groups, j = [], n
@@ -212,6 +221,32 @@ def resolve_times(node, anchors):
     if isinstance(node, list):
         return [resolve_times(v, anchors) for v in node]
     return node
+
+
+PEXELS_FILES = "https://videos.pexels.com/video-files/"
+
+
+def footage_list(paths):
+    """Rows of footage lists in the docs/05 format (编号|宽x高|时长|帧率|作者|标题|1080p 文件路径|4K 文件路径|…),
+    by id: download links, length, author and title."""
+    rows = {}
+    for path in paths:
+        for line in Path(path).read_text(encoding="utf-8-sig").splitlines():
+            parts = [p.strip() for p in line.split("|")]
+            if len(parts) < 7 or not parts[0].isdigit():
+                continue
+            link = lambda p: (p if p.startswith("http") else PEXELS_FILES + p.lstrip("/")) if p else None  # noqa: E731
+            number = re.match(r"\d+(?:\.\d+)?", parts[2])        # "34s" or "34"
+            seconds = float(number.group()) if number else None
+            rows[parts[0]] = {"seconds": seconds, "author": parts[4], "title": parts[5], "url": link(parts[6]),
+                              "url4k": link(parts[7]) if len(parts) > 7 else None}
+    return rows
+
+
+def footage_lists(ep, base):
+    names = ep.get("footage_list") or []
+    names = [names] if isinstance(names, str) else names
+    return [p if p.is_absolute() else base / p for p in map(Path, names)]
 
 
 def rel(path, base):
@@ -363,10 +398,16 @@ def build(yaml_path, out=None, footage=None, music_dir=None, log=print):
         raise SystemExit("缺 end：片尾品牌卡下面的背景镜头")
     entries = [(f"s{i + 1:02d}", s, a, b) for i, (s, a, b) in enumerate(zip(raw_shots, starts_s, ends))]
     entries.append(("end", end_spec, end_start, total))
+    listed = footage_list(footage_lists(ep, base))
     for ident, spec_, a, b in entries:
         clip = dict(spec_.get("clip") or {})
+        url = None
         if "px" in clip:
             source = footage_dir / f"{clip['px']}.mp4"
+            row = listed.get(str(clip["px"]))
+            if row and not source.is_file():
+                # Not downloaded here: the Grok computer fetches it from Pexels (relay.py).
+                url = row["url4k"] if clip.get("k4") and row["url4k"] else row["url"]
         elif "file" in clip:
             source = Path(clip["file"])
             source = source if source.is_absolute() else base / source
@@ -378,15 +419,16 @@ def build(yaml_path, out=None, footage=None, music_dir=None, log=print):
         length = (f1 - f0) / FPS
         if ident != "end" and not 2.4 <= length <= 8.0:      # 2.4: a first shot that only covers the lead
             warnings.append(f"镜头 {ident}（{clip.get('px', clip.get('file'))}）长 {length:.1f} 秒，建议 2.5～8 秒")
-        if source.is_file():
-            have = float(probe(source)["format"].get("duration", 0))
-            if float(clip.get("in", 0)) + length > have + 0.01:
-                warnings.append(f"镜头 {ident}：素材 {source.name} 只有 {have:.1f} 秒，从 {clip.get('in', 0)} 秒起不够 {length:.1f} 秒")
-        else:
-            warnings.append(f"镜头 {ident}：还没有素材文件 {source}")
+        have = float(probe(source)["format"].get("duration", 0)) if source.is_file() else (
+            listed[str(clip["px"])]["seconds"] if url else None)
+        if have is not None and float(clip.get("in", 0)) + length > have + 0.01:
+            warnings.append(f"镜头 {ident}：素材 {clip.get('px', source.name)} 只有 {have:.1f} 秒，"
+                            f"从 {clip.get('in', 0)} 秒起不够 {length:.1f} 秒")
+        if not source.is_file() and not url:
+            warnings.append(f"镜头 {ident}：本机没有素材 {source}，素材清单里也没有它的下载链接")
         shots.append({"id": ident, "t0": round(a, 4), "f0": f0, "frames": f1 - f0,
                       "clip": {"path": str(source), "in": float(clip.get("in", 0)), "x": float(clip.get("x", 0.5)),
-                               **({"px": clip["px"]} if "px" in clip else {})},
+                               **({"px": clip["px"]} if "px" in clip else {}), **({"url": url} if url else {})},
                       "dim": float(spec_.get("dim", 0.55 if ident == "end" else 0)),
                       "blur": float(spec_.get("blur", 3 if ident == "end" else 0))})
 
@@ -406,6 +448,7 @@ def build(yaml_path, out=None, footage=None, music_dir=None, log=print):
                               **({"dim": 0, "blur": 0} if version == "clean" else {})} for s in shots]}
         if version == "full":
             project.update(assets={"logo": rel(logo, folder)}, corp=corp, hook_end=round(hook_end, 4),
+                           style=ep.get("style", "classic"),
                            end={"t0": round(end_start, 4), "t1": round(total, 4), "next": ep.get("next") or ""},
                            caps=caps, cards=cards)
         dump_yaml(project, folder / "project.yaml")

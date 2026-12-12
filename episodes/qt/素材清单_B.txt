@@ -1,0 +1,90 @@
+3191355|4096x2160|22s|25|Pressmaster|A Woman In A Laboratory Checking The Liquid Samples In The Test Tubes|3191355/3191355-hd_2048_1080_25fps.mp4|3191355/3191355-uhd_4096_2160_25fps.mp4|女实验员在实验台边检查液体样品，宽景|化学分析,实验室|待复查：是否正面人脸；仅核对缩略图
+3195703|3840x2160|13s|25|Pressmaster|A Man Using A Modern Electronic Note Pad|3195703/3195703-hd_1920_1080_25fps.mp4|3195703/3195703-uhd_3840_2160_25fps.mp4|戴安全帽的工人用平板记录检查|工人班组,数据对比|待复查：是否正脸；仅核对缩略图
+4203003|3840x2160|11s|25|marcin studio|Drone Footage of a Machine Separating Rocks from Soil|4203003/4203003-hd_1920_1080_25fps.mp4|4203003/4203003-uhd_3840_2160_25fps.mp4|设备在输送带上分选石料，鸟瞰|皮带转运|待复查：仅核对缩略图
+4824781|3840x2160|10s|29.97|emirkhan bal|Close-Up View of Rotating Cogwheels|4824781/4824781-hd_1920_1080_30fps.mp4|4824781/4824781-uhd_3840_2160_30fps.mp4|铜色齿轮转动，微距|设备运转|待复查：仅核对缩略图
+5846713|1080x1920|13s|25|Tima Miroshnichenko|Close-up Video of a Machine|5846713/5846713-hd_1080_1920_25fps.mp4||金属齿轮与杠杆动作，竖屏近景|设备运转|竖屏；待复查：仅核对缩略图
+6017441|1920x1080|10s|29.97|Md Amir Umar|Close Up Video of a Running Machine|6017441/6017441-hd_1920_1080_30fps.mp4||工业车床运转，近景|设备运转|待复查：仅核对缩略图
+6046363|3840x2160|15s|24|K|Metal Being Shaped By a Press|6046363/6046363-hd_1920_1080_24fps.mp4|6046363/6046363-uhd_3840_2160_24fps.mp4|车间里压机把金属件压紧，暗调金属质感|抗压测试,设备运转|画面偏暗；待复查：仅核对缩略图
+6618020|3840x2160|29s|24|K|Video of a Bucket Wheel Excavator|6618020/6618020-hd_1920_1080_24fps.mp4|6618020/6618020-uhd_3840_2160_24fps.mp4|斗轮堆取料机在料场作业，高角度|皮带转运,运输上料|待复查：仅核对缩略图
+6618028|3840x2160|24s|24|K|Video of a Bucket Wheel Excavator|6618028/6618028-hd_1920_1080_24fps.mp4|6618028/6618028-uhd_3840_2160_24fps.mp4|斗轮机在煤堆上作业，高角度航拍|皮带转运,运输上料|待复查：仅核对缩略图
+6618029|3840x2160|31s|24|K|Drone Footage of a Bucket Wheel Excavator in Action|6618029/6618029-hd_1920_1080_24fps.mp4|6618029/6618029-uhd_3840_2160_24fps.mp4|斗轮机在大型料堆旁作业，无人机|皮带转运,运输上料|待复查：仅核对缩略图
+6654776|4096x2160|22s|25|cottonbro studio|Machine Pressing on a Black Sheet|6654776/6654776-hd_2048_1080_25fps.mp4|6654776/6654776-uhd_4096_2160_25fps.mp4|精密压机的压头反复下压在黑色板件上，近景|抗压测试,设备运转|待复查：仅核对缩略图
+6930233|2160x3840|25s|50|Mikhail Nilov|Person Analyzing the Charts from the Tablet|6930233/6930233-hd_1080_1920_25fps.mp4|6930233/6930233-uhd_2160_3840_25fps.mp4|手在平板上分析趋势图，竖屏|数据对比|竖屏；待复查：仅核对缩略图
+7163093|3840x2160|18s|24|K|Dump Truck Unloading Soil|7163093/7163093-hd_1920_1080_24fps.mp4|7163093/7163093-uhd_3840_2160_24fps.mp4|自卸卡车倒出土石料|运输上料|待复查：车牌与车身文字；仅核对缩略图
+7578609|2160x4096|37s|25|Tima Miroshnichenko|Analyzing a Graphic|7578609/7578609-hd_1080_2048_25fps.mp4|7578609/7578609-uhd_2160_4096_25fps.mp4|专业人士翻看桌面图表，近景，竖屏|数据对比|竖屏；待复查：仅核对缩略图
+7579340|4096x2160|29s|25|cottonbro studio|Person Showing a Medical Chart|7579340/7579340-hd_2048_1080_25fps.mp4|7579340/7579340-uhd_4096_2160_25fps.mp4|双手翻看桌上的图表|数据对比|待复查：仅核对缩略图
+7586931|3840x2160|20s|29.97|Владимир Толочный|A Moving Cargo Train|7586931/7586931-hd_1920_1080_30fps.mp4|7586931/7586931-uhd_3840_2160_30fps.mp4|敞车货运列车沿线路行驶|运输上料|待复查：车厢上是否有可读文字；仅核对缩略图
+7622781|3840x2160|18s|25|gusat silviu|Close-Up View of an Industrial Machine|7622781/7622781-hd_1920_1080_25fps.mp4|7622781/7622781-uhd_3840_2160_25fps.mp4|工人红袖口的手在大型压机旁，机器缓慢下压|抗压测试,设备运转|手与袖口；待复查：仅核对缩略图
+7651533|3840x2160|12s|30|Kindel Media|People Holding Papers with Graphs|7651533/7651533-hd_1920_1080_30fps.mp4|7651533/7651533-uhd_3840_2160_30fps.mp4|几个人手持带图表的纸讨论|数据对比|待复查：是否出现正脸；仅核对缩略图
+7714818|2160x3840|10s|23.98|Greta Hoffman|A Loader Truck Putting Sand into the Dam Truck|7714818/7714818-hd_1080_1920_24fps.mp4|7714818/7714818-uhd_2160_3840_24fps.mp4|装载机向自卸车里倒料，竖屏|运输上料|竖屏；待复查：车牌与车身文字；仅核对缩略图
+7947465|1920x1080|15s|30|RDNE Stock project|Graphs and Charts Printed on Paper|7947465/7947465-hd_1920_1080_30fps.mp4||平铺的纸质数据图表，笔在比对|数据对比|待复查：仅核对缩略图
+8279667|3840x2160|13s|24|RDNE Stock project|A Person Placing Powder in a Graduated Cylinder|8279667/8279667-hd_1920_1080_24fps.mp4|8279667/8279667-uhd_3840_2160_24fps.mp4|手把粉末倒入量筒，近景|实验室|手部特写；待复查：仅核对缩略图
+8381319|3840x2160|10s|25|Pavel Danilyuk|An Automated Analyser in a Lab|8381319/8381319-hd_1920_1080_25fps.mp4|8381319/8381319-uhd_3840_2160_25fps.mp4|自动分析仪运转，实验室近景|化学分析,设备运转|待复查：仅核对缩略图
+8381406|3840x2160|12s|25|Pavel Danilyuk|Samples in a Test Tube Rotator|8381406/8381406-hd_1920_1080_25fps.mp4|8381406/8381406-uhd_3840_2160_25fps.mp4|试管在仪器的转子上旋转，近景|实验室,设备运转|待复查：仅核对缩略图
+8392766|1920x1080|8s|25|Anna Tarazevich|A Person Crushing a Tablet Using a Glass Rod|8392766/8392766-hd_1920_1080_25fps.mp4||戴手套的手用玻璃棒研碎药片在培养皿里|实验室|手部特写；仅8秒；待复查：仅核对缩略图
+8490212|1080x1920|16s|25|Ivan S|Person Mixing Chemicals|8490212/8490212-hd_1080_1920_25fps.mp4||手摆弄彩色液体的烧瓶，近景，竖屏|化学分析|竖屏；待复查：仅核对缩略图
+8540615|2160x4096|30s|25|kaboompics|Chemist Pouring Chemical in a Test Tube|8540615/8540615-hd_1080_2048_25fps.mp4|8540615/8540615-uhd_2160_4096_25fps.mp4|实验员往试管里倒液体，近景|化学分析|竖屏；待复查：是否出现人脸；仅核对缩略图
+8597293|3840x2160|9s|30|Fleme|Explosion of White Powder on Black Background|8597293/8597293-hd_1920_1080_30fps.mp4|8597293/8597293-uhd_3840_2160_30fps.mp4|白色粉末在黑色背景上爆开散落，慢动作|碎裂粉尘|纯黑背景可叠字；仅9秒；待复查：仅核对缩略图
+8741102|3840x2160|21s|29.97|Ray Raimundo|Video Of Windmills|8741102/8741102-hd_1920_1080_30fps.mp4|8741102/8741102-uhd_3840_2160_30fps.mp4|风力发电机在蓝天下转动，低角度|低碳|待复查：仅核对缩略图
+8852630|1080x1920|16s|60|Mikhail Nilov|A Chemist Looking at the Chemical in a Test Tube|8852630/8852630-hd_1080_1920_30fps.mp4||戴手套的手拿试管观察化学液体，竖屏|化学分析|竖屏；待复查：是否出现人脸；仅核对缩略图
+8852692|1080x1920|13s|60|Mikhail Nilov|Person Using a Analytical Balance to Weigh|8852692/8852692-hd_1080_1920_30fps.mp4||分析天平上称量，戴手套的手加样，竖屏近景|实验室|竖屏；待复查：仅核对缩略图
+8852695|1080x1920|10s|60|Mikhail Nilov|Person Putting Reagent to a Testtube|8852695/8852695-hd_1080_1920_30fps.mp4||戴蓝手套的手往试管里加试剂，竖屏近景|实验室,化学分析|竖屏；待复查：仅核对缩略图
+8852698|1920x1080|21s|60|Mikhail Nilov|A Person Dropping Chemical on a Test Tube Using a Pipette|8852698/8852698-hd_1920_1080_30fps.mp4||用移液管把试剂滴入试管，近景|化学分析|待复查：仅核对缩略图
+8852708|1920x1080|8s|60|Mikhail Nilov|Person Putting Powder in a Evaporating Dish|8852708/8852708-hd_1920_1080_30fps.mp4||戴手套的手把粉末放进蒸发皿|实验室|手部近景；仅8秒；待复查：仅核对缩略图
+8863361|1920x1080|10s|60|Mikhail Nilov|A Female Scientist Using a Pipette in a Biosafety Cabinet|8863361/8863361-hd_1920_1080_30fps.mp4||实验员在生物安全柜里用移液器操作，近景|实验室|待复查：是否出现人脸；仅核对缩略图
+9306129|4096x2160|24s|30|Monstera Production|Graphs Printed on Papers and a Smartphone|9306129/9306129-hd_2048_1080_30fps.mp4|9306129/9306129-uhd_4096_2160_30fps.mp4|桌面上印有彩色图表的纸张和手机，俯拍|数据对比|待复查：图表上文字是否可读；仅核对缩略图
+9573563|4096x2160|28s|25|Tima Miroshnichenko|Close up of a Test Tube Rotator|9573563/9573563-hd_2048_1080_25fps.mp4|9573563/9573563-uhd_4096_2160_25fps.mp4|试管旋转混匀仪上排满试管，近景|实验室,设备运转|待复查：仅核对缩略图
+9573897|4096x2160|16s|25|Tima Miroshnichenko|Tracking Shot of an Immunoassay Analyzer|9573897/9573897-hd_2048_1080_25fps.mp4|9573897/9573897-uhd_4096_2160_25fps.mp4|免疫分析仪自动运行，推轨近景|化学分析,设备运转|待复查：仅核对缩略图
+9737962|3840x2160|18s|24|K|Close-up of spinning machinery|9737962/9737962-hd_1920_1080_24fps.mp4|9737962/9737962-uhd_3840_2160_24fps.mp4|车床主轴高速旋转，近景|设备运转|待复查：仅核对缩略图
+9790229|3840x2160|16s|30|Kindel Media|Wind Turbines in a Semi Desert Landscape|9790229/9790229-hd_1920_1080_30fps.mp4|9790229/9790229-uhd_3840_2160_30fps.mp4|半沙漠里转动的风机|低碳|待复查：仅核对缩略图
+9792408|3840x2160|70s|29.97|源 梁|Worker in hardhat working on lift at night|9792408/9792408-hd_1920_1080_30fps.mp4|9792408/9792408-uhd_3840_2160_30fps.mp4|戴安全帽的工人夜间在升降台上作业|工人班组|片长70秒可分段取用；待复查：仅核对缩略图
+10040029|1920x1080|9s|23.98|Los Muertos Crew|Close up of Gears on a Machine in a Factory|10040029/10040029-hd_1920_1080_24fps.mp4||工厂机器上的工业齿轮转动，近景|设备运转|仅9秒；待复查：仅核对缩略图
+10189092|1920x1080|134s|25|Ron Lach|A Person Experimenting by Pouring Powder in an Erlenmeyer Flask|10189092/10189092-hd_1920_1080_25fps.mp4||手把粉末倒入锥形瓶里的实验，近景|化学分析,实验室|片长134秒可分段取用；待复查：仅核对缩略图
+10724047|1920x1080|14s|30|Владимир Брызгин|Red Flowers on Field with Factory in Background|10724047/10724047-hd_1920_1080_30fps.mp4||红花田与工厂烟囱，蓝天|低碳|待复查：仅核对缩略图
+10724050|1920x1080|16s|30|Владимир Брызгин|Flowers Waving on Wind with Factory behind|10724050/10724050-hd_1920_1080_30fps.mp4||红罂粟花随风摆动，背景是工厂烟囱|低碳|待复查：仅核对缩略图
+12553243|1080x1920|15s|60|Altaf Shah|Aerial Shot of Wind Turbines and Fields|12553243/12553243-hd_1080_1920_60fps.mp4||绿色田野与风机，航拍，竖屏|低碳|竖屏；待复查：仅核对缩略图
+12873548|3840x2160|31s|24|Eric Kerman|Power Plant in Birds Eye View|12873548/12873548-hd_1920_1080_24fps.mp4|12873548/12873548-uhd_3840_2160_24fps.mp4|绿色草地上的电厂与烟囱，晴空鸟瞰|低碳|待复查：仅核对缩略图
+14453291|1080x1920|30s|60|Kashif Shah|Worker on Field|14453291/14453291-hd_1080_1920_60fps.mp4||烟尘中的工人剪影，竖屏|工人班组|竖屏；待复查：仅核对缩略图
+14939638|3840x2160|9s|25|utopia 36|Medical Technologist Checking a Blood Sample|14939638/14939638-hd_1920_1080_25fps.mp4|14939638/14939638-uhd_3840_2160_25fps.mp4|检验员在分析仪前检查样品|化学分析|仅9秒；待复查：是否出现人脸与屏幕文字；仅核对缩略图
+15655622|3840x2160|12s|25|CESAR CASANOVA|Industria exterior 2|15655622/15655622-hd_1920_1080_25fps.mp4|15655622/15655622-uhd_3840_2160_25fps.mp4|输送带尾端把砾石卸到料堆上|皮带转运|待复查：仅核对缩略图
+16111835|3840x2160|17s|29.97|Sururi Ballıdağ Director|A man in a hard hat is working on a metal structure|16111835/16111835-hd_1920_1080_30fps.mp4|16111835/uhd_30fps.mp4|戴安全帽的工人在钢结构上作业|工人班组|待复查：是否正脸；4K路径需核对；仅核对缩略图
+16123591|1920x1080|8s|29.97|Asis Ray Chaudhury|iron mine loding aria|16123591/16123591-hd_1920_1080_30fps.mp4||铁矿装载区的重型机械作业，航拍|运输上料|仅8秒；待复查：仅核对缩略图
+17094252|3840x2160|52s|29.97|Tom Schönmann|A large conveyor belt is being used to transport sand|17094252/17094252-hd_1920_1080_30fps.mp4|17094252/17094252-uhd_3840_2160_30fps.mp4|大型输送带运送砂料，航拍|皮带转运|片长52秒可分段取用；待复查：仅核对缩略图
+17094405|3840x2160|106s|29.97|Tom Schönmann|Aerial view of a factory at sunset|17094405/17094405-hd_1920_1080_30fps.mp4|17094405/17094405-uhd_3840_2160_30fps.mp4|日落时的输送带与料堆，航拍|皮带转运|片长106秒可分段取用；待复查：仅核对缩略图
+19197249|2160x3840|17s|50|Ahmet Kurt|Wind turbines are seen on a hillside|19197249/19197249-hd_1080_1920_50fps.mp4|19197249/19197249-uhd_2160_3840_50fps.mp4|山坡上转动的风机，航拍，竖屏|低碳|竖屏；待复查：仅核对缩略图
+20411308|1920x1080|13s|25|Ammad Rasool|A man is working with rocks and gravel|20411308/20411308-hd_1920_1080_25fps.mp4||双手在碎石堆里一块块敲开石头，近景|抗压测试,碎裂粉尘|手部特写，无脸；待复查：仅核对缩略图
+20411309|1920x1080|12s|25|Ammad Rasool|A man is holding a rock in his hand|20411309/20411309-hd_1920_1080_25fps.mp4||双手用锤把石块敲碎，碎石飞散，近景|抗压测试,碎裂粉尘|手部特写，无脸；待复查：仅核对缩略图
+26288495|2160x3840|25s|25|Ammad Rasool|A man is standing next to a dump truck|26288495/11945176_1080_1920_25fps.mp4|26288495/11945178_2160_3840_25fps.mp4|大型搅拌筒转动，近景，竖屏|配料混合|竖屏；标题与内容不符，待复查：文字与商标；仅核对缩略图
+27468745|1920x1080|20s|59.94|Julien Goettelmann|Aerial view of a train on the tracks|27468745/12150370_1920_1080_60fps.mp4||铁路编组区的货运列车，航拍|运输上料|待复查：仅核对缩略图
+28654518|1920x1080|30s|30|In Old News LLC|Coal Transportation in Industrial Railway Scene|28654518/12444275_1920_1080_30fps.mp4||运煤货运列车在铁路上行驶|运输上料|待复查：仅核对缩略图
+29202120|1920x1080|20s|59.94|Julien Goettelmann|Aerial View of Freight Train on Railway Tracks|29202120/12607909_1920_1080_60fps.mp4||货运列车在铁路线上行驶，航拍|运输上料|待复查：仅核对缩略图
+29564687|1920x1080|22s|25|aksinfo7 universe|Hydraulic Press Demonstration with Metal Plates|29564687/12725877_1920_1080_25fps.mp4||液压机压在金属板上，近景，一只手在边缘扶着板材|抗压测试,设备运转|手部入镜无脸；待复查：压板过程是否持续有动作
+29923185|3840x2160|52s|29.97|Nova lv|Aerial View of Extensive Solar Panel Array on Roof|29923185/12842829_1920_1080_30fps.mp4|29923185/12842831_3840_2160_30fps.mp4|大面积光伏板阵列，航拍|低碳|片长52秒；待复查：仅核对缩略图
+30172575|1080x1920|15s|30|tejinder ladi photography|Industrial Worker Grinding Metal in Factory|30172575/12938242_1080_1920_30fps.mp4||工人在厂里打磨金属，竖屏|工人班组|竖屏；待复查：是否正脸；仅核对缩略图
+30228463|1920x1080|11s|29.97|pipahstudio .co|Industrial Machine in Action: Close-up View|30228463/12960116_1920_1080_30fps.mp4||压力装置的多根压杆上下动作，橙色光，近景|抗压测试,设备运转|待复查：仅核对缩略图
+30911545|3840x2160|14s|29.97|K|Aerial View of Conveyor Belt at Gravel Quarry|30911545/13223506_1920_1080_30fps.mp4|30911545/13223508_3840_2160_30fps.mp4|采石场俯拍的输送带，输送石料|皮带转运|待复查：仅核对缩略图
+30911569|3840x2160|40s|29.97|K|Industrial Conveyor Belt Moving Stones Outdoors|30911569/13223562_1920_1080_30fps.mp4|30911569/13223566_3840_2160_30fps.mp4|户外输送带向前输送碎石，航拍|皮带转运|待复查：仅核对缩略图
+31707448|1920x1080|15s|59.94|Juan TM|Industrial Worker Cutting Metal with Sparks|31707448/13509483_1920_1080_60fps.mp4||工人用砂轮机切割金属，火花四溅|工人班组,设备运转|待复查：仅核对缩略图
+31751360|3840x2160|18s|50|Dominik Zítka|Operator Uses Industrial Control Panel for Machinery|31751360/13528050_1920_1080_50fps.mp4|31751360/13528054_3840_2160_50fps.mp4|操作员在触摸屏控制面板前操作，近景|控制室|待复查：屏幕文字；仅核对缩略图
+31767899|1920x1080|42s|25|Dominik Zítka|Laboratory Centrifuge Process with Safety Gloves|31767899/13534094_1920_1080_25fps.mp4||戴手套的手把样品放进离心机转子，近景|实验室|手部；待复查：仅核对缩略图
+31794139|3840x2160|12s|23.98|K|Dust Cloud Rising in Abandoned Warehouse|31794139/13544641_1920_1080_24fps.mp4|31794139/13544643_3840_2160_24fps.mp4|灰尘从桌面扬起，在空旷厂房里弥漫|碎裂粉尘|待复查：仅核对缩略图
+31802320|1920x1080|28s|25|Dominik Zítka|Mesmerizing Close-up of Industrial Gears in Motion|31802320/13549420_1920_1080_25fps.mp4||金属齿轮转动，近景|设备运转|待复查：仅核对缩略图
+32243442|3840x2160|10s|50|Usman AbdulrasheedGambo|Industrial Welder at Work in Factory Setting|32243442/13751358_1920_1080_50fps.mp4|32243442/13751360_3840_2160_50fps.mp4|工人在工业现场焊接管道|工人班组|待复查：是否正脸；仅核对缩略图
+32245117|3840x2160|8s|50|Usman AbdulrasheedGambo|Worker Handling Bulk Plastic Granules In Factory|32245117/13753965_1920_1080_50fps.mp4|32245117/13753967_3840_2160_50fps.mp4|工人在厂里处理大袋散料|配料混合|仅8秒；待复查：仅核对缩略图
+32245122|3840x2160|16s|25|Usman AbdulrasheedGambo|Plastic Granules Pouring into Industrial Hopper|32245122/13753875_1920_1080_25fps.mp4|32245122/13753877_3840_2160_25fps.mp4|塑料颗粒倒进工业料斗|配料混合|待复查：仅核对缩略图
+32245124|3840x2160|20s|50|Usman AbdulrasheedGambo|Industrial Worker Handling Bulk Material in Factory|32245124/13754035_1920_1080_50fps.mp4|32245124/13754037_3840_2160_50fps.mp4|工人在工厂里转运大包散料|配料混合|待复查：工人是否正面人脸；仅核对缩略图
+32245125|3840x2160|8s|50|Usman AbdulrasheedGambo|Hand Pouring Polymer Pellets into Industrial Container|32245125/13753904_1920_1080_50fps.mp4|32245125/13753907_3840_2160_50fps.mp4|手捧塑料颗粒往工业料斗里倒，近景|配料混合|仅8秒；待复查：仅核对缩略图
+33122069|1080x1920|30s|29.97|Matthias Groeneveld|Industrial Landscape with Smoke Stack in View|33122069/14117632_1080_1920_30fps.mp4||草地后方的工厂与烟囱，竖屏|低碳|竖屏；待复查：仅核对缩略图
+34394492|2160x3840|8s|31.58|İlyas İsiner|Industrial Conveyor Belt in Action Inside Factory|34394492/14570424_1080_1920_32fps.mp4|34394492/14570426_2160_3840_32fps.mp4|厂内输送带运送物料，竖屏|皮带转运|竖屏；仅8秒；待复查：仅核对缩略图
+36328573|1920x1080|11s|25|Jakub Zerdzicki|Tablet Displaying Financial Data Analytics|36328573/15406868_1920_1080_25fps.mp4||平板屏幕上的数据柱状图，近景|数据对比|待复查：屏幕文字；仅核对缩略图
+37245727|3840x2160|37s|30|Kleison  Leopoldino|Precise Laboratory Weighing on Digital Scale|37245727/15777950_1920_1080_30fps.mp4|37245727/15777952_3840_2160_30fps.mp4|实验员在电子分析天平旁称量样品，近景|实验室|待复查：是否出现人脸；仅核对缩略图
+37245728|2160x3840|21s|30|Kleison  Leopoldino|Precision Weighing in Laboratory Setting|37245728/15777944_1080_1920_30fps.mp4|37245728/15777946_2160_3840_30fps.mp4|电子天平上精确称量白色粉末，竖屏近景|实验室|竖屏；待复查：仅核对缩略图
+38779099|1920x1080|12s|25|Kiwi and Camera|High-Tech Control Room with Traffic Monitoring|38779099/16477671_1920_1080_25fps.mp4||控制室里一组人员盯着大屏|控制室|待复查：屏幕是否出现可读文字；仅核对缩略图
+38779103|1920x1080|13s|25|Kiwi and Camera|High-Tech Traffic Management Control Room|38779103/16477702_1920_1080_25fps.mp4||控制室里多块监控屏，操作员背影|控制室|待复查：屏幕是否出现可读文字；仅核对缩略图
+38779107|1920x1080|8s|25|Kiwi and Camera|High-Tech Control Room Monitoring Operations|38779107/16477690_1920_1080_25fps.mp4||控制室里多块屏幕和操作员|控制室|仅8秒；待复查：屏幕是否出现可读文字；仅核对缩略图
+39146538|2160x3840|11s|30|Diego Castro Calderon|Industrial Conveyor Belt Pouring Gravel|39146538/16658609_1080_1920_30fps.mp4|39146538/16658611_2160_3840_30fps.mp4|输送带末端把砾石倾泻下来，竖屏|皮带转运|不可用：docs/05 列为咖啡豆或白糖，不是矿料；竖屏；待复查：仅核对缩略图
+40012656|3840x2160|14s|59.94|Mahidul Islam Nakib|Industrial Construction Site with Dump Truck|40012656/17076512_1920_1080_60fps.mp4|40012656/17076514_3840_2160_60fps.mp4|工地自卸卡车卸料|运输上料|待复查：车牌与车身文字；仅核对缩略图
+40615766|1920x1080|19s|100|Rohan Batra|Heavy Machinery in Rock Crushing Process|40615766/17352224_1920_1080_100fps.mp4||重型设备把石料破碎成碎石，输送带落料|皮带转运,碎裂粉尘|高帧率素材；待复查：仅核对缩略图
+40615772|1920x1080|12s|100|Rohan Batra|Heavy Machinery in Action: Gravel Processing|40615772/17352168_1920_1080_100fps.mp4||破碎筛分设备与输送带正在加工碎石|皮带转运,碎裂粉尘|高帧率素材；待复查：仅核对缩略图
+40615878|1920x1080|10s|100|Rohan Batra|Construction Worker Breaking Rocks in Mountains|40615878/17352196_1920_1080_100fps.mp4||反光背心工人在山间用锤敲碎石头，中远景|碎裂粉尘,工人班组|高帧率素材；待复查：人物是否正面清晰；仅核对缩略图
+41308707|3840x2160|19s|59.94|Carbell Sarfo|Dusty Industrial Workers in Action at Night|41308707/17704649_1920_1080_60fps.mp4|41308707/17704653_3840_2160_60fps.mp4|夜间满是粉尘的工业现场，工人操作设备|工人班组|暗调；待复查：仅核对缩略图

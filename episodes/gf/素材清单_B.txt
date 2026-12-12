@@ -1,0 +1,108 @@
+31084229|1920x1080|20s|25|Adis Resic|Satellite Orbiting Planet Earth in Space|31084229/13282948_1920_1080_25fps.mp4||人造卫星在地球上方轨道缓缓飞行，卫星远景|卫星遥感|待复查：CG 渲染，卫星机身有无字样；仅看预览帧
+39025985|3840x2160|16s|25|Adis Resic|Satellite Orbiting Earth with Starry Background|39025985/16606081_1920_1080_25fps.mp4|39025985/16606083_3840_2160_25fps.mp4|卫星掠过地球边缘，星空背景，镜头光晕|卫星遥感|待复查：CG 渲染；仅看预览帧
+38594546|3840x2160|20s|24|Adis Resic|Spectacular View of Earth from Space in Orbit|38594546/16391947_1920_1080_24fps.mp4|38594546/16391949_3840_2160_24fps.mp4|从太空俯瞰地球表面，云层和陆地缓慢移动|卫星遥感|画面偏左下，可取 x=0.4；CG 渲染
+1851190|3840x2160|16s|25|Ingrid null|The Sun Illuminating Earth's Surface|1851190/1851190-hd_1920_1080_25fps.mp4|1851190/1851190-uhd_3840_2160_25fps.mp4|太空视角的地球，夜侧城市灯光，日出光芒|卫星遥感|地球在画面左侧，可取 x=0.35；CG 渲染
+4980037|3840x2160|12s|30|Endiae Genius|A Video Footage of Earth and Sun|4980037/4980037-hd_1920_1080_30fps.mp4|4980037/4980037-uhd_3840_2160_30fps.mp4|云层覆盖的地球缓慢旋转，太阳光斑出现|卫星遥感|CG 渲染
+30683869|3840x2160|10s|24|Zelch Csaba|Stunning 4K Aerial View of Earth at Sunrise|30683869/13129534_1920_1080_24fps.mp4|30683869/13129538_3840_2160_24fps.mp4|近地轨道视角，夜间城市灯光与大气层边缘|卫星遥感|待复查：只有10秒；后段预览帧缺失
+29138035|3840x2160|31s|50|Blanka OG|Aerial View of Lush Agricultural Fields|29138035/12589121_1920_1080_50fps.mp4|29138035/12589123_3840_2160_50fps.mp4|正俯视的大片农田和田埂，像卫星影像缓缓平移|卫星遥感|
+3845377|3840x2160|32s|24|K|Top View Footage Of The Town|3845377/3845377-hd_1920_1080_24fps.mp4|3845377/3845377-uhd_3840_2160_24fps.mp4|正俯视的村镇屋顶、土路和空地，卫星影像感|卫星遥感|待复查：屋顶有无文字
+32927102|3840x2160|17s|23.98|K|Aerial Cityscape Overhead View of Urban Streets|32927102/14033434_1920_1080_24fps.mp4|32927102/14033436_3840_2160_24fps.mp4|正俯视的密集街区屋顶与街道，平移|卫星遥感|待复查：屋顶有无文字
+3125396|3840x2160|10s|25|Pressmaster|Virtual Reality Projection Of The Earth And Projection Of Distances Of Land Mass From One Point To Another|3125396/3125396-hd_1920_1080_25fps.mp4|3125396/3125396-uhd_3840_2160_25fps.mp4|发光的数字地球，连线轨迹在大陆间划过|卫星遥感,数据平台|待复查：画面里有无文字标注
+3129785|3840x2160|30s|25|Pressmaster|Digital Projection Of The Earth's Mass In Green Lights|3129785/3129785-hd_1920_1080_25fps.mp4|3129785/3129785-uhd_3840_2160_25fps.mp4|绿色光点组成的数字地球缓慢旋转，偏暗|卫星遥感,数据平台|画面偏暗，适合压暗背景
+40541811|3840x2160|20s|30|Chandresh Uike|Futuristic Digital Globe with Global Connections|40541811/17323036_1920_1080_30fps.mp4|40541811/17323057_3840_2160_30fps.mp4|黑白线框数字地球，光线连接各大陆|卫星遥感,数据平台|待复查：地球偏左，可取 x=0.35
+4686755|3840x2160|26s|24|K|Drone Footage of an Industrial Plants|4686755/4686755-hd_1920_1080_24fps.mp4|4686755/4686755-uhd_3840_2160_24fps.mp4|无人机俯拍工业厂区，烟囱与圆形储罐，缓慢推进|无人机巡查,工厂外景|待复查：厂房有无字样
+19395434|3840x2160|62s|59.94|Dimitar Germanov|Flight over industrial zone with drone|19395434/19395434-hd_1920_1080_60fps.mp4|19395434/19395434-uhd_3840_2160_60fps.mp4|无人机斜向飞越厂房屋顶，工业区航拍|无人机巡查,工厂外景|待复查：预览帧变化很小，可能推进很慢；屋顶有无字样
+19395380|3840x2160|77s|59.94|Dimitar Germanov|Industrial zone flight|19395380/19395380-hd_1920_1080_60fps.mp4|19395380/19395380-uhd_3840_2160_60fps.mp4|无人机俯视厂房屋顶和铁轨，工业区飞行|无人机巡查,工厂外景|待复查：预览帧变化很小，可能推进很慢；只取其中一段
+4036034|3840x2160|21s|24|K|Drone Footage Of An Industrial Area|4036034/4036034-hd_1920_1080_24fps.mp4|4036034/4036034-uhd_3840_2160_24fps.mp4|无人机斜向飞行，低矮厂房与道路组成的工业区|无人机巡查,工厂外景|待复查：屋顶或招牌有无字
+40891155|3840x2160|18s|30|Altaf Shah|Aerial View of Industrial Complex in Urban Area|40891155/17481241_1920_1080_30fps.mp4|40891155/17481244_3840_2160_30fps.mp4|黑白航拍，城区里的工业园区厂房|无人机巡查,工厂外景|黑白画面
+32339241|3840x2160|25s|59.94|Toàn BDS|Aerial View of Industrial Complex with Roundabout|32339241/13796266_1920_1080_60fps.mp4|32339241/13796268_3840_2160_60fps.mp4|无人机俯拍工业园区，蓝色光伏屋顶、道路和环岛|无人机巡查,工厂外景|待复查：屋顶有无字样
+35608904|3840x2160|35s|29.97|David Pickup|Aerial View of Industrial Area by Riverside|35608904/15090563_1920_1080_30fps.mp4|35608904/15090565_3840_2160_30fps.mp4|无人机环绕河边工业区，红砖烟囱与厂房|无人机巡查,工厂外景|待复查：烟囱或厂房有无字样；可能为地标烟囱
+33336050|3840x2160|55s|29.97|David Pickup|Aerial View of Industrial Area and Housing Development|33336050/14194558_1920_1080_30fps.mp4|33336050/14194560_3840_2160_30fps.mp4|无人机从草地飞向大型厂房和停车场|无人机巡查,工厂外景|只取前半段更像巡查
+39617777|3840x2160|27s|29.97|Ferdie Cayanga|Aerial View of Industrial and Residential Area|39617777/16887445_1920_1080_30fps.mp4|39617777/16887447_3840_2160_30fps.mp4|无人机斜拍蓝顶厂房与居民区交错，向前飞行|无人机巡查,工厂外景|待复查：屋顶有无字样
+34788652|3840x2160|32s|59.94|Toàn BDS|Aerial View of Expansive Industrial Zone|34788652/14749979_1920_1080_60fps.mp4|34788652/14749981_3840_2160_60fps.mp4|无人机俯拍大片工业区的厂房与道路网|无人机巡查,工厂外景|
+29254857|3840x2160|36s|23.98|K|Aerial View of Industrial Area with Smoke|29254857/12622610_1920_1080_24fps.mp4|29254857/12622612_3840_2160_24fps.mp4|无人机拍摄大型厂房群，周围绿树与道路|无人机巡查,工厂外景|待复查：标题称有烟，预览帧不明显
+33649978|3840x2160|38s|59.94|Toàn BDS|Aerial View of Industrial Facility with Pipes|33649978/14299422_1920_1080_60fps.mp4|33649978/14299424_3840_2160_60fps.mp4|无人机俯瞰平整的工业场地，黄线分区的施工空地|无人机巡查|待复查：与场地用途无关，是否像堆场只能看预览
+34788559|3840x2160|21s|59.94|Toàn BDS|Aerial View of Industrial Park Complex|34788559/14749766_1920_1080_60fps.mp4|34788559/14749768_3840_2160_60fps.mp4|无人机斜拍密集的工业园区厂房屋顶，向前推进|无人机巡查,工厂外景|
+29121384|3840x2160|31s|29.97|Piotr Wojnowski|Aerial View of Industrial Area at Twilight|29121384/12581268_1920_1080_30fps.mp4|29121384/12581270_3840_2160_30fps.mp4|黄昏时无人机飞过亮灯的厂区、道路和环岛|无人机巡查,工厂外景|
+31460869|3840x2160|10s|29.97|Altaf Shah|Aerial View of Industrial Landscape with Smokestack|31460869/13415564_1920_1080_30fps.mp4|31460869/13415566_3840_2160_30fps.mp4|黑白航拍，烟囱冒烟的大型工业厂区|工厂外景,无人机巡查|只有10秒；黑白画面
+5669738|3840x2160|29s|24|K|Factory in the Middle of the Nature |5669738/5669738-hd_1920_1080_24fps.mp4|5669738/5669738-uhd_3840_2160_24fps.mp4|蓝天下四根烟囱冒白烟的工厂，航拍推进|工厂外景|
+14189690|3840x2160|75s|24|binary Ego|Aerial Footage of a Factory Full of Smoke|14189690/14189690-hd_1920_1080_24fps.mp4|14189690/14189690-uhd_3840_2160_24fps.mp4|航拍浓烟云层覆盖的大型工厂|工厂外景|待复查：只取前段；厂区有无字样
+31370252|3840x2160|10s|24|Usman AbdulrasheedGambo|Aerial View of Industrial Cityscape with Smokestacks|31370252/13386240_1920_1080_24fps.mp4|31370252/13386242_3840_2160_24fps.mp4|雾蒙蒙的天空下，冷却塔和烟囱排出大量白烟|工厂外景|只有10秒
+12786489|3840x2160|13s|23.98|K|Drone View of a Factory|12786489/12786489-hd_1920_1080_24fps.mp4|12786489/12786489-uhd_3840_2160_24fps.mp4|无人机俯拍白色塔楼和厂房设备|工厂外景,无人机巡查|待复查：设备上有无字样
+31111118|3840x2160|21s|59.94|Toàn BDS|Aerial View of Industrial Complex in Vietnam|31111118/13293217_1920_1080_60fps.mp4|31111118/13293219_3840_2160_60fps.mp4|无人机斜拍成片的蓝顶厂房和道路|工厂外景,无人机巡查|待复查：屋顶有无字样
+40576330|3840x2160|22s|50|Altaf Shah|Aerial View of Industrial Area at Dusk|40576330/17338685_1920_1080_50fps.mp4|40576330/17338689_3840_2160_50fps.mp4|灰暗天色下的工业区厂房航拍|工厂外景,无人机巡查|整体偏灰暗，适合压暗背景
+38779098|1920x1080|8s|25|Kiwi and Camera|High-Tech Control Room for Traffic Monitoring|38779098/16477666_1920_1080_25fps.mp4||监控室大屏幕墙显示多路摄像画面，操作员背影|视频监控,数据平台|只有8秒；待复查：屏幕上有无可读文字
+40538289|1920x1080|9s|50|H.Espinosa Films|Modern Cityscape with Security Cameras at Sunset|40538289/17320828_1920_1080_50fps.mp4||灯杆上的监控摄像头，远处是楼房，傍晚|视频监控|待复查：只有9秒；摄像头有无品牌字样；是否基本静止
+38779110|1920x1080|9s|25|Kiwi and Camera|Modern Traffic Management Control Room|38779110/16477701_1920_1080_25fps.mp4||控制室里多块监控屏幕，操作员在工作|视频监控,数据平台|待复查：只有9秒；屏幕文字、人脸（有近景人脸帧）
+38779109|1920x1080|10s|25|Kiwi and Camera|Advanced Traffic Management Control Room|38779109/16477676_1920_1080_25fps.mp4||宽幅监控中心，多名操作员面对多块屏幕|视频监控,数据平台|待复查：屏幕文字
+38779102|1920x1080|14s|25|Kiwi and Camera|Modern Control Room Monitoring Operations|38779102/16477707_1920_1080_25fps.mp4||监控室里工作人员围着屏幕查看画面|视频监控,数据平台|待复查：屏幕文字；人脸
+9795077|4096x2160|12s|25|Ron Lach|A Person Getting the CCTV Device While the Girl is Holding a Cellphone|9795077/9795077-hd_2048_1080_25fps.mp4|9795077/9795077-uhd_4096_2160_25fps.mp4|白色背景前的家用监控摄像头特写|视频监控|待复查：摄像头上有无品牌字样；后段可能出现人手和人物
+4254005|1920x1080|10s|24|K|Close-Up Shot Mobile Phone Using GPS|4254005/4254005-hd_1920_1080_24fps.mp4||车内手机支架上的导航地图，车窗外路景|车辆定位|待复查：地图上有无可读文字或品牌；只有10秒
+35186765|1920x1080|11s|59.94|Nothing Ahead|Driving with GPS Navigation in City Traffic|35186765/14907332_1920_1080_60fps.mp4||驾驶舱里手机导航显示路线，城市车流|车辆定位|待复查：地图品牌或文字；车牌
+8822536|3840x2160|10s|30|Kindel Media|Close Up Shot of GPS Screen|8822536/8822536-hd_1920_1080_30fps.mp4|8822536/8822536-uhd_3840_2160_30fps.mp4|车载导航屏幕上的地图特写|车辆定位|待复查：屏幕有无品牌文字
+35186764|1920x1080|24s|59.94|Nothing Ahead|GPS Navigation at Night in a Car|35186764/14907472_1920_1080_60fps.mp4||夜间车内手机导航地图，车灯光斑|车辆定位|待复查：地图文字；车牌
+5058453|3840x2160|9s|25|Tima Miroshnichenko|Anonymous Guy Using Navigation on Phone|5058453/5058453-hd_1920_1080_25fps.mp4|5058453/5058453-uhd_3840_2160_25fps.mp4|双手握手机查看地图导航路线|车辆定位,举报线索|待复查：地图文字；只有9秒
+31587269|3840x2160|42s|59.94|Piotr Wojnowski|Aerial View of Highway with Traffic in Open Countryside|31587269/13460693_1920_1080_60fps.mp4|31587269/13460695_3840_2160_60fps.mp4|俯拍乡间高速公路和立交，车辆往来|车辆定位|待复查：车牌（远景应不可读）
+29376797|3840x2160|44s|29.97|Piotr Wojnowski|Aerial View of Highway at Night with Moving Vehicles|29376797/12655557_1920_1080_30fps.mp4|29376797/12655559_3840_2160_30fps.mp4|夜间俯拍高速公路，车灯划出光轨|车辆定位|
+4030675|3840x2160|33s|24|K|Tracking Shot of a Road System|4030675/4030675-hd_1920_1080_24fps.mp4|4030675/4030675-uhd_3840_2160_24fps.mp4|正俯视的多车道公路和立交桥，货车往来，随车跟拍|车辆定位|待复查：车牌（俯视应不可见）
+1085656|3840x2160|24s|25|Dima Krivoy|Blue Colored Cables|1085656/1085656-hd_1920_1080_25fps.mp4|1085656/1085656-uhd_3840_2160_25fps.mp4|蓝色背景下网络设备端口和闪烁的绿色指示灯|数据平台|待复查：端口旁有无标签文字
+34645116|3840x2160|20s|29.97|Chandresh Uike|Dynamic Futuristic Digital Wave Patterns|34645116/14683795_1920_1080_30fps.mp4|34645116/14683797_3840_2160_30fps.mp4|黑白数据流线条组成起伏的波浪地形|数据平台,物料平衡|
+34128971|1920x1080|20s|29.97|Chandresh Uike|Abstract Digital Data Flow Matrix Background|34128971/14471949_1920_1080_30fps.mp4||黑底白线的数字矩阵，数据流飞速掠过|数据平台|
+36318189|1920x1080|10s|30|Nicola Narracci|Colorful Digital Data Landscape Animation|36318189/15402275_1920_1080_30fps.mp4||彩色圆点组成的数据地形起伏，数字平台抽象背景|数据平台|只有10秒
+38526599|3840x2160|41s|50|Rafael Minguet Delgado|Dynamic Stock Market Data Analysis on Monitors|38526599/16362210_1920_1080_50fps.mp4|38526599/16362212_3840_2160_50fps.mp4|多块显示器上滚动的曲线图和数据面板|数据平台,物料平衡|待复查：屏幕上有无可读文字；偏金融股市风格
+38455627|3840x2160|21s|50|Rafael Minguet Delgado|Stock Market Analysis on Computer Screens|38455627/16330672_1920_1080_50fps.mp4|38455627/16330674_3840_2160_50fps.mp4|两块屏幕上的折线与柱状数据图|数据平台,物料平衡|待复查：屏幕上有无可读文字；偏金融股市风格
+5385839|4096x2160|22s|30|Monstera Production|Woman Typing on the Laptop|5385839/5385839-hd_2048_1080_30fps.mp4|5385839/5385839-uhd_4096_2160_30fps.mp4|双手在笔记本键盘上打字，只拍到手和键盘|数据平台,台账记录|待复查：键盘或电脑有无品牌
+31031473|1920x1080|18s|25|Jakub Zerdzicki|Close-up of Hands Typing on Laptop Keyboard|31031473/13263016_1920_1080_25fps.mp4||手在笔记本键盘上打字，前景绿植虚化|数据平台,台账记录|待复查：键盘品牌
+37101560|1920x1080|10s|30|Nicola Narracci|Vibrant Abstract Neural Network Animation|37101560/15717707_1920_1080_30fps.mp4||金黄色发光的神经网络节点缓缓流动|物料平衡,数据平台|只有10秒
+40057909|1920x1080|10s|30|Nicola Narracci|Dynamic Neural Network Visualization Video|40057909/17098311_1920_1080_30fps.mp4||紫红色神经网络放射状光束，AI 算法感|物料平衡,数据平台|只有10秒
+3141210|3840x2160|20s|25|Pressmaster|Digital Calculation In Geometrical Symmetry|3141210/3141210-hd_1920_1080_25fps.mp4|3141210/3141210-uhd_3840_2160_25fps.mp4|青绿色数字粒子构成的计算分析抽象背景|物料平衡,数据平台|画面偏暗；待复查：有无数字文字
+7688065|3840x2160|9s|30|Kindel Media|A Person Using a Calculator|7688065/7688065-hd_1920_1080_30fps.mp4|7688065/7688065-uhd_3840_2160_30fps.mp4|手按计算器，桌上摊着彩色统计图表纸|物料平衡,付款结算|只有9秒；待复查：图表上有无可读文字
+7593891|1920x1080|11s|25|Pavel Danilyuk|Close Up Video of a Person Using Calculator|7593891/7593891-hd_1920_1080_25fps.mp4||手按计算器，旁边是表格文件|物料平衡,付款结算|待复查：纸面文字
+36245490|1920x1080|10s|30|Nicola Narracci|Vibrant Abstract Network of Glowing Nodes|36245490/15371179_1920_1080_30fps.mp4||红橙色发光网络和光球，AI 分析的抽象画面|物料平衡,数据平台|只有10秒
+6326847|4096x2160|13s|25|null kaboompics|Person Writing on a Notebook Using a Pen|6326847/6326847-hd_2048_1080_25fps.mp4|6326847/6326847-uhd_4096_2160_25fps.mp4|手握笔在本子上书写，特写|台账记录|待复查：纸面有无可读文字
+8478946|3840x2160|23s|25|ArtHouse Studio|Person Writing on Paper|8478946/8478946-hd_1920_1080_25fps.mp4|8478946/8478946-uhd_3840_2160_25fps.mp4|蓝色钢笔在纸上写字，手部特写|台账记录,合同签署|
+856165|1920x1080|20s|25|Pixabay null|Filling Up A Form|856165/856165-hd_1920_1080_25fps.mp4||手拿笔填写表格，俯拍|台账记录|待复查：表格上有无可读文字；此条作者字段显示 Pixabay，来源 Pexels，需确认版权
+8060739|3840x2160|8s|25|Pavel Danilyuk|Close-up Footage of a Person Filling-up the Form|8060739/8060739-hd_1920_1080_25fps.mp4|8060739/8060739-uhd_3840_2160_25fps.mp4|手在表格上填写，穿深色衣服的手臂|台账记录|刚好8秒；待复查：表格文字
+7981938|3840x2160|9s|30|Kindel Media|Close Up Video of a Person Writing on a Paper|7981938/7981938-hd_1920_1080_30fps.mp4|7981938/7981938-uhd_3840_2160_30fps.mp4|手握蓝笔在表单上填写，蓝色背景|台账记录|只有9秒；待复查：表格文字
+7710493|4096x2160|28s|25|null kaboompics|Faceless Person Organizing Paperwork|7710493/7710493-hd_2048_1080_25fps.mp4|7710493/7710493-uhd_4096_2160_25fps.mp4|双手整理桌上的纸质文件，看不到脸|台账记录|待复查：纸面文字
+6549976|3840x2160|22s|25|Tima Miroshnichenko|Looking Among Files|6549976/6549976-hd_1920_1080_25fps.mp4|6549976/6549976-uhd_3840_2160_25fps.mp4|手指在整排档案卡片中翻找|台账记录|待复查：卡片上文字
+9029219|1920x1080|14s|29.97|Vincuk Konan|Close Up Shot of Drawers|9029219/9029219-hd_1920_1080_30fps.mp4||深色档案柜一排抽屉特写|台账记录|待复查：抽屉上有无字样；是否基本静止
+7685212|1920x1080|25s|23.98|ArtHouse Studio|Person Signing on the Documents|7685212/7685212-hd_1920_1080_24fps.mp4||手握笔在文件上签字，近景|合同签署|待复查：文件文字
+8061370|3840x2160|9s|25|Pavel Danilyuk|Man Signing the Paper|8061370/8061370-hd_1920_1080_25fps.mp4|8061370/8061370-uhd_3840_2160_25fps.mp4|俯拍多人围桌，其中一人在纸上签字|合同签署|只有9秒
+7841616|1920x1080|12s|30|RDNE Stock project|Person Highlighting In A Contract|7841616/7841616-hd_1920_1080_30fps.mp4||荧光笔在合同上划重点，手部特写|合同签署,台账记录|待复查：合同文字
+8426047|3840x2160|12s|25|Kampus Production|Business People Doing Handshake|8426047/8426047-hd_1920_1080_25fps.mp4|8426047/8426047-uhd_3840_2160_25fps.mp4|桌面上方两人握手，只拍到手和文件|合同签署|
+7688001|3840x2160|10s|30|Kindel Media|Businessmen Shaking Hands|7688001/7688001-hd_1920_1080_30fps.mp4|7688001/7688001-uhd_3840_2160_30fps.mp4|办公室里两名男子握手，宽景|合同签署|待复查：人物脸部较小但可见；背景有无字样
+7344550|3840x2160|17s|25|MART PRODUCTION|Seal Stamps and Inks|7344550/7344550-hd_1920_1080_25fps.mp4|7344550/7344550-uhd_3840_2160_25fps.mp4|桌面上的印章与印泥小瓶，印章盖章动作|合同签署|待复查：印章是否出现文字；是否基本静止
+7593780|1920x1080|17s|25|Pavel Danilyuk|Employees Stamping and Writing on the Papers|7593780/7593780-hd_1920_1080_25fps.mp4||办公桌上多人手持文件盖章书写|合同签署,台账记录|待复查：人脸与文件文字
+8814711|3840x2160|9s|25|Kampus Production|A Person Handing Over the Document to the Client|8814711/8814711-hd_1920_1080_25fps.mp4|8814711/8814711-uhd_3840_2160_25fps.mp4|桌面上双手递交文件，低机位|合同签署|只有9秒
+4109600|3840x2160|16s|25|Marcus Aurelius|Person Using Her Smartphone For Electronic Payment|4109600/4109600-hd_1920_1080_25fps.mp4|4109600/4109600-uhd_3840_2160_25fps.mp4|手持手机屏幕显示绿色支付界面，近景|付款结算|待复查：屏幕有无可读文字或支付品牌
+7535106|1920x1080|17s|25|Mikhail Nilov|A Man Using a Smartphone while Holding a Bank Card|7535106/7535106-hd_1920_1080_25fps.mp4||一手拿银行卡一手握手机，转账支付|付款结算|待复查：银行卡有无品牌图案
+5981287|4096x2160|16s|25|null kaboompics|Accounting Of Finances With Receipts|5981287/5981287-hd_2048_1080_25fps.mp4|5981287/5981287-uhd_4096_2160_25fps.mp4|桌上的收据、计算器和笔记本电脑，核对账目|付款结算,台账记录|待复查：收据文字；钞票图案
+7710744|4096x2160|27s|25|null kaboompics|Counting Finance|7710744/7710744-hd_2048_1080_25fps.mp4|7710744/7710744-uhd_4096_2160_25fps.mp4|桌面上手拿彩色纸条和笔核算账目|付款结算,台账记录|待复查：纸面文字
+8964731|3840x2160|14s|25|Mikael Blomkvist|A Man and Woman Walking at the Construction Site|8964731/8964731-hd_1920_1080_25fps.mp4|8964731/8964731-uhd_3840_2160_25fps.mp4|两名戴安全帽的人在黄色钢架旁边走边查看图纸|现场检查|待复查：近景有侧脸；钢架有无品牌字样
+8964768|3840x2160|18s|25|Mikael Blomkvist|A Man and Woman Talking while Walking on the Bridge|8964768/8964768-hd_1920_1080_25fps.mp4|8964768/8964768-uhd_3840_2160_25fps.mp4|两名戴安全帽的人沿黄色钢架走过，宽景|现场检查|
+8964773|3840x2160|9s|25|Mikael Blomkvist|A Man and Woman Talking at the Construction Site|8964773/8964773-hd_1920_1080_25fps.mp4|8964773/8964773-uhd_3840_2160_25fps.mp4|远处两人在钢架大棚下巡看，宽景|现场检查|只有9秒
+8293014|1920x1080|11s|29.97|RDNE Stock project|A Worker Signing a Document|8293014/8293014-hd_1920_1080_30fps.mp4||戴安全帽的人在写字板上签字，近景|现场检查,台账记录|待复查：纸面文字；安全帽或衣服有无字样
+6079431|3840x2160|13s|24|K|A Man Walking inside a Warehouse|6079431/6079431-hd_1920_1080_24fps.mp4|6079431/6079431-uhd_3840_2160_24fps.mp4|工人背影走进货架林立的仓库|现场检查|待复查：货架有无字样
+16943545|1920x1080|8s|30|Videas Cl|A man in a safety vest is using a laptop|16943545/16943545-hd_1920_1080_30fps.mp4||穿反光背心的人在设备旁用笔记本电脑|现场检查,数据平台|刚好8秒；待复查：背心字样
+7018671|4096x2160|47s|25|cottonbro studio|Woman Making Inventory|7018671/7018671-hd_2048_1080_25fps.mp4|7018671/7018671-uhd_4096_2160_25fps.mp4|仓库货架间的人拿着清单盘点|现场检查,台账记录|待复查：人脸较清楚（后半段）；货架标签
+3191247|4096x2160|17s|25|Pressmaster|Scientist Getting A Sample For Research|3191247/3191247-hd_2048_1080_25fps.mp4|3191247/3191247-uhd_4096_2160_25fps.mp4|穿防护服戴口罩的人蹲在地面采集样品|检测监测,现场检查|待复查：口罩遮脸；防护服字样
+10639704|1920x1080|9s|29.97|Vincuk Konan|Close up Shot of Two People Taking Water Samples |10639704/10639704-hd_1920_1080_30fps.mp4||两人手持采样瓶取水样，近景|检测监测|只有9秒
+34573375|1920x1080|10s|23.98|Caleb Oquendo|Man Examining Soil Samples Outdoors|34573375/14649878_1920_1080_24fps.mp4||户外河岸边，男子查看土壤样品|检测监测|待复查：侧脸；只有10秒
+8829373|4096x2160|15s|25|Gustavo Fring|Man Wearing Personal Protective Equipment Observing the Water on the Erlenmeyer Flask |8829373/8829373-hd_2048_1080_25fps.mp4|8829373/8829373-uhd_4096_2160_25fps.mp4|穿防护服戴防毒面具的人举起锥形瓶观察水样|检测监测|面具遮脸
+9373595|1920x1080|20s|25|Mikhail Nilov|Close Up of Test Tubes on a Test Tube Rack |9373595/9373595-hd_1920_1080_25fps.mp4||试管架上一排彩色液体试管特写|检测监测|
+41046698|3840x2160|20s|29.97|Suarez Media|Lab Technician Handling Test Tubes and Equipment|41046698/17565487_1920_1080_30fps.mp4|41046698/17565489_3840_2160_30fps.mp4|实验员戴手套摆弄试管和检测仪器|检测监测|待复查：仪器屏幕文字
+6101367|4096x2160|11s|30|KATRIN BOLOVTSOVA|Judge Hammering a Gavel|6101367/6101367-hd_2048_1080_30fps.mp4|6101367/6101367-uhd_4096_2160_30fps.mp4|穿黑袍的人坐在桌前敲下法槌，不见脸|执法司法|画面较暗
+6699964|1920x1080|12s|23.98|pickarick|Judge Using a Gavel|6699964/6699964-hd_1920_1080_24fps.mp4||深色桌面，手拿法槌敲击|执法司法|
+5636977|3840x2160|10s|23.98|Sora Shimazaki|Balance Scales and Gavel Placed on a Wooden Desk|5636977/5636977-hd_1920_1080_24fps.mp4|5636977/5636977-uhd_3840_2160_24fps.mp4|白色背景里法槌与天平摆在桌上|执法司法,物料平衡|待复查：只有10秒，基本静止
+7773340|3840x2160|10s|30|Kindel Media|Close up of Male Hands in Handcuffs |7773340/7773340-hd_1920_1080_30fps.mp4|7773340/7773340-hd_3840_2160_30fps.mp4|戴着手铐的双手特写，红蓝灯光闪动|执法司法|待复查：无警徽；4K 文件名为 hd_3840
+7784725|3840x2160|12s|30|Kindel Media|A Person Unlocking a Handcuffs|7784725/7784725-hd_1920_1080_30fps.mp4|7784725/7784725-uhd_3840_2160_30fps.mp4|手拿钥匙打开手铐，近景|执法司法|待复查：袖口有无警察标志
+8731388|1920x1080|9s|25|Mikhail Nilov|Close-up of a Law Book|8731388/8731388-hd_1920_1080_25fps.mp4||法律书籍封面压着天平图案，旁边有人手翻动|执法司法|只有9秒；待复查：封面有无可读文字
+8061667|3840x2160|19s|25|Pavel Danilyuk|A Lady Justice Statue |8061667/8061667-hd_1920_1080_25fps.mp4|8061667/8061667-uhd_3840_2160_25fps.mp4|办公桌上的正义女神小雕像，深色背景|执法司法|待复查：基本静止
+6100416|4096x2160|27s|30|KATRIN BOLOVTSOVA|A Woman Writing on the Paper|6100416/6100416-hd_2048_1080_30fps.mp4|6100416/6100416-uhd_4096_2160_30fps.mp4|穿西装的人在天平摆件前写文件，脸被裁掉|执法司法,合同签署|待复查：人物下巴以上是否可见
+8975571|3840x2160|13s|24|KoolShooters|Back View Footage of a Person Taking Photos of the Beautiful Scenery Using a Cellphone|8975571/8975571-hd_1920_1080_24fps.mp4|8975571/8975571-uhd_3840_2160_24fps.mp4|黄昏水边，人物剪影举手机拍照，背影|举报线索|画面偏暗；人物在中部
+41157457|3840x2160|8s|59.94|Frank Litschel|Woman Capturing Fall Colors with Smartphone|41157457/17625371_1920_1080_60fps.mp4|41157457/17625373_3840_2160_60fps.mp4|女子举手机拍摄树木，侧背面|举报线索|刚好8秒；待复查：侧脸
+6328632|4096x2160|10s|25|cottonbro studio|A Person Taking A Picture of a View|6328632/6328632-hd_2048_1080_25fps.mp4|6328632/6328632-uhd_4096_2160_25fps.mp4|双手横举手机拍摄远处湖景|举报线索|待复查：只有10秒；手机上有无品牌
+6186015|3840x2160|15s|24|K|Close Up of Hands Holding a Smartphone|6186015/6186015-hd_1920_1080_24fps.mp4|6186015/6186015-uhd_3840_2160_24fps.mp4|粗糙的手握着手机操作，近景|举报线索|待复查：屏幕与手机背面有无品牌
+4361977|3840x2160|14s|25|Mikael Blomkvist|A Woman on a Phone Call Doing Work|4361977/4361977-hd_1920_1080_25fps.mp4|4361977/4361977-uhd_3840_2160_25fps.mp4|人在办公桌前打电话，脸被手机和头发遮住|举报线索|待复查：笔记本品牌；脸部露出程度
+6611941|3840x2160|17s|25|Tima Miroshnichenko|Person Holding a Smartphone|6611941/6611941-hd_1920_1080_25fps.mp4|6611941/6611941-uhd_3840_2160_25fps.mp4|暗背景中双手横握发亮的手机屏幕|举报线索|
